@@ -29,11 +29,16 @@ void fragment(){
     vec3 halo=textureLod(frame,u,4.2).rgb;
     float y=dot(c,vec3(.299,.587,.114));
     float bright=smoothstep(.54,.96,dot(halo,vec3(.299,.587,.114)));
-    c+=halo*bright*(.105+.24*rim)*vec3(1.12,.98,.87);
-    c+=smoothstep(.49,.91,y)*vec3(.09,.071,.052);
-    c*=mix(vec3(.96,.991,1.048),vec3(1.044,1.,.951),smoothstep(.13,.76,y));
+    // Scatter into darker neighbours. The core already contains the source.
+    float spill=bright*(1.-smoothstep(.39,.88,y));
+    c+=halo*spill*(.065+.14*rim)*vec3(1.12,.98,.87);
+    c*=mix(vec3(.96,.991,1.048),vec3(1.018,1.,.978),smoothstep(.13,.76,y));
     // Short optical roll-off through the midtones. Preserve backlit highlights.
     c*=mix(vec3(.81,.80,.795),vec3(1.03,1.018,1.),smoothstep(.25,.79,y));
+    // Keep RGB ratios through the shoulder. Do not clip channels separately.
+    float peak=max(max(c.r,c.g),c.b);
+    float excess=max(peak-.88,0.);
+    c*=(peak-excess+excess/(1.+excess*1.25))/max(peak,.0001);
     float shade=.31*r+.92*smoothstep(.865,1.19,radius)+.75*smoothstep(1.03,1.18,radius);
     c*=max(.022,1.-vignette*shade);
     float n=fract(52.982*fract(dot(FRAGCOORD.xy,vec2(.06711056,.00583715))+fract(TIME*19.319)));

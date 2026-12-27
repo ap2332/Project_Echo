@@ -159,20 +159,58 @@ void fragment() {
         normal_weight += scrape*.35;
         ao *= 1.-.43*seam;
     }
+    // Four-metre precast panels. Rain collects under the cap and at the posts.
+    if (family==5 && axis.y<.3 && (abs(world.z)>49.72 || abs(world.x)>59.72)) {
+        float along=axis.z>.7 ? world.x : world.z+2.;
+        float id=floor(along*.25);
+        float edge=abs(fract(along*.25)-.5)*4.;
+        float batch=fract(id* .618+floor(id*.31)*.42);
+        float run=texture(weather,vec2(along*.86,world.y*.092)+age.r*.1).r;
+        float bleed=smoothstep(.39,.68,run)*smoothstep(1.06,2.54,world.y+grit.b*.55);
+        float damp=1.-smoothstep(-.1,.63+grit.r*.33,world.y);
+        paint*=mix(vec3(.78,.86,.97),vec3(1.29,1.13,.91),batch);
+        paint*=1.-.46*bleed-.32*damp-.23*smoothstep(1.64,1.92,edge);
+        gloss=mix(gloss,.38,damp);
+    }
     // Scuffed hazard paint faces the sorting hall at the three shutter jambs.
     if (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01) {
         float jamb = abs(mod(world.x - 2.,14.) - 7.) - 2.7;
         float h = world.y;
         float aa = max(fwidth(h),.004);
         float edge = min(min(jamb-.04,.43-jamb),min(h-.08,2.43-h));
-        float panel = smoothstep(-aa,aa,edge+.024*(grit.g-.5));
+        // Flaking areas follow the slab. Smaller cuts reveal the mineral layer.
+        vec3 grain=texture(weather,plane*vec2(2.37,1.79)).rgb;
+        vec3 erode=texture(weather,plane*vec2(.34,.47)+.13*age.rb).rgb;
+        float apron=1.-smoothstep(1.53,1.91,h+.17*(grit.b-.45));
+        float impact=1.-smoothstep(.05,1.8,jamb);
+        float patch=.40*erode.b+.22*grit.r+.17*grain.r+.21*age.r;
+        float failure=patch+.086*impact+.067*exp(-h*1.72)+.056*grain.g;
+        float chip=smoothstep(.595,.638,failure)*apron;
+        float lip=smoothstep(.56,.607,failure)*(1.-chip)*apron;
+        vec3 cement=vec3(.45,.358,.24)*(.48+.79*grain.b)*(.71+.6*grit.b);
+        paint*=mix(vec3(1.),vec3(1.68,1.48,1.29),apron);
+        paint=mix(paint,cement,chip);
+        paint*=1.-.37*lip;
+        normal_weight+=chip*.47+lip*.84;
+        gloss=mix(gloss,.88,chip);
+        ao*=1.-.34*lip;
+        float panel=smoothstep(-aa,aa,edge+.057*(grain.b-.5));
         float phase = (h - .8*jamb)/.53;
         float stripe = smoothstep(.22-aa,.26+aa,abs(fract(phase)-.5));
         float flakes = smoothstep(.28,.64,grit.b*.6+age.r*.4);
         float scrape = smoothstep(.075,.16,abs(h-.67)+.12*grit.g);
-        float coverage = panel * mix(.14,.92,flakes) * (.45+.55*scrape);
+        float coverage=panel*mix(.37,.93,flakes)*(.29+.71*scrape);
+        coverage*=1.-.96*smoothstep(.545,.65,failure+.082*grain.g);
         paint = mix(paint, mix(vec3(.014),vec3(.79,.39,.036),stripe),coverage);
         gloss = mix(gloss,.58,coverage);
+        // Approximate light returned by the apron and the open sky on this wall.
+        // Door 03 is closed. Restrict the fill to the interior face.
+        if (world.x<30. && world.z<11.) {
+            float reveal=(1.-smoothstep(.0,4.5,jamb))*(1.-smoothstep(2.4,4.7,h));
+            vec3 bounce=mix(vec3(.063,.085,.115),vec3(.165,.13,.087),
+                            reveal*(1.-smoothstep(.31,2.24,h)));
+            EMISSION=paint*bounce*ao*(.61+.86*reveal)*smoothstep(.0,.17,h);
+        }
     }
     if (sorting_floor && axis.y > .9) {
         // Warehouse plan from freight.py. Distance to the nearest loaded row.
@@ -202,7 +240,18 @@ void fragment() {
         float near_door = smoothstep(4.,10.9,world.z)*(1.-smoothstep(1.,2.55,aisle));
         float damp = near_door*smoothstep(.36,.63,.48*age.g+.27*grit.g+.25*rubber);
         paint *= mix(vec3(1.),mix(vec3(.52,.59,.66),vec3(.68,.60,.49),sun),damp);
-        gloss = mix(gloss,.16+.13*grit.b,damp);
+        // Tyres turn as they cross the sill. Break the trails around dry islands.
+        float bend=.09*(world.z-9.)*(world.z-9.);
+        float rut=abs(abs(world.x-23.+bend*.48)-.78);
+        float drag=texture(weather,world.xz*vec2(1.31,.14)+.09*grit.rb).r;
+        float film=smoothstep(.39,.61,.41*age.r+.37*grit.b+.22*drag);
+        float wet=near_door*film*(1.-smoothstep(.07,.57,rut));
+        float flecks=texture(weather,world.xz*2.81).g;
+        float residue=near_door*smoothstep(.57,.76,grit.b*.6+flecks*.4);
+        paint*=1.-.40*wet;
+        paint=mix(paint,vec3(.185,.133,.086),residue*.61);
+        gloss=mix(gloss,.17+.12*grit.b,max(damp,wet));
+        gloss=mix(gloss,.86,residue);
         normal_weight *= 1.32-.71*damp;
         // Loose dust lodged along the outer pallet rails.
         float dirt = shelter*smoothstep(.41,.65,.44*age.g+.56*grit.r);

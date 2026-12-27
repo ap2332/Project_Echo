@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.8 — Daylight at bay 02
+
+* The camera limits glare in bright areas and uses less gain in the open yard.
+* The door posts, lower wall, wet tracks, trees and perimeter panels have more local variation.
+* The [environment test](reports/sill.md) measures exposure, near-white pixels and elapsed time on the same route.
+
 ## 1.3.7 — From the racks to bay 02
 
 * The sorting hall has open shelf slots, tied loads, loose packing material and worn door frames.

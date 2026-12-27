@@ -15,7 +15,7 @@ func build(builder: Variant) -> void:
     sky.process_mode=Sky.PROCESS_MODE_QUALITY
     env.sky=sky
     env.background_mode=Environment.BG_SKY
-    env.background_energy_multiplier=1.92
+    env.background_energy_multiplier=1.32
     env.sky_rotation.y=1.28
     env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
     env.ambient_light_sky_contribution=.0
@@ -24,10 +24,10 @@ func build(builder: Variant) -> void:
     env.reflected_light_source=Environment.REFLECTION_SOURCE_SKY
     env.tonemap_mode=Environment.TONE_MAPPER_AGX
     env.tonemap_exposure=1.03
-    env.tonemap_agx_contrast=1.23
+    env.tonemap_agx_contrast=1.17
     env.adjustment_enabled=true
     env.adjustment_saturation=.87
-    env.adjustment_contrast=1.17
+    env.adjustment_contrast=1.10
     env.ssao_enabled=true
     env.ssao_radius=0.49
     env.ssao_intensity=1.65
@@ -46,7 +46,7 @@ func build(builder: Variant) -> void:
     env.fog_light_color=Color("a9b7c3")
     env.fog_density=.00191
     env.fog_sky_affect=.18
-    env.fog_aerial_perspective=.4
+    env.fog_aerial_perspective=0.28
     env.volumetric_fog_enabled=true
     env.volumetric_fog_density=.0033
     env.volumetric_fog_albedo=Color("a8b8c3")

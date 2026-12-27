@@ -1,8 +1,10 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.3.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.7)
+[English](../../README.md) · [Español](./es.md) · [v1.3.8](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.8)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.7-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.8-linux-x86_64.zip)
+
+[▶ Luz diurna en el muelle de carga · 1.3.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.8/screenshots/SillComparison.mp4)
 
 [▶ Almacén antes y después · 1.3.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.7/screenshots/TerminalComparison.mp4)
 

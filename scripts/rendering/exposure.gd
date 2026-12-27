@@ -1,5 +1,6 @@
 extends RefCounted
 ## Meter sky and visible exterior glazing. No GPU readback.
+const OPEN_GAIN := 0.74
 var enabled := false
 var gain := 1.0
 var target := 1.0
@@ -26,10 +27,10 @@ func update(cam: Camera3D, torch: bool, dt: float) -> float:
 			var query := PhysicsRayQueryParameters3D.create(origin, origin + direction * 38.0, 1)
 			if space.intersect_ray(query).is_empty():
 				open += 1
-		target = lerpf(1.38, .84, open / 5.0)
+		target = lerpf(1.38, OPEN_GAIN, open / 5.0)
 		if open < 5:
 			var coverage := _pane_coverage(cam, space)
-			target = maxf(0.84, target * pow(2.0, -0.4 * coverage))
+			target = maxf(OPEN_GAIN, target * pow(2.0, -0.4 * coverage))
 		if torch:
 			target = minf(target, 1.06)
 	adapt(dt)
