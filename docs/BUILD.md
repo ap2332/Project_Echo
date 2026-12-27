@@ -63,3 +63,13 @@ python3 tools/visual_analysis/compare.py
 ```
 
 The comparison uses Pillow and NumPy. Use a clean preferences file. The test selects Low with native scaling, SSAO and fixed exposure. Each version uses its own lighting and materials. The final movement exercise enables exposure control. Check the log for gain and camera motion. The comparison does not measure frame rate.
+
+## Capture the 1.2.0 review
+
+Use a fresh settings profile. Run this command from the project directory with a display.
+
+```sh
+godot --resolution 1280x720 --audio-driver Dummy --disable-vsync --script tests/field12.gd
+```
+
+Check the 26 PNG files in `screenshots/field12/`. Each pair shows the same camera position with the lens off and on. See [the review](../reports/field12.md) for the settings.

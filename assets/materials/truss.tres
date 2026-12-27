@@ -2,6 +2,6 @@
 
 [resource]
 resource_name = "Truss"
-albedo_color = Color(0.45882353, 0.49803922, 0.48235294, 1)
-metallic = 0.4
-roughness = 0.6
+albedo_color = Color(0.36078432, 0.31764707, 0.28235295, 1)
+metallic = 0.12
+roughness = 0.81

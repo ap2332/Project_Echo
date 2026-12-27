@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "runtime": "Godot 4.8 stable, Linux, Vulkan Forward+ llvmpipe",
   "player_checks": {
     "status": "PASS",
@@ -15,12 +15,12 @@
   },
   "integration": {
     "status": "PASS",
-    "passed": 19
+    "passed": 20
   },
   "resource_scan": {
     "failures": [],
     "loaded": {
-      "gd": 40,
+      "gd": 41,
       "gdshader": 6,
       "glb": 5,
       "gltf": 14,
@@ -28,8 +28,8 @@
       "jpg": 118,
       "ogg": 7,
       "png": 5,
-      "res": 179,
-      "tres": 77,
+      "res": 184,
+      "tres": 78,
       "tscn": 5,
       "ttf": 2,
       "wav": 29
@@ -41,15 +41,14 @@
     60,
     120
   ],
-  "fixed_views": 22,
-  "screenshots": 66,
-  "turn_and_rest": "PASS",
-  "visual_result": "PARTIAL \u2014 see optics.md",
+  "fixed_views": 13,
+  "screenshots": 26,
+  "turn_and_rest": "Static views only in 1.2.0",
+  "visual_result": "PARTIAL \u2014 see field12.md",
   "linux_headless_start": "PASS",
   "windows_export": "PASS",
   "windows_execution": "SKIPPED",
   "hardware_fps": "SKIPPED",
   "ultra_1080p_memory_retest": "SKIPPED",
-  "warning": "Jolt job saturation warning during concurrent tests. All routes completed.",
   "previous_benchmark": "benchmark_report.json applies to 1.0.0 only"
 }

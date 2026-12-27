@@ -1,6 +1,7 @@
 {
   "Buses": true,
   "Clean": true,
+  "Corridor bounce follows breaker": true,
   "Doors": true,
   "Lighting": true,
   "Main menu": true,

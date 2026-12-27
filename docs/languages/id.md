@@ -1,8 +1,8 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-linux-x86_64.zip)
 
 [![Tonton video lengkap](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 

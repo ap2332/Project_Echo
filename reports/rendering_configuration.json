@@ -9,10 +9,10 @@
   "tone_mapping": {"operator": "AgX", "exposure": 1.03, "contrast": 1.23},
   "indirect_light": {
     "technique": "Godot LightmapGIData, custom offline diffuse sky transport on UV2",
-    "users": 56, "atlas": [2048, 2048], "samples_per_pass": [48,24,24],
+    "users": 57, "atlas": [2048, 2048], "samples_per_pass": [48,24,24],
     "dynamic_supplement": "SSIL on High and Ultra"
   },
-  "lights": {"directional": 1, "spot_fixtures": 80, "player_spot": 1},
+  "lights": {"directional": 1, "sun_energy": 2.28, "sky_energy": 1.92, "corridor_fill": 16, "spot_fixtures": 80, "player_spot": 1},
   "reflection_probes": 7,
   "fog_volumes": 3,
   "occlusion_culling": true,
@@ -24,5 +24,6 @@
   },
   "legacy_1_0_paired_stills": {"preset":"High","aa_override":"FXAA","auto_exposure":false,"vertical_fov":66,"gear":false,"warm_up_frames":5},
   "runtime_defaults": "High for hardware, Low for recognized software devices. Sky visibility adaptation enabled. Switch it off for fixed exposure.",
-  "references": ["scripts/rendering/quality.gd","resources/quality_presets/presets.gd","tests/field_review.gd"]
+  "review_1_2": {"base":"Low","scale":1,"ssao":true,"shadows":1,"auto_exposure":false,"vertical_fov":66},
+  "references": ["tests/field12.gd","scripts/rendering/quality.gd","resources/quality_presets/presets.gd","tests/field_review.gd"]
 }

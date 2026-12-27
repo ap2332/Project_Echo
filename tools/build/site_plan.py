@@ -11,6 +11,8 @@ def create(seed=4803):
     warehouse(s)
     yard(s)
     furnish(s)
+    from field_detail import dress
+    dress(s,seed)
     return s
 
 if __name__=='__main__':

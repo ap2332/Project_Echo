@@ -1,5 +1,12 @@
 # Release history
 
+## 1.2.0 — South Yard
+
+* Rebuilt pallet decks and carton labels. Added damaged packing slats, returns and service conduits.
+* Recalculated indirect light. Added circuit-controlled corridor fill and stronger directional daylight.
+* Added runoff, paint wear, forklift scuffs and ground cover.
+* Updated edge focus, lens falloff and glare. Press V for an unobstructed view.
+
 ## 1.1.0 — Optical Realism
 
 * Reduced ambient fill, narrowed lamp cones and adjusted shadow contact.

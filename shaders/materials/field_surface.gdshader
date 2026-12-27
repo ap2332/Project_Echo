@@ -96,6 +96,44 @@ void fragment() {
         gloss += (grit.g-.5)*.19 + scuff*.08;
         paint *= .97 + .2*(age.b-.5) - .14*scuff;
     }
+    // Mineral bloom along damp courses and vertical streaks from the roof line.
+    if (family>=3 && family<=5 && axis.y<.4) {
+        vec3 run=texture(weather,plane*vec2(.82,.116)+.13*age.r).rgb;
+        float water=smoothstep(.46,.76,run.g*.62+age.r*.38);
+        float loss=smoothstep(.58,.69,.44*grit.b+.31*run.b+.25*age.g);
+        paint*=1.-water*vec3(.29,.33,.34);
+        paint=mix(paint,vec3(.136,.119,.097)*(.51+grit.g),loss*.78);
+        gloss=mix(gloss,.86,loss);
+        normal_weight+=.31*loss;
+    }
+    // Moisture wicks along the slab joint, then follows narrow vertical channels.
+    if (family==3 || family==4 || family==5) {
+        float top=family==4 ? 8.25-world.y : 3.16-mod(world.y+.001,3.4);
+        vec2 drip=texture(weather,plane*vec2(2.3,.18)+age.gb*.038).rb;
+        float fingers=smoothstep(.39,.81,drip.x*.62+age.g*.38);
+        float band=1.-smoothstep(.015,.12+fingers*.92+grit.b*.12,abs(top));
+        float bloom=smoothstep(.47,.77,grit.b*.35+age.g*.43+drip.y*.22);
+        paint*=1.-band*(.19+.65*fingers)*vec3(.97,1.,.98);
+        paint=mix(paint,vec3(.18,.138,.097)*(.54+grit.b),bloom*.72);
+        gloss+=.10*bloom;
+    }
+    // The underside of the administrative slab is plaster, not polished terrazzo.
+    if (family==7 && world.x < -6. && axis.y>.85 && abs(world.y-3.16)<.025) {
+        float damp=smoothstep(.46,.72,age.g*.54+grit.b*.46);
+        paint=vec3(.48,.405,.321)*(.75+.42*grit.g)*(1.-.68*damp);
+        gloss=.89;
+        normal_weight=.67;
+    }
+    // Forklift arcs, concentrated near the loading doors and broken by old concrete.
+    if(family==7 && world.x>2. && world.x<44. && world.z<11. && axis.y>.9){
+        vec2 q=world.xz-vec2(18.68,4.4);
+        float radius=length(q)+.024*(grit.g-.5);
+        float tread=abs(abs(radius-4.31)-.64);
+        float mark=(1.-smoothstep(.05,.135,tread))*smoothstep(-.3,.4,q.x);
+        mark*=smoothstep(.22,.73,grit.r+.24*age.b);
+        paint*=1.-.62*mark;
+        gloss+=.22*mark;
+    }
     ALBEDO = clamp(paint*day_scale,vec3(.003),vec3(.96));
     ROUGHNESS = clamp(gloss,.048,.99);
     METALLIC = clamp(metal_amount+0.027*orm.b,0.,1.);

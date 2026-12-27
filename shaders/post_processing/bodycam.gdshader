@@ -1,28 +1,40 @@
 shader_type canvas_item;
 render_mode unshaded;
-uniform sampler2D frame : hint_screen_texture, filter_linear, repeat_disable;
+uniform sampler2D frame : hint_screen_texture, filter_linear_mipmap, repeat_disable;
 uniform float distortion=.55;
 uniform float vignette=.4;
 uniform float aberration=.3;
 uniform float grain=.30;
 uniform float blur=.55;
 uniform vec2 sweep=vec2(0.0);
+
 void fragment(){
- vec2 p=SCREEN_UV*2.-1.;
- float r=dot(p,p);
- float rim=smoothstep(.24,1.85,r);
- vec2 u=.5+.5*p*(1.+distortion*(.212*r+.019*r*r-.50));
- vec2 offset=SCREEN_PIXEL_SIZE*p*r*aberration*2.1;
- vec2 falloff=SCREEN_PIXEL_SIZE*(rim*distortion*3.2);
- vec2 trail=sweep*blur;
- vec3 c=vec3(texture(frame,u+offset).r,texture(frame,u).g,texture(frame,u-offset).b);
- // Symmetric shutter samples with radial loss of resolution.
- vec2 a=trail+falloff;
- vec2 b=.5*trail+vec2(falloff.x,-falloff.y);
- c=.36*c+.16*(texture(frame,u+a).rgb+texture(frame,u-a).rgb+
-              texture(frame,u+b).rgb+texture(frame,u-b).rgb);
- float n=fract(52.982*fract(dot(FRAGCOORD.xy,vec2(.06711056,.00583715))+fract(TIME*19.319)));
- float y=dot(c,vec3(.299,.587,.114));
- c=c*(1.-vignette*.46*r)+grain*(n-.5)*(.110-.09*y)*vec3(1.,.93,1.06);
- COLOR=vec4(c,1.);
+    vec2 p=SCREEN_UV*2.-1.;
+    float r=dot(p,p);
+    // A circular housing on a rectangular sensor. Preserve centre resolution.
+    float radius=length(p*vec2(1.0,.64));
+    float rim=smoothstep(.65,1.15,radius);
+    vec2 u=.5+.5*p*(1.+distortion*(.201*r+.023*r*r-.494));
+    float lod=clamp(2.45*rim*distortion*1.72+log2(0.001*float(textureSize(frame,0).x))*rim,0.,4.);
+    vec2 offset=p*vec2(.0085,.012)*rim*aberration;
+    vec2 trail=sweep*blur;
+    vec3 c=vec3(textureLod(frame,u+offset,lod).r,textureLod(frame,u,lod).g,textureLod(frame,u-offset,lod).b);
+    if(dot(trail,trail)>0.00000001){
+        c=.36*c+.16*(textureLod(frame,u+trail,lod).rgb+textureLod(frame,u-trail,lod).rgb+
+            textureLod(frame,u+.5*trail,lod).rgb+textureLod(frame,u-.5*trail,lod).rgb);
+    }
+    // Veiling glare picks up only bright surroundings, with a warmer rim.
+    vec3 halo=textureLod(frame,u,4.2).rgb;
+    float y=dot(c,vec3(.299,.587,.114));
+    float bright=smoothstep(.54,.96,dot(halo,vec3(.299,.587,.114)));
+    c+=halo*bright*(.105+.24*rim)*vec3(1.12,.98,.87);
+    c+=smoothstep(.49,.91,y)*vec3(.09,.071,.052);
+    c*=mix(vec3(.96,.991,1.048),vec3(1.044,1.,.951),smoothstep(.13,.76,y));
+    // Short optical roll-off through the midtones. Preserve backlit highlights.
+    c*=mix(vec3(.81,.80,.795),vec3(1.03,1.018,1.),smoothstep(.25,.79,y));
+    float shade=.31*r+.92*smoothstep(.865,1.19,radius)+.75*smoothstep(1.03,1.18,radius);
+    c*=max(.022,1.-vignette*shade);
+    float n=fract(52.982*fract(dot(FRAGCOORD.xy,vec2(.06711056,.00583715))+fract(TIME*19.319)));
+    c+=grain*(n-.5)*(.116-.061*y)*vec3(1.,.93,1.06);
+    COLOR=vec4(c,1.);
 }

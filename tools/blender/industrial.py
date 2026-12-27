@@ -5,7 +5,11 @@ def pallet():
         box((.517*k,.021,0),(.128,.042,.912),'wood')
         for i in [-1,0,1]:
             box((.517*k,.071,.389*i),(.122,.067,.118),'agedwood')
-    for i in range(7):box((0,.122,-.407+.1358*i),(1.195,.039,.109),'wood')
+    for i in range(7):
+        z=-.407+.1358*i
+        box((.007*sin(i*3.7),.122,z),(1.19+.012*sin(i),.039,.109),'agedwood' if i in [1,5] else 'wood')
+        for x in (-.517,.517):
+            rod((x,.14,z),(x,.143,z),.006,'iron',6)
 
 def industrial():
     old=set(bpy.data.objects)
@@ -52,7 +56,7 @@ def industrial():
         box((0,y+.043,0),(2.37,.036,1.06),'steel')
     finish()
     for name in ['Pallet','PalletA','PalletB','BinStack','Wrap']:
-        start(name,.006,1)
+        start(name,.005,2)
         pallet()
         if name in ['PalletA','PalletB']:
             for layer in range(2 if name=='PalletA' else 3):
@@ -61,11 +65,19 @@ def industrial():
                         x,z=(i-.5)*.562,(j-.5)*.424
                         h=.438 if name=='PalletA' else .268
                         y=.141+(layer+.5)*h
+                        x+=.004*sin(layer*9+i*3+j)
+                        z+=.004*cos(layer*3+i*7+j)
                         box((x,y,z),(.551,h-.007,.412),'cardboard' if (i+j+layer)%3 else 'carton')
                         box((x,y+h*.5,z),(.051,.005,.409),'tape')
                         side=j*2-1
                         box((x+.114,y+.024,z+side*.207),(.152,.107,.006),'paper')
-                        box((x-.151,y+.019,z+side*.207),(.071,.036,.006),'print')
+                        # Fold the sealing tape over the edge. Vary the shipping label.
+                        box((x,y+h*.5-.037,z+side*.208),(.051,.076,.003),'tape')
+                        for k in range(7):
+                            box((x+.064+k*.013,y+.036,z+side*.211),(.004+.004*((i+j+layer+k)%2),.042,.001),'print')
+                        box((x+.11,y-.001,z+side*.211),(.107,.008,.001),'print')
+                        if (i+j+layer)%3:
+                            box((x-.151,y+.019,z+side*.207),(.071,.036,.006),'red' if layer==0 else 'print')
         if name=='BinStack':
             for i in [-.266,.266]:
                 for k in range(3):

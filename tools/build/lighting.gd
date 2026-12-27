@@ -15,7 +15,7 @@ func build(builder: Variant) -> void:
     sky.process_mode=Sky.PROCESS_MODE_QUALITY
     env.sky=sky
     env.background_mode=Environment.BG_SKY
-    env.background_energy_multiplier=1.32
+    env.background_energy_multiplier=1.92
     env.sky_rotation.y=1.28
     env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
     env.ambient_light_sky_contribution=.0
@@ -71,8 +71,8 @@ func build(builder: Variant) -> void:
     builder.attach(scene,common,"Overcast")
     var sun:=DirectionalLight3D.new()
     sun.rotation_degrees=Vector3(-54,27,0)
-    sun.light_color=Color("fff3dd")
-    sun.light_energy=1.27
+    sun.light_color=Color("ffe3bb")
+    sun.light_energy=2.28
     sun.light_angular_distance=2.36
     sun.light_bake_mode=Light3D.BAKE_DISABLED
     sun.sky_mode=DirectionalLight3D.SKY_MODE_LIGHT_ONLY
@@ -149,7 +149,7 @@ func _fixture(b:Variant, row:Array) -> void:
     var lamp:=StandardMaterial3D.new()
     lamp.albedo_color=Color("cacbc2")
     lamp.emission_enabled=mount.initially_on
-    lamp.emission=Color("ffdeac") if float(row[5])<=3900. else Color("e0f1ef")
+    lamp.emission=Color("ffdeac") if float(row[5])<=3900. else Color("fff1de")
     lamp.emission_energy_multiplier=3.62 if bell else 2.712
     emitter.material_override=lamp
     b.attach(emitter,mount,"Emitter")
@@ -159,7 +159,7 @@ func _fixture(b:Variant, row:Array) -> void:
     source.light_color=lamp.emission
     source.light_energy=row[4]
     source.spot_range=row[3]
-    source.spot_angle=49. if bell else 59.
+    source.spot_angle=48. if bell else (78. if mount.circuit.begins_with("Spine") else 59.)
     source.spot_angle_attenuation=.925
     source.spot_attenuation=1.16
     source.light_volumetric_fog_energy=.407

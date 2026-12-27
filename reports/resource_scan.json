@@ -1,7 +1,7 @@
 {
   "failures": [],
   "loaded": {
-    "gd": 40,
+    "gd": 41,
     "gdshader": 6,
     "glb": 5,
     "gltf": 14,
@@ -9,8 +9,8 @@
     "jpg": 118,
     "ogg": 7,
     "png": 5,
-    "res": 179,
-    "tres": 77,
+    "res": 184,
+    "tres": 78,
     "tscn": 5,
     "ttf": 2,
     "wav": 29

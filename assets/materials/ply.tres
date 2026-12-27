@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_ceguh"]
+[ext_resource type="Texture2D" path="res://assets/textures/plywood/plywood_diff_1k.jpg" id="2_0hvsd"]
+[ext_resource type="Texture2D" path="res://assets/textures/plywood/plywood_nor_gl_1k.jpg" id="3_eevxd"]
+[ext_resource type="Texture2D" path="res://assets/textures/plywood/plywood_arm_1k.jpg" id="4_uqrgj"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="5_sbuix"]
+
+[resource]
+resource_name = "Ply"
+render_priority = 0
+shader = ExtResource("1_ceguh")
+shader_parameter/base_map = ExtResource("2_0hvsd")
+shader_parameter/normal_map = ExtResource("3_eevxd")
+shader_parameter/orm_map = ExtResource("4_uqrgj")
+shader_parameter/weather = ExtResource("5_sbuix")
+shader_parameter/pigment = Color(0.7764706, 0.61960787, 0.45490196, 1)
+shader_parameter/average = Color(0.49411765, 0.38039216, 0.2509804, 1)
+shader_parameter/tile_m = 1.19
+shader_parameter/rough = 0.76
+shader_parameter/metal = 0.0
+shader_parameter/relief = 0.53
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 0

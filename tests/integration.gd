@@ -45,6 +45,14 @@ func execute():
 	game.configure(copy)
 	verify("Clean",not game.lens.visible)
 	verify("Lighting",game.site.get_node("Skylight").light_data.get_user_count()>50 and get_nodes_in_group("echo_fixtures").size()==80)
+	var linked:=0
+	for fixture in get_nodes_in_group("echo_fixtures"):
+		if fixture.circuit.begins_with("Spine"):
+			fixture.set_power(false)
+			var off:bool=not fixture.bounce.visible
+			fixture.set_power(true)
+			if off and fixture.bounce.visible:linked+=1
+	verify("Corridor bounce follows breaker",linked==16)
 	verify("Buses",AudioServer.bus_count>=6 and game.sound.clips.size()==29)
 	verify("Doors",get_nodes_in_group("echo_doors").size()>=24)
 	game.command("menu")

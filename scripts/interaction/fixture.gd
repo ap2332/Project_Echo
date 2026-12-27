@@ -7,6 +7,7 @@ extends Node3D
 var requested: bool
 var powered: bool = true
 var lit: bool = false
+var bounce: OmniLight3D
 var _lens: StandardMaterial3D
 var _color: Color
 @onready var light: Light3D = $Light
@@ -15,6 +16,18 @@ var _color: Color
 
 func _ready() -> void:
 	add_to_group(&"echo_fixtures")
+	if circuit.begins_with("Spine"):
+		# Local bounce from the diffuser. Follow the same breaker as the direct lamp.
+		bounce = OmniLight3D.new()
+		bounce.position.y = -.71
+		bounce.omni_range = 3.22
+		bounce.light_color = light.light_color
+		bounce.light_energy = .34
+		bounce.light_volumetric_fog_energy = 0.
+		bounce.distance_fade_enabled = true
+		bounce.distance_fade_begin = 17.
+		bounce.distance_fade_length = 7.
+		add_child(bounce)
 	requested = initially_on
 	_lens = emitter.material_override as StandardMaterial3D
 	if _lens:
@@ -44,6 +57,7 @@ func reset_fixture() -> void:
 func _refresh() -> void:
 	lit = requested and powered
 	light.visible = lit
+	if bounce: bounce.visible = lit
 	if _lens:
 		_lens.emission_enabled = lit
 		_lens.albedo_color = _color if lit else Color(0.42, 0.44, 0.43)

@@ -11,7 +11,7 @@ process_mode = 1
 
 [resource]
 background_mode = 2
-background_energy_multiplier = 1.32
+background_energy_multiplier = 1.92
 sky = SubResource("Sky_q5l74")
 sky_rotation = Vector3(0, 1.28, 0)
 ambient_light_source = 2
