@@ -69,7 +69,7 @@ class Site:
         self.quads.append(Quad(self.group,m,p,u,v,solid,d,uv,not fit))
     def collision(self,p,size,surface="concrete",r=IDENTITY):
         self.colliders.append([self.group,surface,V(p),V(size),r])
-    def box(self,p,size,m,collide=None,*,r=IDENTITY,d=0,omit="",shade=True,occlude=False,uv=None):
+    def box(self,p,size,m,collide=None,*,r=IDENTITY,d=0,omit="",shade=True,occlude=False,uv=None,daylight_pane=False):
         """Omit faces by axis, lower-case for negative directions."""
         p=V(p)
         if min(size)<=0: raise ValueError((p,size,m))
@@ -78,7 +78,9 @@ class Site:
                            ('x',-dx,dz,-dy),('Y',dy,dx,dz),('y',-dy,dx,-dz)]:
             if code not in omit:
                 self.quad(p+.5*n,u,v,m,shade,d,uv=uv)
-        if collide:self.collision(p,size,collide,r)
+        if collide:
+            self.collision(p,size,collide,r)
+            if daylight_pane:self.colliders[-1].append(True)
         if occlude:
             # Shrink the envelope so that faces coplanar with a wall remain visible.
             self.occluders.append([self.group,p,V(size)*.97,r])

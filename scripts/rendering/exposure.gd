@@ -1,5 +1,5 @@
 extends RefCounted
-## Meter the fraction of open sky near the view direction. No GPU readback.
+## Meter sky and visible exterior glazing. No GPU readback.
 var enabled := false
 var gain := 1.0
 var target := 1.0
@@ -11,6 +11,7 @@ func adapt(dt: float) -> void:
 
 func update(cam: Camera3D, torch: bool, dt: float) -> float:
 	if not enabled:
+		target = 1.0
 		gain = 1.0
 		interval = 0.0
 		return gain
@@ -26,7 +27,31 @@ func update(cam: Camera3D, torch: bool, dt: float) -> float:
 			if space.intersect_ray(query).is_empty():
 				open += 1
 		target = lerpf(1.38, .84, open / 5.0)
+		if open < 5:
+			var coverage := _pane_coverage(cam, space)
+			target = maxf(0.84, target * pow(2.0, -0.4 * coverage))
 		if torch:
 			target = minf(target, 1.06)
 	adapt(dt)
 	return gain
+
+# Sample the central field with the current projection, including ADS zoom.
+# Only the first surface counts. Interior partitions and opaque cover stay dark.
+func _pane_coverage(cam: Camera3D, space: PhysicsDirectSpaceState3D) -> float:
+	var size := cam.get_viewport().get_visible_rect().size
+	var origin := cam.global_position
+	var hits := 0
+	var query := PhysicsRayQueryParameters3D.create(origin, origin, 1)
+	for x in [-1, 0, 1]:
+		for y in [-1, 0, 1]:
+			var uv := Vector2(0.5 + x * 0.05, 0.5 + y * 0.045)
+			query.to = origin + cam.project_ray_normal(size * uv) * 38.0
+			var hit := space.intersect_ray(query)
+			if hit.is_empty() or not hit.collider is StaticBody3D:
+				continue
+			var body: StaticBody3D = hit.collider
+			var owner := body.shape_find_owner(hit.shape)
+			var node := body.shape_owner_get_owner(owner)
+			if node and node.get_meta(&"daylight_pane", false):
+				hits += 1
+	return smoothstep(0.0, 4.0, float(hits))

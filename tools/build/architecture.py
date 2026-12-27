@@ -103,7 +103,7 @@ def facade(s,start,end,const,y,normal,bays,material='cement'):
             for i in range(1,n):
                 s.box(pt(a+i*w/n,(lo+hi)/2),sz(.053,hi-lo-.08,.126),'frame')
             if kind!='hatch':s.box(pt(c,hi-.45),sz(w-.1,.044,.13),'frame')
-            s.box(pt(c,(lo+hi)/2,.013),sz(w,hi-lo,.015),'glass','concrete',shade=False,omit='XxYyz' if horizontal else 'ZzYyx')
+            s.box(pt(c,(lo+hi)/2,.013),sz(w,hi-lo,.015),'glass','concrete',daylight_pane=True,shade=False,omit='XxYyz' if horizontal else 'ZzYyx')
             if kind=='window' and s.rng.random()<.49:
                 # Venetian blinds stop at a different height in each room.
                 for k in range(s.rng.randint(4,20)):
@@ -299,7 +299,7 @@ def bridge(s):
     s.box((-2,2.92,0),(7.8,.24,3.95),'cement','concrete',d=10,occlude=True)
     for z in (-1.72,1.72):
         s.box((-2,.45,z),(7.75,.9,.165),'foundation','concrete',d=12)
-        s.box((-2,1.824,z),(7.76,1.95,.018),'glass','concrete',shade=False,omit='XxYyz')
+        s.box((-2,1.824,z),(7.76,1.95,.018),'glass','concrete',daylight_pane=True,shade=False,omit='XxYyz')
         for x in np.linspace(-5.84,1.84,7):
             s.box((x,1.837,z),(.076,1.91,.134),'steel')
         for y in [.91,2.48,2.77]:

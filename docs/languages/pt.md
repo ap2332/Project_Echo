@@ -1,8 +1,10 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.3.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.0)
+[English](../../README.md) · [Português](./pt.md) · [v1.3.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.1)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-linux-x86_64.zip)
+
+[▶ Exposição automática ao virar para a janela externa · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 

@@ -4155,6 +4155,7 @@ shape = SubResource("BoxShape3D_t86le")
 [node name="Section_004" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=2099042975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, 1.81, 11.013)
 shape = SubResource("BoxShape3D_08h4q")
+metadata/daylight_pane = true
 
 [node name="Section_005" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=839390612]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.45, 1.58, 11)
@@ -4171,6 +4172,7 @@ shape = SubResource("BoxShape3D_h0b8g")
 [node name="Section_008" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=128023893]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.8, 1.81, 11.013)
 shape = SubResource("BoxShape3D_3somt")
+metadata/daylight_pane = true
 
 [node name="Section_009" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=164790454]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.15, 1.58, 11)
@@ -4187,6 +4189,7 @@ shape = SubResource("BoxShape3D_qe88o")
 [node name="Section_012" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1130217966]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.35, 1.7, 11.013)
 shape = SubResource("BoxShape3D_yftvl")
+metadata/daylight_pane = true
 
 [node name="Section_013" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=21398538]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.8375, 1.58, 11)
@@ -4211,6 +4214,7 @@ shape = SubResource("BoxShape3D_qe88o")
 [node name="Section_018" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1656405751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.65, 1.7, 11.013)
 shape = SubResource("BoxShape3D_yftvl")
+metadata/daylight_pane = true
 
 [node name="Section_019" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=466726492]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.85, 1.58, 11)
@@ -4227,6 +4231,7 @@ shape = SubResource("BoxShape3D_h0b8g")
 [node name="Section_022" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1815869872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.2, 1.81, 11.013)
 shape = SubResource("BoxShape3D_3somt")
+metadata/daylight_pane = true
 
 [node name="Section_023" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=2092401043]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.55, 1.58, 11)
@@ -4243,6 +4248,7 @@ shape = SubResource("BoxShape3D_t86le")
 [node name="Section_026" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=664348646]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.81, 11.013)
 shape = SubResource("BoxShape3D_08h4q")
+metadata/daylight_pane = true
 
 [node name="Section_027" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1407393687]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 1.58, 11)
@@ -4263,6 +4269,7 @@ shape = SubResource("BoxShape3D_iu4n3")
 [node name="Section_031" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1416154789]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 1.81, -11.013)
 shape = SubResource("BoxShape3D_gpmbs")
+metadata/daylight_pane = true
 
 [node name="Section_032" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=862293657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.2125, 1.58, -11)
@@ -4279,6 +4286,7 @@ shape = SubResource("BoxShape3D_t2ytr")
 [node name="Section_035" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=2080628295]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.5, 1.81, -11.013)
 shape = SubResource("BoxShape3D_hbjdx")
+metadata/daylight_pane = true
 
 [node name="Section_036" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=639039598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.9875, 1.58, -11)
@@ -4295,6 +4303,7 @@ shape = SubResource("BoxShape3D_lnc58")
 [node name="Section_039" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1093254942]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 1.7, -11.013)
 shape = SubResource("BoxShape3D_o7u4e")
+metadata/daylight_pane = true
 
 [node name="Section_040" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1656826327]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.9, 1.58, -11)
@@ -4311,6 +4320,7 @@ shape = SubResource("BoxShape3D_my267")
 [node name="Section_043" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1867456627]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.5, 1.81, -11.013)
 shape = SubResource("BoxShape3D_8m6k3")
+metadata/daylight_pane = true
 
 [node name="Section_044" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1707652249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.2825, 1.58, -11)
@@ -4327,6 +4337,7 @@ shape = SubResource("BoxShape3D_loscx")
 [node name="Section_047" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1507511616]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.75, 2.29, -11.013)
 shape = SubResource("BoxShape3D_ssk7m")
+metadata/daylight_pane = true
 
 [node name="Section_048" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1466500667]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.5, 1.58, -11)
@@ -4343,6 +4354,7 @@ shape = SubResource("BoxShape3D_loscx")
 [node name="Section_051" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=428947182]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 2.29, -11.013)
 shape = SubResource("BoxShape3D_ssk7m")
+metadata/daylight_pane = true
 
 [node name="Section_052" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=128866218]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.8925, 1.58, -11)
@@ -4359,6 +4371,7 @@ shape = SubResource("BoxShape3D_e3jyy")
 [node name="Section_055" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=220895449]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.05, 2.29, -11.013)
 shape = SubResource("BoxShape3D_635u5")
+metadata/daylight_pane = true
 
 [node name="Section_056" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=494569740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.375, 1.58, -11)
@@ -4379,6 +4392,7 @@ shape = SubResource("BoxShape3D_2vtfj")
 [node name="Section_060" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=679801220]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 1.81, -7.8)
 shape = SubResource("BoxShape3D_y2pks")
+metadata/daylight_pane = true
 
 [node name="Section_061" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=239630877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 1.58, -5.415)
@@ -4395,6 +4409,7 @@ shape = SubResource("BoxShape3D_qa3t1")
 [node name="Section_064" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1321377621]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 1.81, -3.93)
 shape = SubResource("BoxShape3D_3vyn6")
+metadata/daylight_pane = true
 
 [node name="Section_065" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1735500891]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 1.58, -1.8675)
@@ -4419,6 +4434,7 @@ shape = SubResource("BoxShape3D_4uk6a")
 [node name="Section_070" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1951848788]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 1.81, 4.67)
 shape = SubResource("BoxShape3D_81wni")
+metadata/daylight_pane = true
 
 [node name="Section_071" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=582099988]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 1.58, 6.8675)
@@ -4435,6 +4451,7 @@ shape = SubResource("BoxShape3D_m56oy")
 [node name="Section_074" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=206131190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 1.81, 8.68)
 shape = SubResource("BoxShape3D_5x57w")
+metadata/daylight_pane = true
 
 [node name="Section_075" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1568113738]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 1.58, 10.515)
@@ -4455,6 +4472,7 @@ shape = SubResource("BoxShape3D_a2d65")
 [node name="Section_079" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1423053411]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.987, 2.29, -7.87)
 shape = SubResource("BoxShape3D_vcj8n")
+metadata/daylight_pane = true
 
 [node name="Section_080" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=157566474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.58, -3.79)
@@ -4479,6 +4497,7 @@ shape = SubResource("BoxShape3D_nskev")
 [node name="Section_085" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=1356262064]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.987, 1.81, 7.74)
 shape = SubResource("BoxShape3D_4g3y6")
+metadata/daylight_pane = true
 
 [node name="Section_086" type="CollisionShape3D" parent="Admin_1_Shell/Concrete hull" unique_id=42095867]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.58, 10.3425)
@@ -6545,6 +6564,7 @@ shape = SubResource("BoxShape3D_t86le")
 [node name="Section_004" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=871427994]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, 5.21, 11.013)
 shape = SubResource("BoxShape3D_08h4q")
+metadata/daylight_pane = true
 
 [node name="Section_005" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=61524680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.45, 4.98, 11)
@@ -6561,6 +6581,7 @@ shape = SubResource("BoxShape3D_h0b8g")
 [node name="Section_008" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=428172035]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.8, 5.21, 11.013)
 shape = SubResource("BoxShape3D_3somt")
+metadata/daylight_pane = true
 
 [node name="Section_009" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=22010121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.15, 4.98, 11)
@@ -6577,6 +6598,7 @@ shape = SubResource("BoxShape3D_qe88o")
 [node name="Section_012" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=44394918]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.35, 5.1, 11.013)
 shape = SubResource("BoxShape3D_yftvl")
+metadata/daylight_pane = true
 
 [node name="Section_013" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=2069346928]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.8375, 4.98, 11)
@@ -6593,6 +6615,7 @@ shape = SubResource("BoxShape3D_6lsxf")
 [node name="Section_016" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1514617964]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 5.1, 11.013)
 shape = SubResource("BoxShape3D_fq5qy")
+metadata/daylight_pane = true
 
 [node name="Section_017" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1283413044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.1625, 4.98, 11)
@@ -6609,6 +6632,7 @@ shape = SubResource("BoxShape3D_qe88o")
 [node name="Section_020" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1931578089]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.65, 5.1, 11.013)
 shape = SubResource("BoxShape3D_yftvl")
+metadata/daylight_pane = true
 
 [node name="Section_021" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1276651840]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.85, 4.98, 11)
@@ -6625,6 +6649,7 @@ shape = SubResource("BoxShape3D_h0b8g")
 [node name="Section_024" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=692755399]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.2, 5.21, 11.013)
 shape = SubResource("BoxShape3D_3somt")
+metadata/daylight_pane = true
 
 [node name="Section_025" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1052511987]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.55, 4.98, 11)
@@ -6641,6 +6666,7 @@ shape = SubResource("BoxShape3D_t86le")
 [node name="Section_028" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1693268461]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 5.21, 11.013)
 shape = SubResource("BoxShape3D_08h4q")
+metadata/daylight_pane = true
 
 [node name="Section_029" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=2123334486]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 4.98, 11)
@@ -6661,6 +6687,7 @@ shape = SubResource("BoxShape3D_iu4n3")
 [node name="Section_033" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1397561622]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.5, 5.21, -11.013)
 shape = SubResource("BoxShape3D_gpmbs")
+metadata/daylight_pane = true
 
 [node name="Section_034" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1517370505]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.2125, 4.98, -11)
@@ -6677,6 +6704,7 @@ shape = SubResource("BoxShape3D_t2ytr")
 [node name="Section_037" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1194968091]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.5, 5.21, -11.013)
 shape = SubResource("BoxShape3D_hbjdx")
+metadata/daylight_pane = true
 
 [node name="Section_038" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1566345970]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.9875, 4.98, -11)
@@ -6693,6 +6721,7 @@ shape = SubResource("BoxShape3D_lnc58")
 [node name="Section_041" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1271792606]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 5.1, -11.013)
 shape = SubResource("BoxShape3D_o7u4e")
+metadata/daylight_pane = true
 
 [node name="Section_042" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1255794796]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.9, 4.98, -11)
@@ -6709,6 +6738,7 @@ shape = SubResource("BoxShape3D_my267")
 [node name="Section_045" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=2070679296]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.5, 5.21, -11.013)
 shape = SubResource("BoxShape3D_8m6k3")
+metadata/daylight_pane = true
 
 [node name="Section_046" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1500288838]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.2825, 4.98, -11)
@@ -6725,6 +6755,7 @@ shape = SubResource("BoxShape3D_loscx")
 [node name="Section_049" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=65087223]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.75, 5.69, -11.013)
 shape = SubResource("BoxShape3D_ssk7m")
+metadata/daylight_pane = true
 
 [node name="Section_050" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1247760243]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.5, 4.98, -11)
@@ -6741,6 +6772,7 @@ shape = SubResource("BoxShape3D_loscx")
 [node name="Section_053" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1288540520]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 5.69, -11.013)
 shape = SubResource("BoxShape3D_ssk7m")
+metadata/daylight_pane = true
 
 [node name="Section_054" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1508867669]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.8925, 4.98, -11)
@@ -6757,6 +6789,7 @@ shape = SubResource("BoxShape3D_e3jyy")
 [node name="Section_057" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=449907686]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.05, 5.69, -11.013)
 shape = SubResource("BoxShape3D_635u5")
+metadata/daylight_pane = true
 
 [node name="Section_058" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=664467705]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.375, 4.98, -11)
@@ -6777,6 +6810,7 @@ shape = SubResource("BoxShape3D_2vtfj")
 [node name="Section_062" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=152810146]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 5.21, -7.8)
 shape = SubResource("BoxShape3D_y2pks")
+metadata/daylight_pane = true
 
 [node name="Section_063" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1187716625]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 4.98, -5.415)
@@ -6793,6 +6827,7 @@ shape = SubResource("BoxShape3D_qa3t1")
 [node name="Section_066" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1074961271]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 5.21, -3.93)
 shape = SubResource("BoxShape3D_3vyn6")
+metadata/daylight_pane = true
 
 [node name="Section_067" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=322119903]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 4.98, -1.8675)
@@ -6817,6 +6852,7 @@ shape = SubResource("BoxShape3D_4uk6a")
 [node name="Section_072" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1533473454]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 5.21, 4.67)
 shape = SubResource("BoxShape3D_81wni")
+metadata/daylight_pane = true
 
 [node name="Section_073" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1793761830]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 4.98, 6.8675)
@@ -6833,6 +6869,7 @@ shape = SubResource("BoxShape3D_m56oy")
 [node name="Section_076" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1859818201]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.013, 5.21, 8.68)
 shape = SubResource("BoxShape3D_5x57w")
+metadata/daylight_pane = true
 
 [node name="Section_077" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=797383528]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 4.98, 10.515)
@@ -6853,6 +6890,7 @@ shape = SubResource("BoxShape3D_a2d65")
 [node name="Section_081" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=481462290]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.987, 5.69, -7.87)
 shape = SubResource("BoxShape3D_vcj8n")
+metadata/daylight_pane = true
 
 [node name="Section_082" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=701352337]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.98, -3.79)
@@ -6869,6 +6907,7 @@ shape = SubResource("BoxShape3D_1x3eq")
 [node name="Section_085" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=1063981507]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.987, 5.21, 0)
 shape = SubResource("BoxShape3D_p58i5")
+metadata/daylight_pane = true
 
 [node name="Section_086" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=752325484]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.98, 3.6825)
@@ -6885,6 +6924,7 @@ shape = SubResource("BoxShape3D_nskev")
 [node name="Section_089" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=124187644]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.987, 5.21, 7.74)
 shape = SubResource("BoxShape3D_4g3y6")
+metadata/daylight_pane = true
 
 [node name="Section_090" type="CollisionShape3D" parent="Admin_2_Shell/Concrete hull" unique_id=862447154]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.98, 10.3425)
@@ -9259,6 +9299,7 @@ shape = SubResource("BoxShape3D_8f5c5")
 [node name="Section_003" type="CollisionShape3D" parent="Transfer_Bridge/Concrete hull" unique_id=714162923]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.824, -1.72)
 shape = SubResource("BoxShape3D_kb4pr")
+metadata/daylight_pane = true
 
 [node name="Section_004" type="CollisionShape3D" parent="Transfer_Bridge/Concrete hull" unique_id=303114909]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.45, 1.72)
@@ -9267,6 +9308,7 @@ shape = SubResource("BoxShape3D_8f5c5")
 [node name="Section_005" type="CollisionShape3D" parent="Transfer_Bridge/Concrete hull" unique_id=2143335075]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.824, 1.72)
 shape = SubResource("BoxShape3D_kb4pr")
+metadata/daylight_pane = true
 
 [node name="SolidOccluder" type="OccluderInstance3D" parent="Transfer_Bridge" unique_id=226499484]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.92, 0)
@@ -9340,22 +9382,27 @@ shape = SubResource("BoxShape3D_shax4")
 [node name="Section_014" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1250326353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.52, -16)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_015" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1161497034]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.52, -10)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_016" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1823767355]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.52, -4)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_017" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=975460810]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.52, 2)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_018" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=2037041738]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.52, 8)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_019" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=584913886]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 2.79, -10.43)
@@ -9376,22 +9423,27 @@ shape = SubResource("BoxShape3D_shax4")
 [node name="Section_023" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1993516854]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 6.52, -16)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_024" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1272065866]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 6.52, -10)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_025" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1083111486]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 6.52, -4)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_026" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=405091552]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 6.52, 2)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_027" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=660376406]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 6.52, 8)
 shape = SubResource("BoxShape3D_vii06")
+metadata/daylight_pane = true
 
 [node name="Section_028" type="CollisionShape3D" parent="Freight_Shell/Concrete hull" unique_id=1941153631]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 4.185, -19)
@@ -12327,6 +12379,7 @@ shape = SubResource("BoxShape3D_yujib")
 [node name="Section_005" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=1677470545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.73, 1.81, 40.277)
 shape = SubResource("BoxShape3D_mbs6b")
+metadata/daylight_pane = true
 
 [node name="Section_006" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=2005058288]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.565, 1.58, 40.29)
@@ -12347,6 +12400,7 @@ shape = SubResource("BoxShape3D_yujib")
 [node name="Section_010" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=230588694]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.73, 1.81, 44.603)
 shape = SubResource("BoxShape3D_mbs6b")
+metadata/daylight_pane = true
 
 [node name="Section_011" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=237756604]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.565, 1.58, 44.59)
@@ -12375,6 +12429,7 @@ shape = SubResource("BoxShape3D_ua3rw")
 [node name="Section_017" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=621548522]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.253, 1.81, 43.25)
 shape = SubResource("BoxShape3D_j6860")
+metadata/daylight_pane = true
 
 [node name="Section_018" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=151966792]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.24, 1.58, 44.3425)
@@ -12395,6 +12450,7 @@ shape = SubResource("BoxShape3D_d43qf")
 [node name="Section_022" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=527156957]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.207, 1.81, 42.44)
 shape = SubResource("BoxShape3D_u4ua5")
+metadata/daylight_pane = true
 
 [node name="Section_023" type="CollisionShape3D" parent="Guard_Station/Concrete hull" unique_id=769380572]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.22, 1.58, 44.2125)

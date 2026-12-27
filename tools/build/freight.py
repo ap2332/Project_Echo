@@ -67,7 +67,7 @@ def warehouse(s):
             s.sign((x-.162,2.62,-1),1.24,.307,'EXIT   ›','exit',270)
         wall(x,-4,30,.918,1,7.458,'siding')
         for zz in np.arange(-16,11,6):
-            s.box((x,6.52,zz),(.027,1.88,6),'glass','concrete',shade=False,omit="ZzYyx")
+            s.box((x,6.52,zz),(.027,1.88,6),'glass','concrete',daylight_pane=True,shade=False,omit="ZzYyx")
             for h in [5.61,6.52,7.44]:s.box((x,h,zz),(.212,.073,6),'frame')
             for step in range(5):s.box((x,6.52,zz-3+step*1.2),(.17,1.88,.069),'frame')
     wall(23,-19,42,8.37)

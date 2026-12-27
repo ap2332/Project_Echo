@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.1 — Window exposure
+
+* The camera now detects exterior windows near the center of the view. It reduces exposure by up to 0.4 EV.
+* Turn away from a window to let exposure increase. Switch off Auto exposure to use a constant value.
+* A new test checks the camera response in the stairwell.
+
 ## 1.3.0 — Acoustic response
 
 * Click the left mouse button to fire the EC-7 once. Each shot has a short flash and recoil.

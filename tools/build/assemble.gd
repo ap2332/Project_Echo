@@ -168,6 +168,8 @@ func _physics() -> void:
             groups[label]=attach(body,area(record[0]),record[1].capitalize()+" hull")
         var group:StaticBody3D=groups[label]
         collision(group,"Section_%03d"%(group.get_child_count()+1),v(record[2]),v(record[3]),axes(record[4]))
+        if record.size() > 5 and record[5]:
+            group.get_child(-1).set_meta(&"daylight_pane", true)
     for record:Array in data.occluders:
         var node:=OccluderInstance3D.new()
         var box:=BoxOccluder3D.new()
