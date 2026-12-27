@@ -6,6 +6,7 @@ uniform float vignette=.4;
 uniform float aberration=.3;
 uniform float grain=.30;
 uniform float blur=.55;
+uniform float spin=0.;
 uniform vec2 sweep=vec2(0.0);
 
 void fragment(){
@@ -13,11 +14,12 @@ void fragment(){
     float r=dot(p,p);
     // A circular housing on a rectangular sensor. Preserve centre resolution.
     float radius=length(p*vec2(1.0,.64));
-    float rim=smoothstep(.65,1.15,radius);
+    float rim=smoothstep(.62,1.12,radius);
     vec2 u=.5+.5*p*(1.+distortion*(.201*r+.023*r*r-.494));
     float lod=clamp(2.45*rim*distortion*1.72+log2(0.001*float(textureSize(frame,0).x))*rim,0.,4.);
     vec2 offset=p*vec2(.0085,.012)*rim*aberration;
-    vec2 trail=sweep*blur;
+    float aspect=SCREEN_PIXEL_SIZE.y/SCREEN_PIXEL_SIZE.x;
+    vec2 trail=(sweep+spin*vec2(-p.y/aspect,p.x*aspect))*blur;
     vec3 c=vec3(textureLod(frame,u+offset,lod).r,textureLod(frame,u,lod).g,textureLod(frame,u-offset,lod).b);
     if(dot(trail,trail)>0.00000001){
         c=.36*c+.16*(textureLod(frame,u+trail,lod).rgb+textureLod(frame,u-trail,lod).rgb+

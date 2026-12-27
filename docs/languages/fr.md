@@ -1,8 +1,10 @@
 # PROJECT ECHO · Le terminal après la pluie
 
-[English](../../README.md) · [Français](./fr.md) · [v1.3.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.2)
+[English](../../README.md) · [Français](./fr.md) · [v1.3.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.3)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-linux-x86_64.zip)
+
+[▶ Mouvement de caméra (éclairs de tir) · 1.3.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.3/screenshots/Mount.mp4)
 
 [▶ Lumière latérale et traces au sol dans la passerelle · 1.3.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.2/screenshots/Bridge.mp4)
 

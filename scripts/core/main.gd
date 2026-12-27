@@ -114,6 +114,7 @@ func shutdown() -> void:
 	get_tree().quit()
 
 var exposure := preload("res://scripts/rendering/exposure.gd").new()
+var last_right := Vector3.ZERO
 var last_view := Vector3.ZERO
 
 func _physics_process(dt: float) -> void:
@@ -128,5 +129,10 @@ func _update_shutter(cam: Camera3D, dt: float) -> void:
 	if last_view.dot(view) > 0.96 and not last_view.is_equal_approx(view):
 		var local := cam.global_basis.inverse() * last_view
 		sweep = (Vector2(local.x,-local.y) * .004 / maxf(dt,.001)).limit_length(.009)
+	var spin := 0.0
+	if last_view.dot(view) > .96 and last_right.dot(cam.global_basis.x) > .96:
+		spin = clampf(last_right.dot(cam.global_basis.y) * .002 / maxf(dt,.001), -.009, .009)
+	last_right = cam.global_basis.x
+	lens.material.set_shader_parameter("spin",spin)
 	last_view = view
 	lens.material.set_shader_parameter("sweep",sweep)

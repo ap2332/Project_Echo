@@ -1,5 +1,12 @@
 # Release history
 
+## 1.3.3 — Camera movement
+
+* The camera tilts in response to turning speed and lateral velocity. A damped spring controls its return.
+* Pitch and roll settle at different rates after a shot.
+* The lens applies motion blur during roll. Softness and color separation start closer to the center.
+* A [recorded test](reports/mount.md) covers two turns, two stops and two shots.
+
 ## 1.3.2 — Transfer hall
 
 * Seven steel fins shade the side windows of the passage.

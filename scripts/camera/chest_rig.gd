@@ -8,6 +8,9 @@ const Profile = preload("res://scripts/player/movement_profile.gd")
 @onready var flashlight: SpotLight3D = $Flashlight
 var profile: Profile
 var shot_rotation := Vector3.ZERO
+var _bank := 0.0
+var _bank_speed := 0.0
+var _shot_rate := 1.0
 var shot_age := 1.0
 var shake := 0.55
 var horizontal_fov := 108.0
@@ -52,11 +55,14 @@ func _update_projection(zoom: float) -> void:
 
 
 func shot_impulse(side: float, strength: float) -> void:
-	shot_rotation = Vector3(0.045, 0.011 * side, -0.028 * side) * strength
+	_shot_rate = clampf(1.0 + (1.0 - strength) * .55 - _cycle_strength * .14 + .04 * side, .8, 1.23)
+	shot_rotation = Vector3(0.049, 0.011 * side, -0.028 * side) * strength
 	shot_age = 0.0
 
 
 func reset(pitch: float) -> void:
+	_bank = 0.0
+	_bank_speed = 0.0
 	shot_age = 1.0
 	shot_rotation = Vector3.ZERO
 	turn = Vector2.ZERO
@@ -87,6 +93,25 @@ func _integrate_inertia(local_velocity: Vector3, delta: float) -> Vector3:
 	_offset = damp * (cosine * x0 + sine * (v0 + DECAY * x0))
 	_recoil = damp * (cosine * v0 - sine * (DECAY * v0 + (DECAY * DECAY + FREQUENCY * FREQUENCY) * x0))
 	return _offset.limit_length(0.047)
+
+
+func _integrate_bank(target: float, delta: float) -> float:
+	if shake <= 0.0:
+		_bank = 0.0
+		_bank_speed = 0.0
+		return 0.0
+	# Exact spring response to a constant target over one physics tick.
+	const DECAY := 9.0
+	const FREQ := 11.0
+	target = clampf(target, -.14, .14)
+	var x := _bank - target
+	var v := _bank_speed
+	var d := exp(-DECAY * delta)
+	var s := sin(FREQ * delta) / FREQ
+	var c := cos(FREQ * delta)
+	_bank = target + d * (c * x + s * (v + DECAY * x))
+	_bank_speed = d * (c * v - s * (DECAY * v + (DECAY * DECAY + FREQ * FREQ) * x))
+	return clampf(_bank, -.16, .16)
 
 
 func _lens_clearance(base: Vector3, motion: Vector3) -> float:
@@ -127,7 +152,8 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 	var base := Vector3.UP * height
 	var safe := _lens_clearance(base, shift)
 	position = base + shift * safe
-	var rock := (0.015 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + turn.x * 0.36 - velocity_local.x * 0.0035
+	var bank := _integrate_bank(look.x * .034 / maxf(delta, .001) - velocity_local.x * .016, delta)
+	var rock := (0.018 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + bank
 	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * 0.57
 	rotation = Vector3(
 		pitch + (nod - 0.31 * turn.y) * scale,
@@ -135,8 +161,10 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 		-deg_to_rad(profile.lean_degrees) * lean * safe + rock * scale
 	)
 	shot_age += delta
-	var response := exp(-shot_age * 14.0) * sin(shot_age * 32.0)
-	rotation += shot_rotation * response * shake
+	var t := shot_age * _shot_rate
+	var kick := exp(-t * 11.0) * sin(t * 25.0)
+	var twist := exp(-t * 10.0) * sin(t * 21.0)
+	rotation += shot_rotation * Vector3(kick, kick, twist) * shake
 	_update_projection(zoom)
 	if flashlight.visible:
 		_follow_lens(delta)

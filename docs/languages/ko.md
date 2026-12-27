@@ -1,8 +1,10 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.3.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.2)
+[English](../../README.md) · [한국어](./ko.md) · [v1.3.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.3)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-linux-x86_64.zip)
+
+[▶ 카메라 흔들림 (발사 시 섬광 주의) · 1.3.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.3/screenshots/Mount.mp4)
 
 [▶ 연결 통로의 측면 채광과 바닥 마모 · 1.3.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.2/screenshots/Bridge.mp4)
 
