@@ -10,6 +10,10 @@ func _initialize() -> void:
 func record() -> void:
 	var game = load("res://scenes/main/main.tscn").instantiate()
 	root.add_child(game)
+	if not check_warehouse(game.site):
+		push_error("FAIL warehouse material or layout")
+		quit(1)
+		return
 	game.command("start")
 	var opts = game.ui.values.duplicate()
 	opts.merge(preload("res://resources/quality_presets/presets.gd").LEVELS[0], true)
@@ -75,3 +79,38 @@ func check_bank() -> bool:
 			ok = ok and absf(bank) <= .16
 	rig.free()
 	return ok and positions.min() > .095 and positions.max() - positions.min() < .00001
+
+
+# The material uses the fixed roof and storage layout in freight.py.
+func check_warehouse(site: Node) -> bool:
+	var sun: DirectionalLight3D = site.get_node("Weather/DiffuseSun")
+	if sun.global_basis.z.distance_to(Vector3(.266849,.809017,.523721)) > .001:
+		return false
+	var slab = preload("res://assets/materials/industrial_floor.tres")
+	var mesh: Mesh = site.get_node("Freight_Shell/Structure").mesh
+	var found := false
+	for surface in mesh.get_surface_count():
+		if mesh.surface_get_material(surface) == slab:
+			found = true
+	if not found or not slab.get_shader_parameter("sorting_floor"):
+		return false
+	for stock in [preload("res://assets/materials/carton.tres"), preload("res://assets/materials/cardboard.tres")]:
+		if not stock.get_shader_parameter("kraft"):
+			return false
+	var rows := [9.0, 15.14, 30.86, 37.0]
+	for row in rows.size():
+		var area := site.get_node("Storage_Row_%02d" % (row + 1))
+		for south in [false, true]:
+			var rack: MultiMeshInstance3D = area.get_node("Rack2" if south else "Rack")
+			if rack.multimesh.instance_count != (2 if south else 4):
+				return false
+			for i in rack.multimesh.instance_count:
+				# The headless renderer returns identity for MultiMesh transforms.
+				# Use the corresponding physics proxy for the same placement.
+				var section: CollisionShape3D = area.get_node("Metal hull/Section_%03d" % ((7 if south else 1) + i))
+				var center := section.global_position
+				var z := (2.37 if south else -15.57) + i * 2.56
+				if center.distance_to(Vector3(rows[row], 2.455, z)) > .001:
+					return false
+	print("PASS warehouse layout and materials")
+	return true

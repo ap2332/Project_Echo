@@ -14,6 +14,10 @@ uniform float rough = 0.6;
 uniform float metal = 0.0;
 uniform float relief = 0.6;
 uniform float day_scale = 1.0;
+uniform bool sorting_floor = false;
+uniform bool kraft = false;
+varying flat float stock;
+varying vec3 pallet_pos;
 uniform bool bridge_deck = false;
 uniform vec3 to_sun = vec3(0.0);
 uniform int family = 0;
@@ -21,6 +25,8 @@ varying vec3 world;
 varying vec3 axis;
 
 void vertex() {
+    pallet_pos = VERTEX;
+    stock = fract(dot(MODEL_MATRIX[3].xyz, vec3(.723,.417,.314)));
     world = (MODEL_MATRIX * vec4(VERTEX,1.0)).xyz;
     axis = abs(normalize(MODEL_NORMAL_MATRIX * NORMAL));
 }
@@ -135,6 +141,45 @@ void fragment() {
         mark*=smoothstep(.22,.73,grit.r+.24*age.b);
         paint*=1.-.62*mark;
         gloss+=.22*mark;
+    }
+    if (sorting_floor && axis.y > .9) {
+        // Warehouse plan from freight.py. Distance to the nearest loaded row.
+        float aisle = abs(world.x - 23.);
+        float dx = min(abs(aisle - 14.), abs(aisle - 7.86)) - .62;
+        float dz = min(abs(world.z + 11.73) - 5.12, abs(world.z - 3.65) - 2.56);
+        float gap = length(max(vec2(dx,dz),vec2(0.)));
+        float contact = 1. - smoothstep(0., .36, gap);
+        float shelter = 1. - smoothstep(.05, 2.1, gap);
+        // Roof slots at 8.35 m. Use the fixed afternoon sun direction.
+        vec2 pane = world.xz + 8.35 * vec2(.266849,.523721) / .809017;
+        float opening = min(abs(pane.y + 12.43) - 1.30,
+                            min(abs(pane.y + 2.09) - 1.36, abs(pane.y - 7.955) - 1.065));
+        float rib = abs(fract(pane.x * .5 + .5) - .5) * 2.;
+        float sun = (1. - smoothstep(-.16,.16,opening)) * smoothstep(.005,.16,rib);
+        sun *= smoothstep(0.,.2,44. - pane.x);
+        float dock = smoothstep(6.,11.,world.z) * (1. - smoothstep(2.,3.6,min(abs(world.x-9.),aisle)));
+        float light = max(sun,dock);
+        // Matte dust in sheltered areas, scuffed wheel paths in the central lane.
+        float track = abs(abs(world.x - 23. + .15*sin(world.z*.7)) - .68);
+        float rubber = (1. - smoothstep(.04,.15,track)) * smoothstep(.3,.68,grit.r + .21*age.g);
+        ao *= (1. - .66*contact) * (1. - .54*shelter);
+        paint *= mix(vec3(.38,.40,.43),vec3(1.08,1.01,.93),light);
+        paint *= (1. - .42*rubber) * (1. - .45*shelter) * (.79 + .32*age.b);
+        gloss = clamp(gloss + .19 + .12*shelter - .21*rubber,.37,.95);
+        normal_weight *= 1.32;
+    }
+    if (kraft) {
+        // Keep the tint fixed on the pallet as the camera moves.
+        float batch = fract(stock + step(0.,pallet_pos.x)*.37 + step(0.,pallet_pos.z)*.23);
+        vec2 edge = abs(abs(pallet_pos.xz) - vec2(.281,.212));
+        float fold = smoothstep(.247,.273,edge.x) * smoothstep(.179,.204,edge.y);
+        float wear = fold * smoothstep(.27,.66,grit.b);
+        float shelf = mod(world.y - .133, 1.32);
+        float occlusion = (1. - smoothstep(.12,.26,shelf)) + smoothstep(.77,1.21,shelf);
+        paint *= mix(vec3(.46,.40,.36),vec3(1.,.96,.91),batch) * (.88 + .23*grit.g);
+        paint = mix(paint,vec3(.54,.38,.22),wear*.52);
+        ao *= 1. - .60*occlusion;
+        gloss += .12*wear - .10*batch;
     }
     if (bridge_deck && axis.y > .9) {
         // Grit accumulates against the upstands. Cart traffic polishes two narrow tracks.

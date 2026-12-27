@@ -1,8 +1,10 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.3.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.3)
+[English](../../README.md) · [Español](./es.md) · [v1.3.4](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.4)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.4-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.4-linux-x86_64.zip)
+
+[▶ Iluminación del almacén (destellos de disparos) · 1.3.4 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.4/screenshots/WarehouseComparison.mp4)
 
 [▶ Movimiento de cámara (destellos de disparos) · 1.3.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.3/screenshots/Mount.mp4)
 

@@ -24,3 +24,4 @@ shader_parameter/metal = 0.0
 shader_parameter/relief = 0.54
 shader_parameter/day_scale = 1.0
 shader_parameter/family = 7
+shader_parameter/sorting_floor = true

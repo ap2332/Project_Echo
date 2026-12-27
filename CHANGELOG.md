@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.4 — Warehouse
+
+* Floor shading follows the fixed roof openings and the four storage rows.
+* The central lane has worn wheel paths. Cartons have different tints and edge wear.
+* A [camera test](reports/warehouse.md) compares the same areas before and after the change.
+
 ## 1.3.3 — Camera movement
 
 * The camera tilts in response to turning speed and lateral velocity. A damped spring controls its return.

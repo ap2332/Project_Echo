@@ -22,3 +22,4 @@ shader_parameter/metal = 0.0
 shader_parameter/relief = 0.28
 shader_parameter/day_scale = 1.0
 shader_parameter/family = 0
+shader_parameter/kraft = true

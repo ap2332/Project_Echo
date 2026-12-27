@@ -133,6 +133,10 @@ func _make(key: String) -> Material:
     shader.set_shader_parameter("family",spec[5])
     shader.set_shader_parameter("tile_m",spec[6] if spec.size()>6 else scan[1])
     shader.set_shader_parameter("weather",load("res://assets/decals/weather.png"))
+    if key in ["carton","cardboard"]:
+        shader.set_shader_parameter("kraft",true)
+    if key == "industrial_floor":
+        shader.set_shader_parameter("sorting_floor",true)
     if spec[5] in [1,2]:
         shader.set_shader_parameter("basins",load("res://assets/decals/catchment.png"))
     return shader

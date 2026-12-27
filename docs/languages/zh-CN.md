@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.3)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.4](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.4)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.3-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.4-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.4-linux-x86_64.zip)
+
+[▶ 仓库采光与货架阴影（含开火闪光） · 1.3.4 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.4/screenshots/WarehouseComparison.mp4)
 
 [▶ 镜头晃动（含开火闪光） · 1.3.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.3/screenshots/Mount.mp4)
 
