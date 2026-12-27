@@ -1,0 +1,1683 @@
+[
+  {
+    "id": "asphalt_04",
+    "name": "Asphalt 04",
+    "source": "https://polyhaven.com/a/asphalt_04",
+    "author": [
+      "Jenelle van Heerden",
+      "Sergej Majboroda"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      4039.9999618530273,
+      4039.9999618530273
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+        "path": "assets/textures/asphalt_04/asphalt_04_diff_2k.jpg",
+        "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_gl_2k.jpg",
+        "path": "assets/textures/asphalt_04/asphalt_04_nor_gl_2k.jpg",
+        "sha256": "16ab393a8e9135ff1f30545bc0bc46b7b7f79da8db881bcb0da22cd12d528257"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_arm_2k.jpg",
+        "path": "assets/textures/asphalt_04/asphalt_04_arm_2k.jpg",
+        "sha256": "c302965bb3c3efc151215a797b9996e941d68f1f167c514f15fb008bdcac2479"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_disp_2k.jpg",
+        "path": "assets/textures/asphalt_04/asphalt_04_disp_2k.jpg",
+        "sha256": "8cd3db77f2d618cb0c6ed46f043355541cc9e2b725fa335d10e0d2b0511f0aea"
+      }
+    ]
+  },
+  {
+    "id": "concrete_floor_worn_001",
+    "name": "Concrete Floor Worn 001",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      3000,
+      3000.000238418579
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+        "path": "assets/textures/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+        "sha256": "e29b45cdcd6d02fae3c087c456196ffa750779a9b62e7071aa3831dc322a0cc4"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_2k.jpg",
+        "path": "assets/textures/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_2k.jpg",
+        "sha256": "3b782137e34d63fd59b2e92b4e27b2ee4d082caf9dd23f00dc7ab4da5513daef"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+        "path": "assets/textures/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+        "sha256": "f239a75b8b816ceb85058933b6115e0fcd92e4709e9210e2b4f834f47d9fa7c6"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_disp_2k.jpg",
+        "path": "assets/textures/concrete_floor_worn_001/concrete_floor_worn_001_disp_2k.jpg",
+        "sha256": "793a833047c28b17344ca7543c32de39fb5d86d17e33ab380cf8639040d3a637"
+      }
+    ]
+  },
+  {
+    "id": "concrete_wall_006",
+    "name": "Concrete Wall 006",
+    "source": "https://polyhaven.com/a/concrete_wall_006",
+    "author": [
+      "Dario Barresi",
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_006/concrete_wall_006_diff_2k.jpg",
+        "path": "assets/textures/concrete_wall_006/concrete_wall_006_diff_2k.jpg",
+        "sha256": "daee26f5b5dae37e3fb2947c64f4045fd4e6d3b89884eb0d878ba6414746e8e8"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_006/concrete_wall_006_nor_gl_2k.jpg",
+        "path": "assets/textures/concrete_wall_006/concrete_wall_006_nor_gl_2k.jpg",
+        "sha256": "22bd9c17a6dfe3441f671cba1b40e2329767c79b6472004d1633aeac368d5210"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_006/concrete_wall_006_arm_2k.jpg",
+        "path": "assets/textures/concrete_wall_006/concrete_wall_006_arm_2k.jpg",
+        "sha256": "f1a60edecc22e1f6d0937ce4b65203e54a4b5d9abc720e5587d834a474ec6fe8"
+      }
+    ]
+  },
+  {
+    "id": "painted_plaster_wall",
+    "name": "Painted Plaster Wall",
+    "source": "https://polyhaven.com/a/painted_plaster_wall",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+        "path": "assets/textures/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+        "sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg",
+        "path": "assets/textures/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg",
+        "sha256": "2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+        "path": "assets/textures/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+        "sha256": "8d6a2e391e87130aabb1dc6fea23e6ebcc80aca6559a0aa82e57b75729055be5"
+      }
+    ]
+  },
+  {
+    "id": "concrete_floor_damaged_01",
+    "name": "Concrete Floor Damaged 01",
+    "source": "https://polyhaven.com/a/concrete_floor_damaged_01",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      5000,
+      5000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_damaged_01/concrete_floor_damaged_01_diff_2k.jpg",
+        "path": "assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_diff_2k.jpg",
+        "sha256": "f6ab492c91539c52d6e6312d4b3d90f27ce840c825f41577f8a53743f247156c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_damaged_01/concrete_floor_damaged_01_nor_gl_2k.jpg",
+        "path": "assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_nor_gl_2k.jpg",
+        "sha256": "5a3e4bdd6a5837b139931e10bfb8dbbb477003a79f24fd0bf2df944f42318c10"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_damaged_01/concrete_floor_damaged_01_arm_2k.jpg",
+        "path": "assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_arm_2k.jpg",
+        "sha256": "ff42c91c8ea45861e0ccdb34867c9261ee564f3b3102082062a76e77e099d150"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_damaged_01/concrete_floor_damaged_01_disp_2k.jpg",
+        "path": "assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_disp_2k.jpg",
+        "sha256": "6cd6a8bee3703b8e83dd9072eddaf62c8fc82deaa0ecff0f8e413d7fb850c560"
+      }
+    ]
+  },
+  {
+    "id": "concrete_slab_wall_02",
+    "name": "Concrete Slab Wall 02",
+    "source": "https://polyhaven.com/a/concrete_slab_wall_02",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2102.315902709961,
+      2102.315902709961
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall_02/concrete_slab_wall_02_diff_1k.jpg",
+        "path": "assets/textures/concrete_slab_wall_02/concrete_slab_wall_02_diff_1k.jpg",
+        "sha256": "9a8fa0596f3df64ed18f4e0b90c9fbb52af9ab189081fd91c4aaabda0a672724"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_1k.jpg",
+        "path": "assets/textures/concrete_slab_wall_02/concrete_slab_wall_02_nor_gl_1k.jpg",
+        "sha256": "11d235fe63e790f07c489530f3b8a7232dcfbfbaf46c6165923d71d03914d3e2"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_slab_wall_02/concrete_slab_wall_02_arm_1k.jpg",
+        "path": "assets/textures/concrete_slab_wall_02/concrete_slab_wall_02_arm_1k.jpg",
+        "sha256": "fd5a4999800ee8b631a42bd5f5b579be6cb89211eea63abeb905165de3daffa4"
+      }
+    ]
+  },
+  {
+    "id": "peeling_painted_wall",
+    "name": "Peeling Painted Wall",
+    "source": "https://polyhaven.com/a/peeling_painted_wall",
+    "author": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      1800.0000715255737,
+      1800.0000715255737
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_diff_1k.jpg",
+        "path": "assets/textures/peeling_painted_wall/peeling_painted_wall_diff_1k.jpg",
+        "sha256": "21455a65cae020ef32f79a00605eb706d7bbd2d47716485a94a3f6571460d254"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_nor_gl_1k.jpg",
+        "path": "assets/textures/peeling_painted_wall/peeling_painted_wall_nor_gl_1k.jpg",
+        "sha256": "c1d15c30b089861dbc2995492ec77cd64f530a35bb340879fe0dc86ec3bb9b5c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_arm_1k.jpg",
+        "path": "assets/textures/peeling_painted_wall/peeling_painted_wall_arm_1k.jpg",
+        "sha256": "17dd49cdda749812b781766cddad870cacfe50ad69e6be30d87ac139b8a3d26b"
+      }
+    ]
+  },
+  {
+    "id": "blue_plaster_weathered",
+    "name": "Blue Plaster Weathered",
+    "source": "https://polyhaven.com/a/blue_plaster_weathered",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg",
+        "path": "assets/textures/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg",
+        "sha256": "76a149dc21c5e53db9a61e7d65e9398fbaa217f9e75b4206695e32a05dc1e2d3"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg",
+        "path": "assets/textures/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg",
+        "sha256": "f329329b56dfeefee707cf04602148ba799ea4a97f32e3c38edf9f60185471f8"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_arm_1k.jpg",
+        "path": "assets/textures/blue_plaster_weathered/blue_plaster_weathered_arm_1k.jpg",
+        "sha256": "1ff5bf684667385c23f6414efbcef9c400dc575c1e90b588a82a1bca4388f0c8"
+      }
+    ]
+  },
+  {
+    "id": "rusty_painted_metal",
+    "name": "Rusty Painted Metal",
+    "source": "https://polyhaven.com/a/rusty_painted_metal",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2200.000047683716,
+      2200.000047683716
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_diff_1k.jpg",
+        "path": "assets/textures/rusty_painted_metal/rusty_painted_metal_diff_1k.jpg",
+        "sha256": "b086937b45c3628116a838363364a29bd3c5d2542cff906ec1d92d681ee80e15"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_nor_gl_1k.jpg",
+        "path": "assets/textures/rusty_painted_metal/rusty_painted_metal_nor_gl_1k.jpg",
+        "sha256": "f3372e2f60517df2d0e02c1472eb24071d95182d771c30b7ecd8e1b5142768bb"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_painted_metal/rusty_painted_metal_arm_1k.jpg",
+        "path": "assets/textures/rusty_painted_metal/rusty_painted_metal_arm_1k.jpg",
+        "sha256": "cd3ef3750348bd8afa552ac41120310f740cd4bfd3c303d81e68e3100bdf7fdd"
+      }
+    ]
+  },
+  {
+    "id": "metal_plate_02",
+    "name": "Metal Plate 02",
+    "source": "https://polyhaven.com/a/metal_plate_02",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+        "path": "assets/textures/metal_plate_02/metal_plate_02_diff_1k.jpg",
+        "sha256": "6e80877d0e9d5973d96298c6091df7ace906b0a6760afc4f3592e4855f3f1d4c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+        "path": "assets/textures/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+        "sha256": "58736fbb8aa4fc6690cf8152b174db65caf22a766375b625fb0087e1bc955bc7"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_arm_1k.jpg",
+        "path": "assets/textures/metal_plate_02/metal_plate_02_arm_1k.jpg",
+        "sha256": "e099a8385d53f4a515b7e0ce94f85d88657fcac49c23979474f5394b22dd550b"
+      }
+    ]
+  },
+  {
+    "id": "box_profile_metal_sheet",
+    "name": "Box Profile Metal Sheet",
+    "source": "https://polyhaven.com/a/box_profile_metal_sheet",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.jpg",
+        "path": "assets/textures/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.jpg",
+        "sha256": "c2c3643bb2e07554f805f56525ec2ffbc23117be95e324af46ac98f56fa7961f"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/box_profile_metal_sheet/box_profile_metal_sheet_nor_gl_1k.jpg",
+        "path": "assets/textures/box_profile_metal_sheet/box_profile_metal_sheet_nor_gl_1k.jpg",
+        "sha256": "9cc5ca3135164dbc4eef21cf12ea488b02ce7ec252dc2b803be14eb7c3719fcb"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/box_profile_metal_sheet/box_profile_metal_sheet_arm_1k.jpg",
+        "path": "assets/textures/box_profile_metal_sheet/box_profile_metal_sheet_arm_1k.jpg",
+        "sha256": "f5bd4d7d11f3042d50dfb38bfea7af01ec00142a527a452f37090dd1c7f93bf8"
+      }
+    ]
+  },
+  {
+    "id": "wood_planks_dirt",
+    "name": "Wood Planks Dirt",
+    "source": "https://polyhaven.com/a/wood_planks_dirt",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_dirt/wood_planks_dirt_diff_1k.jpg",
+        "path": "assets/textures/wood_planks_dirt/wood_planks_dirt_diff_1k.jpg",
+        "sha256": "230bb4aabaebde24ead3ae593a48f8f45e93705aaf3cfdc438589bb49c2a7af3"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_dirt/wood_planks_dirt_nor_gl_1k.jpg",
+        "path": "assets/textures/wood_planks_dirt/wood_planks_dirt_nor_gl_1k.jpg",
+        "sha256": "877bf561c0bc83a583238c5133c221026ff25052f8f567174c6b285af4b74f0e"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_dirt/wood_planks_dirt_arm_1k.jpg",
+        "path": "assets/textures/wood_planks_dirt/wood_planks_dirt_arm_1k.jpg",
+        "sha256": "a07318d2e53dfd574dd2751a9ea9367ab6a9e891e2f7f55aa4d7aea9f5e2fc27"
+      }
+    ]
+  },
+  {
+    "id": "plywood",
+    "name": "Plywood",
+    "source": "https://polyhaven.com/a/plywood",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      499.999940395355,
+      499.999940395355
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+        "path": "assets/textures/plywood/plywood_diff_1k.jpg",
+        "sha256": "800905650fc6cab2fe7c77c41851f8ea89669f1287ad5ce67c48f435654c0af8"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
+        "path": "assets/textures/plywood/plywood_nor_gl_1k.jpg",
+        "sha256": "a0d8459eb2586435790225440319586775c9b7dff8441062e077501fd0811e53"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_arm_1k.jpg",
+        "path": "assets/textures/plywood/plywood_arm_1k.jpg",
+        "sha256": "62b7b6290005dc2d2fc8c207a7ae0abb06961f27c2525955638cea711d6d9d72"
+      }
+    ]
+  },
+  {
+    "id": "fine_grained_wood",
+    "name": "Fine Grained Wood",
+    "source": "https://polyhaven.com/a/fine_grained_wood",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      600.0000238418579,
+      600.0000238418579
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+        "path": "assets/textures/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+        "sha256": "d171f45ef01bc6e239b00dfaa4961bcd27f7d8e93e3962da3bd3d0ce703d802c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+        "path": "assets/textures/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+        "sha256": "ba95eadc009818e161d0f753191f1bacc3fc861e593be0bc6d82b437f9ec8044"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_arm_1k.jpg",
+        "path": "assets/textures/fine_grained_wood/fine_grained_wood_arm_1k.jpg",
+        "sha256": "3928796cc98b380cd254dc67e9246e60027ef349edb5f75033cc6f3b34572450"
+      }
+    ]
+  },
+  {
+    "id": "old_linoleum_flooring_01",
+    "name": "Old Linoleum Flooring 01",
+    "source": "https://polyhaven.com/a/old_linoleum_flooring_01",
+    "author": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      1990.0001287460327,
+      1990.0001287460327
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.jpg",
+        "path": "assets/textures/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.jpg",
+        "sha256": "ad6a77cea42a24b94da2e7436e85db154e52644e37743f5907acd20482ece6b9"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_linoleum_flooring_01/old_linoleum_flooring_01_nor_gl_1k.jpg",
+        "path": "assets/textures/old_linoleum_flooring_01/old_linoleum_flooring_01_nor_gl_1k.jpg",
+        "sha256": "3509df9f71940e60df85e0b2a2d46951434958f89728393bdb92860b4e5ad70f"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_linoleum_flooring_01/old_linoleum_flooring_01_arm_1k.jpg",
+        "path": "assets/textures/old_linoleum_flooring_01/old_linoleum_flooring_01_arm_1k.jpg",
+        "sha256": "ed5973e29adb81070c132077f29b39c89f123d49a54af1134e5b2b9db151e6a6"
+      }
+    ]
+  },
+  {
+    "id": "grey_tiles",
+    "name": "Grey Tiles",
+    "source": "https://polyhaven.com/a/grey_tiles",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2200.000047683716,
+      2200.000047683716
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_tiles/grey_tiles_diff_1k.jpg",
+        "path": "assets/textures/grey_tiles/grey_tiles_diff_1k.jpg",
+        "sha256": "17369bca024842b44c25b57fa943ea7d676994245d1f029ef6b481c1d3bf8ae3"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_tiles/grey_tiles_nor_gl_1k.jpg",
+        "path": "assets/textures/grey_tiles/grey_tiles_nor_gl_1k.jpg",
+        "sha256": "3937ee2e30904351572aed1ebb30c2dcd07c1d38c377c73860df39845f0c401e"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_tiles/grey_tiles_arm_1k.jpg",
+        "path": "assets/textures/grey_tiles/grey_tiles_arm_1k.jpg",
+        "sha256": "6b7f2501b650d0740c95ba1870c50c2a07a42289afa434b152876ca577a68860"
+      }
+    ]
+  },
+  {
+    "id": "denim_fabric_04",
+    "name": "Denim Fabric 04",
+    "source": "https://polyhaven.com/a/denim_fabric_04",
+    "author": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      272.8973422962554,
+      269.3000137805939
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_diff_1k.jpg",
+        "path": "assets/textures/denim_fabric_04/denim_fabric_04_diff_1k.jpg",
+        "sha256": "fc2527c166196684e588ef858daf977285b6701a3c4a68ef71da0c8f01f00263"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_nor_gl_1k.jpg",
+        "path": "assets/textures/denim_fabric_04/denim_fabric_04_nor_gl_1k.jpg",
+        "sha256": "d042e595687ae08f3c8e1188d3ea8cd45dbbf5f7777d2538671d41f08e3d1f15"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_arm_1k.jpg",
+        "path": "assets/textures/denim_fabric_04/denim_fabric_04_arm_1k.jpg",
+        "sha256": "fc7ebe19687f90d2e306389615eed1df592e36a5a6d84e5221abcc414ee2063f"
+      }
+    ]
+  },
+  {
+    "id": "brown_leather",
+    "name": "Brown Leather",
+    "source": "https://polyhaven.com/a/brown_leather",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      400.0000059604645,
+      400.00003576278687
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg",
+        "path": "assets/textures/brown_leather/brown_leather_albedo_1k.jpg",
+        "sha256": "7e9e1d6566d1fd91d4ceb4966c4820361e85d53a7a828b6bab3b2a093a876cd1"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg",
+        "path": "assets/textures/brown_leather/brown_leather_nor_gl_1k.jpg",
+        "sha256": "506a0b7650c2dea285e247f26ed2d0d6ec38fc10dd584359f0d203e9c082236d"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_arm_1k.jpg",
+        "path": "assets/textures/brown_leather/brown_leather_arm_1k.jpg",
+        "sha256": "8f40d242830b2c1310470abfaf2df15f52658d01c21d97dd96f0679589677de1"
+      }
+    ]
+  },
+  {
+    "id": "sparse_grass",
+    "name": "Sparse Grass",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "author": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_diff_1k.jpg",
+        "path": "assets/textures/sparse_grass/sparse_grass_diff_1k.jpg",
+        "sha256": "ae94f2b34597b9108eefd88217f55eccaec6d6b382e858a478ee92df90e66617"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_nor_gl_1k.jpg",
+        "path": "assets/textures/sparse_grass/sparse_grass_nor_gl_1k.jpg",
+        "sha256": "1c840a24807346ddaaf94a5057aee4078fcec3a4cd84bfe45da7d3b480ef460b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sparse_grass/sparse_grass_arm_1k.jpg",
+        "path": "assets/textures/sparse_grass/sparse_grass_arm_1k.jpg",
+        "sha256": "209f6793060a176272ace42cabab21fdf21fe963f79267988320614b374414a8"
+      }
+    ]
+  },
+  {
+    "id": "gravel_ground_01",
+    "name": "Gravel Ground 01",
+    "source": "https://polyhaven.com/a/gravel_ground_01",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      3000,
+      3000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_diff_1k.jpg",
+        "path": "assets/textures/gravel_ground_01/gravel_ground_01_diff_1k.jpg",
+        "sha256": "c3a12b0e3a9399913158dd5cfa1d67ede066970acd1f99e5b89969ac13f89089"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_nor_gl_1k.jpg",
+        "path": "assets/textures/gravel_ground_01/gravel_ground_01_nor_gl_1k.jpg",
+        "sha256": "3a832b27276d1457031b164147434558bd245469dc27fd1ff6ae075bde0b12b2"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_arm_1k.jpg",
+        "path": "assets/textures/gravel_ground_01/gravel_ground_01_arm_1k.jpg",
+        "sha256": "cf78bb8dd9c0079874ebceba2cbb58fc3eccf03d84204b3fccdcf0549b808e03"
+      }
+    ]
+  },
+  {
+    "id": "dark_wood",
+    "name": "Dark Wood",
+    "source": "https://polyhaven.com/a/dark_wood",
+    "author": [
+      "Dario Barresi",
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000,
+      2000
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_diff_1k.jpg",
+        "path": "assets/textures/dark_wood/dark_wood_diff_1k.jpg",
+        "sha256": "d68da31655bf47024af893156a6a01a6c95bb60f55d97e2dc9bdd47be320e5b5"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_nor_gl_1k.jpg",
+        "path": "assets/textures/dark_wood/dark_wood_nor_gl_1k.jpg",
+        "sha256": "c42541f1bda0a14b39f120c24407eeba699af8ac85b371c7cef98ffd7d7b13bf"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_arm_1k.jpg",
+        "path": "assets/textures/dark_wood/dark_wood_arm_1k.jpg",
+        "sha256": "01553cfe4659fa391ca05e0baf6e4f7f239927715ae2fd2cebec1413a69da1d6"
+      }
+    ]
+  },
+  {
+    "id": "rough_wood",
+    "name": "Rough Wood",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Architectural and prop surfaces",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      500,
+      500
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+        "path": "assets/textures/rough_wood/rough_wood_diff_1k.jpg",
+        "sha256": "abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+        "path": "assets/textures/rough_wood/rough_wood_nor_gl_1k.jpg",
+        "sha256": "3d1c6f098b66d93e52071b41834dd14a424d8cd2f7c4130c62dc062acfa65011"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg",
+        "path": "assets/textures/rough_wood/rough_wood_arm_1k.jpg",
+        "sha256": "3d64915bf2898e6068fa4a55f9ffdd3361170265b47e145852eb3ef5e6196560"
+      }
+    ]
+  },
+  {
+    "id": "kloofendal_overcast_puresky",
+    "name": "Kloofendal Overcast (Pure Sky)",
+    "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "author": [
+      "Greg Zaal"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Overcast daylight and image-based reflections",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": null,
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_overcast_puresky_4k.hdr",
+        "path": "assets/hdri/kloofendal_overcast_puresky_4k.hdr",
+        "sha256": "77ade807bd208195073a51b970dea574fa70cd80cf666aeedf5cd416ab5c8abd"
+      }
+    ]
+  },
+  {
+    "id": "utility_box_01",
+    "name": "Utility Box 01",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "author": [
+      "James Ray Cock"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      520.0002193450928,
+      431.999996304512,
+      1120.3334331512451
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/utility_box_01/utility_box_01_1k.gltf",
+        "path": "assets/models/industrial/utility_box_01/utility_box_01.gltf",
+        "sha256": "5b9f8c45f2640c9dd831dc3450529e45b24c987208ddcf73010fe717ce8c454e"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/utility_box_01/utility_box_01_diff_1k.jpg",
+        "path": "assets/models/industrial/utility_box_01/textures/utility_box_01_diff_1k.jpg",
+        "sha256": "6a703a4cdf20c3fc3d0400fa815e5a1834836c96c207bdb57ba9e4a5db3a5532"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/utility_box_01/utility_box_01_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/utility_box_01/textures/utility_box_01_nor_gl_1k.jpg",
+        "sha256": "1c4e377906c13e864c9c7ffbd31a7d86075f28b948bf54872d6ad3ab38a08124"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/utility_box_01/utility_box_01_arm_1k.jpg",
+        "path": "assets/models/industrial/utility_box_01/textures/utility_box_01_arm_1k.jpg",
+        "sha256": "e65428774e94b6a8aeb7a23802e0af8f1568952ea79e21a7a3475b957e34956b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/utility_box_01/utility_box_01.bin",
+        "path": "assets/models/industrial/utility_box_01/utility_box_01.bin",
+        "sha256": "e4249eb754d7802154eed36bb12070dc24c90fc331f355d60ef7570d61fc0f5c"
+      }
+    ]
+  },
+  {
+    "id": "cardboard_box_01",
+    "name": "Cardboard Box 01",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "author": [
+      "Rahul Chaudhary"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      387.02359795570374,
+      515.8704221248627,
+      341.7995423078537
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf",
+        "path": "assets/models/industrial/cardboard_box_01/cardboard_box_01.gltf",
+        "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_arm_1k.jpg",
+        "path": "assets/models/industrial/cardboard_box_01/textures/cardboard_box_01_arm_1k.jpg",
+        "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+        "path": "assets/models/industrial/cardboard_box_01/cardboard_box_01.bin",
+        "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_diff_1k.jpg",
+        "path": "assets/models/industrial/cardboard_box_01/textures/cardboard_box_01_diff_1k.jpg",
+        "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/cardboard_box_01/textures/cardboard_box_01_nor_gl_1k.jpg",
+        "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb"
+      }
+    ]
+  },
+  {
+    "id": "korean_fire_extinguisher_01",
+    "name": "Korean Fire Extinguisher 01",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "author": [
+      "UM JOORIN"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      279.957577586174,
+      367.44324862957,
+      659.2507164176169
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/korean_fire_extinguisher_01.gltf",
+        "sha256": "565f9e41909165c2bead24b722746e29ba55e8eb5e541f61fe0d1ef7e66d2ecf"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_nor_gl_1k.jpg",
+        "sha256": "caaa26dd438e827e994c69605091d58ecc6a152813ece776cc561e0b24a8433a"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_diff_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_diff_1k.jpg",
+        "sha256": "2d56948aa72a9bad6133db3e6b17fa0df1a56cdf25db4b7e21e6ceb21999a038"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_nor_gl_1k.jpg",
+        "sha256": "b6ba7a7cafa04557c93dc63b44260b635863f0a95f8ba1445b75758dac3443d3"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_arm_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_arm_1k.jpg",
+        "sha256": "542b45184bb0ea66cdd2f180792148c45d45862a12f1ac341f798e53029015b9"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_diff_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_diff_1k.jpg",
+        "sha256": "ca7e49959126aa51e2d4ab440aeb9f7ff17a8a6d025b116f6327f2343ee041af"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_nor_gl_1k.jpg",
+        "sha256": "3b299c54cb9b6f72d4f79e6ecd2f8cfcc618292c87881de1d17892b5ca668896"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_arm_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_arm_1k.jpg",
+        "sha256": "412712fddc3654d801949889f78c9ee92d8855624a1fe1057be29a38e766bda0"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/korean_fire_extinguisher_01/korean_fire_extinguisher_01.bin",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/korean_fire_extinguisher_01.bin",
+        "sha256": "a460dd65b63477bb641196d77393258af0c8a6e2a64728156cb45d92658c86bd"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_diff_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_diff_1k.jpg",
+        "sha256": "2d874513cfb6d7485b67e936ee32e7af14992da6a5eedf980dbdfc32a2119987"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_arm_1k.jpg",
+        "path": "assets/models/industrial/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_arm_1k.jpg",
+        "sha256": "2c8fa0a85d5acc5f4e784ecefd8bfd16e1aafd112e553bfcece0c81c9b129eea"
+      }
+    ]
+  },
+  {
+    "id": "WetFloorSign_01",
+    "name": "Wet Floor Sign 01",
+    "source": "https://polyhaven.com/a/WetFloorSign_01",
+    "author": [
+      "Fran Calvente"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      300.0548481941223,
+      358.5093021392822,
+      629.5440040994436
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+        "path": "assets/models/industrial/WetFloorSign_01/WetFloorSign_01.gltf",
+        "sha256": "ba5b10d2de7bb60b77dc3e44a96446181a078e35597947a490a4b6de906059e4"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WetFloorSign_01/WetFloorSign_01_arm_1k.jpg",
+        "path": "assets/models/industrial/WetFloorSign_01/textures/WetFloorSign_01_arm_1k.jpg",
+        "sha256": "6cd1d7c6648c36d2d66a7ddfc620ea78374ac770a5726f879b6914366e133e1a"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WetFloorSign_01/WetFloorSign_01_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/WetFloorSign_01/textures/WetFloorSign_01_nor_gl_1k.jpg",
+        "sha256": "62269358f3b30569783c1872613d1d70d5eda36babe5b5f04fcfd5e92de1af62"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/WetFloorSign_01/WetFloorSign_01_diff_1k.jpg",
+        "path": "assets/models/industrial/WetFloorSign_01/textures/WetFloorSign_01_diff_1k.jpg",
+        "sha256": "01e18486a858defc0f44a73ec5037c4bee770bae88e7fed5beb6877df120fa90"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/WetFloorSign_01/WetFloorSign_01.bin",
+        "path": "assets/models/industrial/WetFloorSign_01/WetFloorSign_01.bin",
+        "sha256": "d23cdec8975ac452d64ae97b08f1eecd22e38f052bd5d588d352dbc0f0373af0"
+      }
+    ]
+  },
+  {
+    "id": "portable_generator",
+    "name": "Portable Generator",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "author": [
+      "James Ray Cock"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      818.3408081531525,
+      564.0000104904175,
+      576.9232391612604
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/portable_generator/portable_generator_1k.gltf",
+        "path": "assets/models/industrial/portable_generator/portable_generator.gltf",
+        "sha256": "d5afe27834f824dfe753391713c45be03479e8100831f320796030531f61b848"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_generator/portable_generator_spec_1k.jpg",
+        "path": "assets/models/industrial/portable_generator/textures/portable_generator_spec_1k.jpg",
+        "sha256": "acf30e81c367898eb846f353d77e404f6831ac23bf071e0e718fddb8881b86cb"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_generator/portable_generator_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/portable_generator/textures/portable_generator_nor_gl_1k.jpg",
+        "sha256": "8a868edab1a2f5ffa50b2b1680c2c342491b3eeeac443734178c445c7286c25d"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_generator/portable_generator_diff_1k.jpg",
+        "path": "assets/models/industrial/portable_generator/textures/portable_generator_diff_1k.jpg",
+        "sha256": "32acc300105a2df2290d872889b24e1b29ff1ca2c56c0a0cf8fbba0c5966a063"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_generator/portable_generator_arm_1k.jpg",
+        "path": "assets/models/industrial/portable_generator/textures/portable_generator_arm_1k.jpg",
+        "sha256": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/portable_generator/portable_generator.bin",
+        "path": "assets/models/industrial/portable_generator/portable_generator.bin",
+        "sha256": "fb7dcfedec1331ad541569e4ca8d4157284b2164084b7fe5a97928d4abc0ea2d"
+      }
+    ]
+  },
+  {
+    "id": "Barrel_02",
+    "name": "Barrel 02",
+    "source": "https://polyhaven.com/a/Barrel_02",
+    "author": [
+      "Jorge Camacho"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      488.17557096481323,
+      484.6164435148239,
+      879.9999924376607
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Barrel_02/Barrel_02_1k.gltf",
+        "path": "assets/models/industrial/Barrel_02/Barrel_02.gltf",
+        "sha256": "82204368af4d7211c440e7ebcd30979f48ba349d4439f3bf0212f86d4ba5d9d8"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Barrel_02/Barrel_02_arm_1k.jpg",
+        "path": "assets/models/industrial/Barrel_02/textures/Barrel_02_arm_1k.jpg",
+        "sha256": "bd69aa2c5c069482cb48a14aed1f3a1d079bd868d865247206427df5a53202e3"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/Barrel_02/Barrel_02.bin",
+        "path": "assets/models/industrial/Barrel_02/Barrel_02.bin",
+        "sha256": "a9a848743a7616710e2b3aee0b61c6fb69abc3910a150856ad21776a6089f29a"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Barrel_02/Barrel_02_diff_1k.jpg",
+        "path": "assets/models/industrial/Barrel_02/textures/Barrel_02_diff_1k.jpg",
+        "sha256": "2dd828ce25b5b6b0ffc9b7901d1778767f1897be1c8004f4ec047fc91742cf12"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Barrel_02/Barrel_02_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/Barrel_02/textures/Barrel_02_nor_gl_1k.jpg",
+        "sha256": "f7029669d04979d20bbe1a80d34e689aff4b1ebe1bcc37a3ee62c8e384229a77"
+      }
+    ]
+  },
+  {
+    "id": "wooden_crate_01",
+    "name": "Wooden Crate 01",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "author": [
+      "James Ray Cock"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      825.2729177474976,
+      408.9537411928177,
+      349.6182831004262
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+        "path": "assets/models/industrial/wooden_crate_01/wooden_crate_01.gltf",
+        "sha256": "fd9c6073acfc671e12b64666053f2805ae33aff5d3dbbcfe5c97c08c06644927"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+        "path": "assets/models/industrial/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+        "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg",
+        "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+        "path": "assets/models/industrial/wooden_crate_01/wooden_crate_01.bin",
+        "sha256": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+        "path": "assets/models/industrial/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg",
+        "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679"
+      }
+    ]
+  },
+  {
+    "id": "industrial_storage_cart",
+    "name": "Industrial Storage Cart",
+    "source": "https://polyhaven.com/a/industrial_storage_cart",
+    "author": [
+      "Jule Bielitz"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      1603.3486723899841,
+      1102.7454733848572,
+      1377.3844093084335
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_storage_cart/industrial_storage_cart_1k.gltf",
+        "path": "assets/models/industrial/industrial_storage_cart/industrial_storage_cart.gltf",
+        "sha256": "f420b66b2e56513542b9598f038eb5f5ce120746735997807e58552049884043"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_storage_cart/industrial_storage_cart_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/industrial_storage_cart/textures/industrial_storage_cart_nor_gl_1k.jpg",
+        "sha256": "a4fcd4309516e6005b5f3636399bd801df72fc75986831fad9cc5c31b737070a"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_storage_cart/industrial_storage_cart_diff_1k.jpg",
+        "path": "assets/models/industrial/industrial_storage_cart/textures/industrial_storage_cart_diff_1k.jpg",
+        "sha256": "7e779d7f7385307ebb332aec41bafff10c21972aaf92382f30cacb16957e7d37"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_storage_cart/industrial_storage_cart_arm_1k.jpg",
+        "path": "assets/models/industrial/industrial_storage_cart/textures/industrial_storage_cart_arm_1k.jpg",
+        "sha256": "956ee8d02021aba0b5fdbf393029b0aaabd7d29076caa3a5678e394f79adcca1"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/industrial_storage_cart/industrial_storage_cart.bin",
+        "path": "assets/models/industrial/industrial_storage_cart/industrial_storage_cart.bin",
+        "sha256": "ae46bc3aceda8234515054b3b4595db14e7eb72148100b5c2cafe1de7393410c"
+      }
+    ]
+  },
+  {
+    "id": "metal_toolbox",
+    "name": "Metal Toolbox",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "author": [
+      "Mateusz Sadek"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      400.0099003314972,
+      292.32875257730484,
+      347.10586071014404
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_toolbox/metal_toolbox_1k.gltf",
+        "path": "assets/models/industrial/metal_toolbox/metal_toolbox.gltf",
+        "sha256": "9b8d240f1e41e83119771a063e4f4b4bb9ddfefd47f9f5baeda998107aa135c5"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/metal_toolbox/textures/metal_toolbox_nor_gl_1k.jpg",
+        "sha256": "7ba19a233bcfff9c3d95b62c3a992c8e19cb2d6355c98d6e12bdc756a8af44cf"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_diff_1k.jpg",
+        "path": "assets/models/industrial/metal_toolbox/textures/metal_toolbox_diff_1k.jpg",
+        "sha256": "21e1d21880e49db3fde0457d53b78a70db61234a201da9f0181dd0880b110473"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_toolbox/metal_toolbox_arm_1k.jpg",
+        "path": "assets/models/industrial/metal_toolbox/textures/metal_toolbox_arm_1k.jpg",
+        "sha256": "97676b2324b105b710904b20bfdeb32bfce3c6b4ccaaf215827b37961fc22763"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/metal_toolbox/metal_toolbox.bin",
+        "path": "assets/models/industrial/metal_toolbox/metal_toolbox.bin",
+        "sha256": "fe5551028e5b398c78c86911abf549010f83831c30b01593ca3eb3d8ba7ceae7"
+      }
+    ]
+  },
+  {
+    "id": "fire_alarm",
+    "name": "Fire Alarm",
+    "source": "https://polyhaven.com/a/fire_alarm",
+    "author": [
+      "Slinc"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "industrial",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      99.44874793291092,
+      26.374715380370617,
+      143.64254474639893
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_alarm/fire_alarm_1k.gltf",
+        "path": "assets/models/industrial/fire_alarm/fire_alarm.gltf",
+        "sha256": "4a924f45a0f23036a938e06a251677f9654f39507f0e13d06cc4a0b05c83b959"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_alarm/fire_alarm_nor_gl_1k.jpg",
+        "path": "assets/models/industrial/fire_alarm/textures/fire_alarm_nor_gl_1k.jpg",
+        "sha256": "45aa3e47120decf5a28e81a2586e3a4c8d6cdb10ba5ceed66d905de74fe1dbb7"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_alarm/fire_alarm_diff_1k.jpg",
+        "path": "assets/models/industrial/fire_alarm/textures/fire_alarm_diff_1k.jpg",
+        "sha256": "fc0558110922f7f5ae83e488b913857b576946a33ef46c89886f7c6de722e660"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_alarm/fire_alarm_arm_1k.jpg",
+        "path": "assets/models/industrial/fire_alarm/textures/fire_alarm_arm_1k.jpg",
+        "sha256": "b98f4fe9f190b74581cdff5a9e075d42cd48c16c5f9aba321c5dfe8ce93058a7"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fire_alarm/fire_alarm.bin",
+        "path": "assets/models/industrial/fire_alarm/fire_alarm.bin",
+        "sha256": "f65b6fe5ed53c248497fe833ac66d5b8c452e28db4b02b8d1b67109fcc2ce132"
+      }
+    ]
+  },
+  {
+    "id": "metal_office_desk",
+    "name": "Metal Office Desk",
+    "source": "https://polyhaven.com/a/metal_office_desk",
+    "author": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "furniture",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2000.0003576278687,
+      947.2135305404663,
+      787.5000089406967
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_office_desk/metal_office_desk_1k.gltf",
+        "path": "assets/models/furniture/metal_office_desk/metal_office_desk.gltf",
+        "sha256": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_nor_gl_1k.jpg",
+        "path": "assets/models/furniture/metal_office_desk/textures/metal_office_desk_nor_gl_1k.jpg",
+        "sha256": "f57eb004937e46392151b803e0cb1d88983958d01ad11d93df78a82cfcc6c407"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_diff_1k.jpg",
+        "path": "assets/models/furniture/metal_office_desk/textures/metal_office_desk_diff_1k.jpg",
+        "sha256": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_arm_1k.jpg",
+        "path": "assets/models/furniture/metal_office_desk/textures/metal_office_desk_arm_1k.jpg",
+        "sha256": "752916dd9bf8a163dc7e0d3673900791ee6d558bbe23894263ac92b42387f51b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_office_desk/metal_office_desk.bin",
+        "path": "assets/models/furniture/metal_office_desk/metal_office_desk.bin",
+        "sha256": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767"
+      }
+    ]
+  },
+  {
+    "id": "office_notepads",
+    "name": "Office Notepads",
+    "source": "https://polyhaven.com/a/office_notepads",
+    "author": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "furniture",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      1102.7901768684387,
+      659.8375737667084,
+      21.99999988079071
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/office_notepads/office_notepads_1k.gltf",
+        "path": "assets/models/furniture/office_notepads/office_notepads.gltf",
+        "sha256": "dec1bd1f656e21bbda8957bcd19a715b1d1fbc5f9f153ada7ccdaf8407d97411"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_nor_gl_1k.jpg",
+        "path": "assets/models/furniture/office_notepads/textures/office_notepads_nor_gl_1k.jpg",
+        "sha256": "d6be173e3c16755e3c163724b205114f0dc93ff2d6a746b819815f4100432018"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_diff_1k.jpg",
+        "path": "assets/models/furniture/office_notepads/textures/office_notepads_diff_1k.jpg",
+        "sha256": "6cce5f76748a73954a9158904b6d26319f028f796166c140b3cbf0bbb7c62727"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_arm_1k.jpg",
+        "path": "assets/models/furniture/office_notepads/textures/office_notepads_arm_1k.jpg",
+        "sha256": "a4a1c7356075ab0de890ae7de0397a0b4c35f6dd7feacafe3a32e773b76c7e68"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/office_notepads/office_notepads.bin",
+        "path": "assets/models/furniture/office_notepads/office_notepads.bin",
+        "sha256": "4095356347a19a2e64ee2f5cee46d50d9bdf7c52f617573bca94cfe6e494842c"
+      }
+    ]
+  },
+  {
+    "id": "weed_plant_02",
+    "name": "Weed Plant 02",
+    "source": "https://polyhaven.com/a/weed_plant_02",
+    "author": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "vegetation",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      2125.253051519394,
+      290.9194082021713,
+      75.0729264691472
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/weed_plant_02/weed_plant_02_1k.gltf",
+        "path": "assets/models/vegetation/weed_plant_02/weed_plant_02.gltf",
+        "sha256": "20fe9aa14ec8160de54d8027422ce6db93bcc6211299509067ee3edbceff218b"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_nor_gl_1k.jpg",
+        "path": "assets/models/vegetation/weed_plant_02/textures/weed_plant_02_nor_gl_1k.jpg",
+        "sha256": "53e277362656eaea87a59bc7c5b551e73d2cdb5b852b21d0ffb84becfc7b941d"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_diff_1k.jpg",
+        "path": "assets/models/vegetation/weed_plant_02/textures/weed_plant_02_diff_1k.jpg",
+        "sha256": "6bcbf7f0b8eaf5156b9021f998dd9233ba4b095aa590f3621b94f47550e21eb9"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/weed_plant_02/weed_plant_02_arm_1k.jpg",
+        "path": "assets/models/vegetation/weed_plant_02/textures/weed_plant_02_arm_1k.jpg",
+        "sha256": "82dd00b135a605aecf09d46bdaa6e71cdfc221d7b53e20e6f446da6e9e5bf942"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/weed_plant_02/weed_plant_02.bin",
+        "path": "assets/models/vegetation/weed_plant_02/weed_plant_02.bin",
+        "sha256": "2b77b91a881055365a56156e8a131277187f72b82c1d55806bb5b0a5053e5e9d"
+      }
+    ]
+  },
+  {
+    "id": "shrub_02",
+    "name": "Shrub 02",
+    "source": "https://polyhaven.com/a/shrub_02",
+    "author": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "downloaded_utc": "2026-12-27",
+    "usage": "vegetation",
+    "changes": "Original files. Instance scales and material parameters are set in Godot.",
+    "dimensions_mm": [
+      5340.904712677002,
+      2060.703456401825,
+      2070.5229938030243
+    ],
+    "files": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_02/shrub_02_1k.gltf",
+        "path": "assets/models/vegetation/shrub_02/shrub_02.gltf",
+        "sha256": "99de0a70fe88ad414615cc8d8e020617c8512e2abfe08b911b153a6fcc40d93e"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_02/shrub_02_arm_1k.jpg",
+        "path": "assets/models/vegetation/shrub_02/textures/shrub_02_arm_1k.jpg",
+        "sha256": "7186bf604d5c02f873aef6de2346cc06b6fa48f47d054edbef36d2c3772c0890"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_02/shrub_02_nor_gl_1k.jpg",
+        "path": "assets/models/vegetation/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+        "sha256": "54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_02/shrub_02.bin",
+        "path": "assets/models/vegetation/shrub_02/shrub_02.bin",
+        "sha256": "5c1b79da1cfdbac90599542ccd1f75ba433a3a4d356b1ea03655adb39b0e2c96"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_02/shrub_02_diff_1k.jpg",
+        "path": "assets/models/vegetation/shrub_02/textures/shrub_02_diff_1k.jpg",
+        "sha256": "9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8"
+      }
+    ]
+  },
+  {
+    "name": "Barlow Condensed",
+    "author": "The Barlow Project Authors",
+    "license": "OFL-1.1",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Interface, signs and equipment labels",
+    "changes": "Filenames only",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf",
+        "path": "assets/fonts/barlow_condensed_semibold.ttf",
+        "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt",
+        "path": "assets/fonts/barlow_OFL.txt",
+        "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      }
+    ]
+  },
+  {
+    "name": "IBM Plex Mono",
+    "author": "IBM Corp.",
+    "license": "OFL-1.1",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Interface, signs and equipment labels",
+    "changes": "Filenames only",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf",
+        "path": "assets/fonts/plex_mono_medium.ttf",
+        "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+        "path": "assets/fonts/plex_OFL.txt",
+        "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+      }
+    ]
+  },
+  {
+    "name": "LICENSE.txt",
+    "author": "Godot contributors",
+    "license": "MIT and included notices",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Redistribution notices",
+    "changes": "Filename only",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/godotengine/godot/4.8-stable/LICENSE.txt",
+        "path": "docs/licenses/Godot.txt",
+        "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+      }
+    ]
+  },
+  {
+    "name": "COPYRIGHT.txt",
+    "author": "Godot contributors",
+    "license": "MIT and included notices",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Redistribution notices",
+    "changes": "Filename only",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/godotengine/godot/4.8-stable/COPYRIGHT.txt",
+        "path": "docs/licenses/Godot-COPYRIGHT.txt",
+        "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a"
+      }
+    ]
+  },
+  {
+    "name": "Calder sound effects",
+    "author": "Project Echo with OpenAI Sound",
+    "source": "Generated locally stored original outputs, no download URL",
+    "license": "Project terms to the extent permitted",
+    "downloaded_utc": "2026-12-27",
+    "usage": "Location beds, equipment, UI, contacts and interactions",
+    "changes": "Trimming, level, filtering, loop crossfades and encoding. See tools/import/foley.py.",
+    "files": [
+      {
+        "path": "assets/audio/blocked.wav",
+        "sha256": "99f309a7d5da6c9e64d1b7e414619a2fee4de87f2367d2066dde9f45bad02f68"
+      },
+      {
+        "path": "assets/audio/close.wav",
+        "sha256": "a863c75c3f7bf47a3600f1a7f76e67c9cde0f3dbf94ea5ee3b13e9967e0b8014"
+      },
+      {
+        "path": "assets/audio/drain.ogg",
+        "sha256": "626f2e1d645b43937f97e1144e8563f3def39ade255189485f01dfa8cfbed3a9"
+      },
+      {
+        "path": "assets/audio/drip.ogg",
+        "sha256": "33e94c2ae1c2ff1accdbb7430fec11202d858a53131cb988f376388c02e0cfa0"
+      },
+      {
+        "path": "assets/audio/gear.wav",
+        "sha256": "bedd0b1f96639e26f8294c9d346e821f37feb63b586288543231ea18e1a5a6a0"
+      },
+      {
+        "path": "assets/audio/hall.ogg",
+        "sha256": "b81ec0cc24aaad2ef0057e24c0665fced319ad790dc1545c673bc1d918e35280"
+      },
+      {
+        "path": "assets/audio/hum.ogg",
+        "sha256": "c1e78a90463bc19be09f23d30a2526d383d8429d82ab0defa80ecfa884aecb68"
+      },
+      {
+        "path": "assets/audio/indoor.ogg",
+        "sha256": "6e513640903fdc8d5cf54ed79e3949b1828f9ed93e41a4b74c52bee5ebda47b1"
+      },
+      {
+        "path": "assets/audio/open.wav",
+        "sha256": "ef0e5ac65a7ec68df602361773d5df2eda446951b0a049383dbeecb4fcb5a211"
+      },
+      {
+        "path": "assets/audio/ping.ogg",
+        "sha256": "208307bb6b32f815b9d5c733ac3f86f4df5b879614ec2a853bc488aeb1eb771f"
+      },
+      {
+        "path": "assets/audio/power.wav",
+        "sha256": "ff1c2e171101c79b6ca4af010f50f24ea02106ea4517ccc1fe55924ce105f0b6"
+      },
+      {
+        "path": "assets/audio/step_asphalt_1.wav",
+        "sha256": "c8351dd5511ab7725e6c756646bcc4226059f688cf4d37127ed2e381ac84f584"
+      },
+      {
+        "path": "assets/audio/step_asphalt_2.wav",
+        "sha256": "71d65767cc21809910b636047b9d0e8448a120697e8a942a06768dfa779beecd"
+      },
+      {
+        "path": "assets/audio/step_asphalt_3.wav",
+        "sha256": "c85b00578aa61ab0a3f71fb233d05fe1405cf3d0d532a7c34e81b3af910a822f"
+      },
+      {
+        "path": "assets/audio/step_concrete_1.wav",
+        "sha256": "b2e0c2e4ca9339502c821be7ae508a7d5685cea509b84b30e49b4e1540f20bdb"
+      },
+      {
+        "path": "assets/audio/step_concrete_2.wav",
+        "sha256": "ea877c0fd7c5c2fe8b461409e4381f9192117fb6fe2dc557a53d18739344629f"
+      },
+      {
+        "path": "assets/audio/step_concrete_3.wav",
+        "sha256": "453360ac060b0882bd041ff48d2391edc871d7ac0c03c122f3fa15d1297abb4f"
+      },
+      {
+        "path": "assets/audio/step_metal_1.wav",
+        "sha256": "52dd841bb2659d2fa5d314c93366ceba70c1727b93b706b905a42bc1b62f1c00"
+      },
+      {
+        "path": "assets/audio/step_metal_2.wav",
+        "sha256": "d43af2a449d1f79d28091c66174c2c96eeeea36005d25cb38ec0d684dc388dec"
+      },
+      {
+        "path": "assets/audio/step_metal_3.wav",
+        "sha256": "a661f7e78a72c43352877f8f50d0b3887e1ac9e700710662ba461f3ee345dd4e"
+      },
+      {
+        "path": "assets/audio/step_soil_1.wav",
+        "sha256": "f7b7e9904309b73e206124c292c98a56931abe19f74c471b89bd7081a90adcf6"
+      },
+      {
+        "path": "assets/audio/step_soil_2.wav",
+        "sha256": "939943017ab131c0d946e250ebca5a9ffd9ae783bebd7f114cd3e32e9525a118"
+      },
+      {
+        "path": "assets/audio/step_soil_3.wav",
+        "sha256": "b9867dcd0148ef9a3e088674ee15d8d5f6ac07b67d23fe20ae8c3dc202eeec8f"
+      },
+      {
+        "path": "assets/audio/step_tile_1.wav",
+        "sha256": "abfe7f2fd8e7341438dcb14e29fd3dc94eaca2f882034aceeaefeb44e3e3ec19"
+      },
+      {
+        "path": "assets/audio/step_tile_2.wav",
+        "sha256": "79cbac9b48f69b35826809d54b913894ca9f5b78e909cc33bfcc24171c0df49f"
+      },
+      {
+        "path": "assets/audio/step_tile_3.wav",
+        "sha256": "a4e4abde1e2d668bff29ad9474960281d836b71b0a42618827932b8c1d358bdc"
+      },
+      {
+        "path": "assets/audio/step_wet_1.wav",
+        "sha256": "cb4499bb6d8ffd722508b8d04334caf1fbc777995b756a2f6374dfb1fed0d198"
+      },
+      {
+        "path": "assets/audio/step_wet_2.wav",
+        "sha256": "ffc9d08042c7b78360478bb41c04e60344327d7012bcf67afaf9ae677a0c9b34"
+      },
+      {
+        "path": "assets/audio/step_wet_3.wav",
+        "sha256": "041adc512637adb8f71a69766e24c8f83327088a3eaebe94e76e1a23f6939921"
+      },
+      {
+        "path": "assets/audio/step_wood_1.wav",
+        "sha256": "09836cde79ed3f5805bf27cf64bbb31880bd857a8dfbd3e46a03e40584cb0c60"
+      },
+      {
+        "path": "assets/audio/step_wood_2.wav",
+        "sha256": "e8df788c81c0c55f02cae369ddf3d4d96b0f13f2904f4558ccc2be71c20bc5b1"
+      },
+      {
+        "path": "assets/audio/step_wood_3.wav",
+        "sha256": "1dfae2812656f1d5bb2eb54b1fe3385949f29909b67e80a64420ee4ea9db49ad"
+      },
+      {
+        "path": "assets/audio/switch.wav",
+        "sha256": "82db0594d41ba3910ec8ff77d05c6728f3977e322d299adde64c0e297631b438"
+      },
+      {
+        "path": "assets/audio/torch.wav",
+        "sha256": "725943451a151f9a4ed72ca377642258e0069cc4539f7fb7e3b382cc4d277244"
+      },
+      {
+        "path": "assets/audio/ui.wav",
+        "sha256": "f381eddbc9d2e03d46b9de48b1e642e78d421aa19d8063a953f9058e5468b0f0"
+      },
+      {
+        "path": "assets/audio/wind.ogg",
+        "sha256": "601a33237d60a71de432d54a2e07f69f6a91b306d40dc51692a84faa23417211"
+      }
+    ]
+  }
+]
