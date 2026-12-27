@@ -104,10 +104,16 @@ func _start() -> void:
 	_expect(gear._sky_fill > .99, "Return to open sky")
 	_expect(gear.hands.get_child_count() == 5, "Both arms, two instruments and sight")
 	var valid := true
+	var cloth := {}
 	for mesh: MeshInstance3D in gear.hands.get_children():
 		valid = valid and mesh.layers == 2 and mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		for surface in mesh.mesh.get_surface_count():
-			valid = valid and mesh.get_surface_override_material(surface) != null
+			var override: Material = mesh.get_surface_override_material(surface)
+			valid = valid and override != null
+			if override is ShaderMaterial and override.get_shader_parameter("woven"):
+				var source: Material = mesh.mesh.surface_get_material(surface)
+				cloth[source.resource_name.trim_prefix("Echo_")] = true
+	_expect(cloth.has_all(["Sleeve", "Seam", "Glove", "Pipe"]) and cloth.size() == 4, "Cloth finish only on woven surfaces")
 	_expect(valid, "Surface overrides, reflection mask and shadows")
 	var base: Transform3D = gear.hands.transform
 	await _shot("01_idle")

@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.3.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.5)
+[English](../../README.md) · [日本語](./ja.md) · [v1.3.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.6)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.5-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-linux-x86_64.zip)
+
+[▶ 日陰の生地の質感 （発砲時に閃光あり） · 1.3.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.6/screenshots/ClothComparison.mp4)
 
 [▶ 日陰での装備の見え方（発砲時に閃光あり） · 1.3.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.5/screenshots/ForegroundComparison.mp4)
 

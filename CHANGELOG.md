@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.6 — Fabric in shade
+
+* Woven surfaces use the baked fold shadows without a second sky mask.
+* The [camera test](reports/cloth.md) checks the glove and sleeve against the unchanged housing and doorway.
+
 ## 1.3.5 — Equipment in shade
 
 * The glove, sleeve and equipment materials respond to the cover above and behind the player.

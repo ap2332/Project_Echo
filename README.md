@@ -5,6 +5,17 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Fabric in shade · 1.3.6
+
+**Warning. The videos contain muzzle flashes.**
+
+[Watch the test](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.6/screenshots/Cloth.mp4) · [Compare both versions](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.6/screenshots/ClothComparison.mp4) · [Measurements](reports/cloth.md)
+
+Look at the left glove and the folds in the sleeve. The fabric keeps more detail in shadow. The metal surfaces use the same finish as before.
+
+<details>
+<summary>Earlier tests of lighting and camera movement</summary>
+
 ## Equipment in shade · 1.3.5
 
 **Warning. The videos contain muzzle flashes.**
@@ -12,9 +23,6 @@
 [Watch the test](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.5/screenshots/Foreground.mp4) · [Compare both versions](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.5/screenshots/ForegroundComparison.mp4) · [Measurements](reports/foreground.md)
 
 Aim at the loading door. Look at the top of the EC-7 and the left glove. The surfaces that face the camera become darker under cover.
-
-<details>
-<summary>Earlier tests of lighting and camera movement</summary>
 
 ## Warehouse · 1.3.4
 
@@ -60,7 +68,7 @@ Click the left mouse button once for each shot. Use **Audio → Equipment** to a
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.3.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.5) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.3.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.6) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -73,7 +81,7 @@ Press **G** to inspect the EC-7 training prop. Look for the new sight ring and t
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.5-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.5-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

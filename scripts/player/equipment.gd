@@ -98,6 +98,7 @@ func _finish(source: StandardMaterial3D, key: String) -> Material:
 	var relief := 0.23
 	var edge := 0.32
 	if key in ["Sleeve", "Seam", "Pipe", "Glove"]:
+		surface.set_shader_parameter(&"woven", true)
 		maps = WEAVE
 		scale = 3.1
 		mean = 0.128

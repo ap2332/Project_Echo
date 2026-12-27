@@ -18,7 +18,9 @@ REGIONS = {
 if __name__ == "__main__":
     writer = csv.writer(sys.stdout, lineterminator="\n")
     writer.writerow(["version", "frame", *REGIONS])
-    for version, path in [("1.3.4", "screenshots/Warehouse.mp4"),
-                          ("1.3.5", "screenshots/Foreground.mp4")]:
+    clips = [("1.3.4", "screenshots/Warehouse.mp4"),
+             ("1.3.5", "screenshots/Foreground.mp4"),
+             ("1.3.6", "screenshots/Cloth.mp4")]
+    for version, path in (clips[1:] if "--cloth" in sys.argv else clips[:2]):
         for number, row in enumerate(sample(path, REGIONS, 72), 72):
             writer.writerow([version, number, *row])
