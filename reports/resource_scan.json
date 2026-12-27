@@ -1,0 +1,18 @@
+{
+  "failures": [],
+  "loaded": {
+    "gd": 37,
+    "gdshader": 6,
+    "glb": 5,
+    "gltf": 14,
+    "hdr": 1,
+    "jpg": 118,
+    "ogg": 7,
+    "png": 5,
+    "res": 179,
+    "tres": 77,
+    "tscn": 5,
+    "ttf": 2,
+    "wav": 29
+  }
+}

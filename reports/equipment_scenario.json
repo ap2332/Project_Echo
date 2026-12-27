@@ -1,0 +1,17 @@
+{
+  "Ready stance": true,
+  "Both arms, two instruments and sight": true,
+  "Surface overrides, reflection mask and shadows": true,
+  "Walking": true,
+  "Sprint carry": true,
+  "Sight alignment": true,
+  "Inspect housing": true,
+  "Return from inspection": true,
+  "Reader switch": true,
+  "Lower": true,
+  "Raise": true,
+  "Wall guard": true,
+  "Release wall guard": true,
+  "Clean capture override": true,
+  "Foley events": true
+}

@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [日本語](./ja.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
 
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+
 ![Calder Freight](../../screenshots/Menu.png)
 
 午後3時半、無人の物流施設を胸元のカメラで探索します。駐車場から受付を通り、階段を上って会議室へ。1階に戻り、連絡通路から倉庫に入り、荷役場を抜けて屋外に出ます。戦闘や時間制限はありません。

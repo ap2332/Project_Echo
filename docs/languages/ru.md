@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Русский](./ru.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
 
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+
 ![Calder Freight](../../screenshots/Menu.png)
 
 Сейчас 15:30. Исследуйте пустой логистический комплекс с нагрудной камерой. Пройдите от парковки к стойке регистрации и поднимитесь в переговорную. Спуститесь и пройдите по коридору на склад. Через погрузочную зону можно выйти во двор. Боя и ограничения времени нет.

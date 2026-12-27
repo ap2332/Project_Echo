@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Français](./fr.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
 
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+
 ![Calder Freight](../../screenshots/Menu.png)
 
 Il est 15 h 30. Explorez un site logistique désert avec une caméra piéton. Du parking, rejoignez l’accueil et montez à la salle de réunion. Redescendez et empruntez la passerelle vers l’entrepôt. Sortez par les quais de chargement. Aucun combat ni temps limité.

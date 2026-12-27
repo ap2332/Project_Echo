@@ -2,13 +2,15 @@
 
 [English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
 
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+
 ![Calder Freight](../../screenshots/Menu.png)
 
 下午三點半，園區空無一人。從停車場走入接待大廳，沿樓梯登上二樓會議室，再回一樓穿過連廊，從倉庫裝卸口回到戶外。這是一款無戰鬥、無任務時限的第一人稱探索遊戲。
 
 ## 開始探索
 
-下載適用於 Windows 或 Linux 的 x86-64 壓縮檔，解壓縮後將執行檔和 PCK 放在同一個資料夾。開啟遊戲，選擇 **Start Demo**。若畫面不流暢，可在 **Settings → Graphics** 改選 Low。遊戲可離線執行。
+完整解壓縮後預留 230 MB。首次啟動時，Windows 執行 `Play.cmd`，Linux 執行 `sh Play.sh`，自動合併資料檔。如果已有 `Project_Echo.pck`，可以直接開啟執行檔。開啟遊戲，選擇 **Start Demo**。若畫面不流暢，可在 **Settings → Graphics** 改選 Low。遊戲可離線執行。
 
 | ⌨ | 繁體中文 |
 | --- | --- |

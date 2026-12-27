@@ -9,6 +9,7 @@ func run():
 	game.player.set_active(false)
 	var opts=game.ui.values.duplicate()
 	opts.merge(load("res://resources/quality_presets/presets.gd").LEVELS[0],true)
+	opts.auto_exposure=true # Reproduce the original stability run with exposure metering.
 	game.configure(opts)
 	var records=[]
 	var start=Time.get_ticks_usec()

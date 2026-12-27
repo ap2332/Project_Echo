@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [Português](./pt.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
 
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+
 ![Calder Freight](../../screenshots/Menu.png)
 
 São 15h30. Explore um centro de distribuição vazio com uma câmera corporal. Vá do estacionamento à recepção e suba até a sala de reuniões. Volte ao térreo e siga pela passagem até o armazém. Saia pelas docas de carga. Não há combate nem limite de tempo.

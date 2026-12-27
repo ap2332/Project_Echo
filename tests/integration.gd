@@ -45,5 +45,9 @@ func execute():
 	f.store_string(JSON.stringify(checks,"  "))
 	f.close()
 	game.sound.shutdown()
-	await create_timer(.22,true,false,true).timeout
+	# Fixed FPS can advance faster than the audio driver. Allow a real mix interval.
+	var deadline := Time.get_ticks_msec() + 350
+	while Time.get_ticks_msec() < deadline:
+		OS.delay_msec(8)
+		await process_frame
 	quit(int(false in checks.values()))

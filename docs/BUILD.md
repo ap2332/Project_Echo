@@ -7,11 +7,14 @@ Use Godot 4.8 stable and its matching standard export templates. Work from the r
 ```sh
 godot --headless --import
 tools/testing/run_checks.sh
-godot --resolution 1920x1080 --script tests/field_review.gd
+godot --resolution 1920x1080 --script tests/field_review.gd -- --skip-presets
+godot --resolution 960x540 --script tests/preset_review.gd -- 0 1 2
+godot --resolution 960x540 --script tests/preset_review.gd -- 3
+godot --resolution 1920x1080 --script tests/beam.gd
 python3 tools/testing/measure.py
 ```
 
-The last two commands need a graphical display. The review replaces the generated PNG files. The measurement uses psutil. It measures 600 seconds after the warm-up frames. Use an idle computer. A software Vulkan driver can take several seconds to render one frame.
+The screen captures and measurement need a graphical display. The review replaces the generated PNG files. The measurement uses psutil. It measures 600 seconds after the warm-up frames. Use an idle computer. A software Vulkan driver can take several seconds to render one frame.
 
 ## Rebuild the site
 

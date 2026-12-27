@@ -1,0 +1,28 @@
+{
+  "engine": "Godot 4.8 stable 6b1d9928d",
+  "renderer": "Forward+",
+  "test_driver": "Vulkan llvmpipe",
+  "physics": "Jolt",
+  "addons": [],
+  "environment": "resources/environments/overcast.tres",
+  "sky": "Poly Haven Kloofendal Overcast Puresky 4K",
+  "tone_mapping": {"operator": "AgX", "exposure": 1.03, "contrast": 1.13},
+  "indirect_light": {
+    "technique": "Godot LightmapGIData, custom offline diffuse sky transport on UV2",
+    "users": 56, "atlas": [2048, 2048], "samples_per_pass": [48,24,24],
+    "dynamic_supplement": "SSIL on High and Ultra"
+  },
+  "lights": {"directional": 1, "spot_fixtures": 80, "player_spot": 1},
+  "reflection_probes": 7,
+  "fog_volumes": 3,
+  "occlusion_culling": true,
+  "presets": {
+    "Low": {"scale":0.5,"aa":"FXAA","shadow_atlas":1024,"features":["lightmap"]},
+    "Medium": {"scale":0.8,"aa":"FXAA","shadow_atlas":2048,"features":["lightmap","probes","SSAO","volumetric fog","glow"]},
+    "High": {"scale":1,"aa":"TAA","shadow_atlas":4096,"features":["lightmap","probes","SSAO","volumetric fog","glow","SSIL","SSR 72"]},
+    "Ultra": {"scale":1,"aa":"MSAA 4x","shadow_atlas":4096,"features":["lightmap","shadowed probes","SSAO","volumetric fog","glow","SSIL","SSR 112"]}
+  },
+  "paired_stills": {"preset":"High","aa_override":"FXAA","auto_exposure":false,"vertical_fov":66,"gear":false,"warm_up_frames":5},
+  "runtime_defaults": "High for hardware, Low for recognized software devices. Auto exposure off. Enable it in Settings > Camera.",
+  "references": ["scripts/rendering/quality.gd","resources/quality_presets/presets.gd","tests/field_review.gd"]
+}

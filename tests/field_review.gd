@@ -57,7 +57,7 @@ func review():
 			var result=root.get_texture().get_image().save_png(path)
 			print(path," ",result," elapsed ",Time.get_ticks_msec()-t)
 			names.append(path)
-	for level in [0,1,2,3]:
+	for level in ([] if "--skip-presets" in flags else [0,1,2,3]):
 		opts.merge(load("res://resources/quality_presets/presets.gd").LEVELS[level],true)
 		game.configure(opts)
 		for f in 4:await RenderingServer.frame_post_draw

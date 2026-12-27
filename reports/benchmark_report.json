@@ -1,0 +1,21 @@
+{
+  "auto_exposure": true,
+  "preset": "Low",
+  "display": "(960, 540)",
+  "render_scale": 0.5,
+  "renderer": "Vulkan Forward+ / Mesa llvmpipe",
+  "elapsed_seconds": 600.131683,
+  "frames": 881,
+  "mean_fps": 1.46801114648033,
+  "mean_frame_ms": 681.1937377979568,
+  "one_percent_low_fps": 0.14484182532371986,
+  "average_draw_calls": 1384.0590238365494,
+  "average_visible_objects": 1554.121452894438,
+  "godot_static_peak_bytes": 179469277.0,
+  "process_rss_peak_bytes": 3500326912,
+  "system_used_peak_bytes": 4359016448,
+  "process_mean_cpu_percent": 161.87151335311572,
+  "cpu_note": "100 percent equals one CPU. OS samples include engine startup and shutdown.",
+  "gpu_utilization": "unavailable",
+  "dedicated_vram": "unavailable"
+}

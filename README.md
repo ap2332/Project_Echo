@@ -12,9 +12,9 @@ Explore an empty freight depot with a chest camera. Follow the wet road to recep
 
 ## Start the demo
 
-1. Select the archive for Windows or Linux on an x86-64 computer.
-2. Extract all files into one folder. Keep the executable and the PCK file together.
-3. On Windows, start `Project_Echo.exe`. On Linux, run `./Project_Echo.x86_64`.
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+2. Extract all files into one folder. Keep 230 MB free for the PCK file.
+3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.
 
 Use a Vulkan graphics device for Forward+. The first start can take time while the driver compiles shaders. You can play offline.
