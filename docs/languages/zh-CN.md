@@ -4,7 +4,9 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
 
-![Calder Freight](../../screenshots/Menu.png)
+[![观看完整实机视频](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+
+**[▶ 观看完整实机视频 · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 下午三点半，园区空无一人。从停车场进入接待大厅，上楼查看会议室，再回到一楼穿过连廊，经过仓库的装卸区回到室外。这是一款没有战斗和任务时限的第一人称探索游戏。
 

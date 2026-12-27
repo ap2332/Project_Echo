@@ -4,7 +4,9 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
 
-![Calder Freight](../../screenshots/Menu.png)
+[![Tonton video lengkap](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+
+**[▶ Tonton video lengkap · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 Pukul 15.30. Jelajahi kompleks logistik yang sepi dengan kamera dada. Dari tempat parkir, masuk ke lobi dan naik ke ruang rapat. Kembali ke lantai dasar, lalu ikuti lorong menuju gudang. Keluar lewat area bongkar muat. Tidak ada pertempuran atau batas waktu.
 

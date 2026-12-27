@@ -4,7 +4,9 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
 
-![Calder Freight](../../screenshots/Menu.png)
+[![شاهد الفيديو الكامل](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+
+**[▶ شاهد الفيديو الكامل · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 الساعة الثالثة والنصف عصرًا. استكشف مركزًا لوجستيًا خاليًا بكاميرا مثبتة على الصدر. توجه من موقف السيارات إلى الاستقبال ثم اصعد إلى قاعة الاجتماعات. انزل واعبر الممر إلى المستودع واخرج عبر أرصفة التحميل. لا قتال ولا حد زمني.
 

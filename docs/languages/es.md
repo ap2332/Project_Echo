@@ -4,7 +4,9 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
 
-![Calder Freight](../../screenshots/Menu.png)
+[![Ver el vídeo completo](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+
+**[▶ Ver el vídeo completo · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 Son las 15:30. Explora un centro logístico vacío con una cámara corporal. Desde el aparcamiento, entra en recepción y sube a la sala de reuniones. Baja y cruza el pasillo hasta el almacén. Sal por los muelles de carga. No hay combates ni límite de tiempo.
 
