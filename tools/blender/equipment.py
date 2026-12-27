@@ -315,6 +315,28 @@ def optical_trainer():
     for i in range(24):
         a=i*pi/12
         block((.0307*cos(a),.0307*sin(a),.0263),(.004,.0027,.009),'Rubber',.00073,(0,0,15*i))
+    # Recessed ocular liner, retaining lips and enamel registration marks.
+    for z in (.011,.016,.021,.026):
+        ring((0,0,z),.0203,.0214,.0011,'Rubber',48)
+    ring((0,0,.03265),.025,.027,.0009,'Frame',64)
+    for i in range(19):
+        a=pi*(.14+.04*i)
+        block((.029*cos(a),.029*sin(a),.0321),(.0028 if i%3==0 else .0013,.00082,.0006),
+              'Orange' if i==9 else 'Steel',.00017,(0,0,a*180/pi))
+    # Cast shoulders, wrist strap anchor, rubber pads and recessed fasteners.
+    for side in (-1,1):
+        block((side*.023,-.046,.078),(.012,.023,.054),'Frame',.004,segments=3)
+        block((side*.025,-.046,.105),(.007,.014,.002),'Rubber',.0008)
+        bolt((side*.024,-.046,.106),2,1,.0026)
+        for i in range(5):
+            block((side*.028,-.047,.061+.008*i),(.004,.016,.003),'Anodized',.001,(12,0,0))
+        for z in (-.124,-.283):
+            block((side*.025,-.048,z),(.01,.016,.016),'Anodized',.003)
+            bolt((side*.030,-.048,z),0,side,.0038)
+        for i in range(5):
+            block((side*.018,-.135-i*.009,-.036),(.004,.004,.047),'Rubber',.001,(7,0,0))
+    ring((-.032,-.076,.084),.009,.012,.005,'Steel',24,0,.72)
+    block((-.028,-.076,.084),(.01,.013,.028),'Frame',.003)
     # Small printed stencil on a raised, weather-sealed housing.
     block((0,.0291,-.0125),(.034,.009,.033),'Frame',.003)
     block((0,.034,-.012),(.031,.002,.019),'Anodized',.0009)
@@ -327,6 +349,13 @@ def optical_trainer():
             a=j*tau/14
             block((side*.036,.0128*cos(a),-.004+.0128*sin(a)),(.0055,.0022,.0026),'Anodized',.0004,(j*360/14,0,0))
         bolt((side*.0399,0,-.004),0,side,.0026)
+    # Knurled cap on the raised enclosure.
+    tube((0,.035,-.017),(0,.041,-.017),.0118,'Frame',36)
+    tube((0,.041,-.017),(0,.0417,-.017),.0098,'Anodized',36)
+    for i in range(28):
+        a=tau*i/28
+        block((.01185*cos(a),.038,-.017+.01185*sin(a)),(.0014,.005,.0011),'Rubber',.00028,(0,-360*i/28,0))
+    block((0,.0419,-.011),(.001,.0005,.006),'Orange',.0002)
     for y in (-.049,-.086):
         bolt((.015,y,.1121),2,1,.0027)
         bolt((-.015,y,.1121),2,1,.0027)

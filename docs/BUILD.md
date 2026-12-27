@@ -46,8 +46,8 @@ Include the PCK, the platform executable and all license notices. The Windows ex
 ## Record the guided walk
 
 ```sh
-godot --resolution 960x540 --disable-vsync --fixed-fps 24 --write-movie exports/walk.avi --script tests/walkthrough.gd
-ffmpeg -i exports/walk.avi -c:v libx264 -pix_fmt yuv420p -crf 17 -c:a aac -movflags +faststart exports/walk.mp4
+godot --resolution 1280x720 --audio-driver Dummy --disable-vsync --fixed-fps 24 --write-movie exports/walk.avi --script tests/walkthrough.gd
+ffmpeg -ss 0.125 -i exports/walk.avi -t 18 -c:v libx264 -pix_fmt yuv420p -crf 17 -c:a aac -movflags +faststart exports/walk.mp4
 ```
 
 The recorder drives the game at a fixed time step. Playback speed does not measure real-time performance.

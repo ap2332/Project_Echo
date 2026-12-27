@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [Português](./pt.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
 
-[![Assistir ao vídeo completo](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+[![Assistir ao vídeo completo](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 
-**[▶ Assistir ao vídeo completo · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ Assistir ao vídeo completo · 0:18 · MP4 · v1.2.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)**
 
 São 15h30. Explore um centro de distribuição vazio com uma câmera corporal. Vá do estacionamento à recepção e suba até a sala de reuniões. Volte ao térreo e siga pela passagem até o armazém. Saia pelas docas de carga. Não há combate nem limite de tempo.
 

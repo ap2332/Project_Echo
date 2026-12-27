@@ -1,6 +1,7 @@
 # Release history
 
 ## 1.2.0 — South Yard
+* Updated the EC-7 sight, enclosure and grip. Added hooks, sockets and drawer plates to the workshop. The new 18-second video shows the model update.
 
 * Rebuilt pallet decks and carton labels. Added damaged packing slats, returns and service conduits.
 * Recalculated indirect light. Added circuit-controlled corridor fill and stronger directional daylight.

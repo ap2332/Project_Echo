@@ -5,12 +5,11 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
-### Walkthrough · 1.0.0
+## Walkthrough · 1.2.0
 
+[![Watch the full walkthrough](screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 
-[![Watch the full walkthrough](screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
-
-**[▶ Watch the full walkthrough · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ Watch the full walkthrough · 0:18 · MP4 · v1.2.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)**
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies, weapons that fire, or mission timers.
 
@@ -19,14 +18,16 @@ Explore an empty freight depot with a chest camera. Follow the wet road to recep
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
 
-## Light and materials 1.2.0
+## Models, light and materials
+
+Press **G** to inspect the EC-7 training prop. Look for the new sight ring and the textured dial. Visit the workshop to see the new bench and tool rack.
 
 [View the new captures](reports/field12.md). Select **Settings → Camera → Camera profile**. Use **Comfortable** for less movement. Set **Turn blur** to zero to disable motion blur. Switch off **Auto exposure** for fixed exposure.
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-linux-x86_64.zip)
-2. Extract all files into one folder. Keep 230 MB free for the PCK file.
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
+2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.
 

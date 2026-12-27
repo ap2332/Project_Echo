@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
 
-[![觀看完整實機影片](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
+[![觀看完整實機影片](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 
-**[▶ 觀看完整實機影片 · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ 觀看完整實機影片 · 0:18 · MP4 · v1.2.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)**
 
 下午三點半，園區空無一人。從停車場走入接待大廳，沿樓梯登上二樓會議室，再回一樓穿過連廊，從倉庫裝卸口回到戶外。這是一款無戰鬥、無任務時限的第一人稱探索遊戲。
 
@@ -16,7 +16,7 @@
 
 ## 開始探索
 
-完整解壓縮後預留 230 MB。首次啟動時，Windows 執行 `Play.cmd`，Linux 執行 `sh Play.sh`，自動合併資料檔。如果已有 `Project_Echo.pck`，可以直接開啟執行檔。開啟遊戲，選擇 **Start Demo**。若畫面不流暢，可在 **Settings → Graphics** 改選 Low。遊戲可離線執行。
+完整解壓縮後預留 250 MB。首次啟動時，Windows 執行 `Play.cmd`，Linux 執行 `sh Play.sh`，自動合併資料檔。如果已有 `Project_Echo.pck`，可以直接開啟執行檔。開啟遊戲，選擇 **Start Demo**。若畫面不流暢，可在 **Settings → Graphics** 改選 Low。遊戲可離線執行。
 
 | ⌨ | 繁體中文 |
 | --- | --- |
