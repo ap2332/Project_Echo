@@ -7,7 +7,8 @@ const Row := preload("res://scripts/ui/setting_row.gd")
 const Options := preload("res://scripts/settings/options.gd")
 const Prefs := preload("res://scripts/settings/preferences.gd")
 const Bindings := preload("res://scripts/settings/bindings.gd")
-const ROW_H := 49
+const ROW_H := 45
+const ROWS := 11
 const PAGE_W := 1120
 const TAB_W := 254
 const LEFT := TAB_W + 44
@@ -101,10 +102,10 @@ func _select_tab(next_tab: String, play_sound: bool) -> void:
 		var x := LEFT
 		var width := PAGE_W - LEFT
 		if _controls:
-			x = 0 if i < 10 else COL_W + 44
+			x = 0 if i < ROWS else COL_W + 44
 			width = COL_W
 		var row := Row.new()
-		row.setup(keys[i], draft, Rect2(x, 147 + (i % 10) * ROW_H, width, ROW_H), _controls)
+		row.setup(keys[i], draft, Rect2(x, 147 + (i % ROWS) * ROW_H, width, ROW_H), _controls)
 		_surface.add_child(row)
 		row.activated.connect(_activate)
 		row.edited.connect(_preview)
@@ -131,15 +132,15 @@ func _route_focus() -> void:
 		button.focus_neighbor_right = button.get_path_to(_rows[0])
 	for i in _rows.size():
 		var row := _rows[i]
-		var end_of_column := (i % 10 == 9 or i + 1 == _rows.size())
-		var upper: Control = _rows[i - 1] if i % 10 > 0 else _footer[0]
+		var end_of_column := (i % ROWS == ROWS - 1 or i + 1 == _rows.size())
+		var upper: Control = _rows[i - 1] if i % ROWS > 0 else _footer[0]
 		if i == 0 and not _controls:
 			upper = _tabs[Options.TABS.keys().find(tab)]
 		var lower: Control = _footer[2] if end_of_column else _rows[i + 1]
 		row.focus_neighbor_top = row.get_path_to(upper)
 		row.focus_neighbor_bottom = row.get_path_to(lower)
 		if _controls:
-			var peer := _rows[(i + 10) % _rows.size()]
+			var peer := _rows[mini(i + ROWS, _rows.size() - 1) if i < ROWS else i - ROWS]
 			row.focus_neighbor_left = row.get_path_to(peer)
 			row.focus_neighbor_right = row.get_path_to(peer)
 	for i in _footer.size():

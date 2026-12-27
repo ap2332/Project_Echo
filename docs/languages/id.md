@@ -1,8 +1,12 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.3.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-linux-x86_64.zip)
+
+[▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+Klik kiri untuk menembakkan EC-7 sekali. Atur volume di Equipment dan guncangan di Camera shake. Tembakan tidak menimbulkan kerusakan.
 
 [![Tonton video lengkap](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

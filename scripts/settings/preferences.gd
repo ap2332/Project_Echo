@@ -46,6 +46,11 @@ static func load_saved(path: String = PATH) -> Dictionary:
 	for key in values:
 		var v: Variant = config.get_value("settings", key, values[key])
 		if key == "bindings":
+			if v is Dictionary and not v.has("fire"):
+				for code in [-MOUSE_BUTTON_LEFT, KEY_B, KEY_J, KEY_P]:
+					if not code in v.values():
+						v.fire = code
+						break
 			if v is Dictionary and Bindings.valid(v):
 				values[key] = v
 		elif key == "resolution":

@@ -1,8 +1,12 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
+[English](../../README.md) · [Português](./pt.md) · [v1.3.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-linux-x86_64.zip)
+
+[▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+Clique com o botão esquerdo para disparar a EC-7. Ajuste o volume em Equipment e o movimento em Camera shake. Os disparos não causam dano.
 
 [![Assistir ao vídeo completo](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

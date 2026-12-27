@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "runtime": "Godot 4.8 stable, Linux, Vulkan Forward+ llvmpipe",
   "player_checks": {
     "status": "PASS",
@@ -20,7 +20,7 @@
   "resource_scan": {
     "failures": [],
     "loaded": {
-      "gd": 41,
+      "gd": 44,
       "gdshader": 6,
       "glb": 5,
       "gltf": 14,
@@ -32,7 +32,7 @@
       "tres": 78,
       "tscn": 5,
       "ttf": 2,
-      "wav": 29
+      "wav": 31
     }
   },
   "camera_profiles": "PASS",
@@ -41,14 +41,44 @@
     60,
     120
   ],
-  "fixed_views": 13,
-  "screenshots": 26,
-  "turn_and_rest": "Static views only in 1.2.0",
-  "visual_result": "PARTIAL \u2014 see field12.md",
   "linux_headless_start": "PASS",
   "windows_export": "PASS",
   "windows_execution": "SKIPPED",
   "hardware_fps": "SKIPPED",
   "ultra_1080p_memory_retest": "SKIPPED",
-  "previous_benchmark": "benchmark_report.json applies to 1.0.0 only"
+  "previous_benchmark": "benchmark_report.json applies to 1.0.0 only",
+  "fire": {
+    "status": "PASS",
+    "passed": 13
+  },
+  "previous_1_2_0": {
+    "fixed_views": 13,
+    "screenshots": 26,
+    "turn_and_rest": "Static views only in 1.2.0",
+    "visual_result": "PARTIAL \u2014 see field12.md"
+  },
+  "capture": {
+    "file": "screenshots/Acoustics.mp4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "fixed_fps": 24,
+    "frames": 180,
+    "reports": 6,
+    "onset_frames_zero_based": [
+      14,
+      32,
+      74,
+      92,
+      134,
+      152
+    ],
+    "locations": [
+      "yard",
+      "stairs",
+      "workshop"
+    ],
+    "live_frame_rate_test": false
+  }
 }

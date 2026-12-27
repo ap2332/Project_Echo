@@ -1,5 +1,5 @@
 extends Node3D
-## Camera-space gestures for two inert training instruments.
+## Camera-space gestures for the EC-7 and scanner.
 ## The root remains a stable anchor. Only Hands moves relative to it.
 
 signal sound_requested(cue: String, at: Vector3, gain_db: float)
@@ -30,6 +30,7 @@ const INSPECT_SECONDS := 2.35
 @onready var _reader: MeshInstance3D = $Hands/CX3_Reader
 @onready var _support: MeshInstance3D = $Hands/Left_Support
 
+var shot := preload("res://scripts/player/discharge.gd").new()
 var reader_equipped := false
 var lowered := false
 var wall_response := 0.0
@@ -51,6 +52,7 @@ func _ready() -> void:
 	_sweep.shape = volume
 	_sweep.collision_mask = 1
 	_sweep.margin = 0.002
+	add_child(shot)
 	_bind_finishes()
 	reset_gear()
 
@@ -117,6 +119,7 @@ func _finish(source: StandardMaterial3D, key: String) -> Material:
 	return surface
 
 func reset_gear() -> void:
+	shot.reset()
 	_clock = 0.0
 	_switch = 0.0
 	_check = 0.0
@@ -191,6 +194,8 @@ func _physics_process(delta: float) -> void:
 		return
 	_clearance(delta)
 	_gestures(delta)
+	var allowed: bool = aim_allowed() and not reader_equipped and state.sprint < 0.12
+	shot.advance(delta, allowed, _player.camera, state)
 	_pose(delta, state)
 
 func _pose(delta: float, state: Dictionary) -> void:
@@ -240,6 +245,9 @@ func _pose(delta: float, state: Dictionary) -> void:
 	rot = rot.lerp(Vector3(-1.07, 0.51, -0.19), wall_response)
 	pos.y -= 0.68 * retract
 	rot.x -= 0.55 * retract
+	pos.z += shot.kick.x * 0.55
+	rot += shot.kick
 	hands.position = pos
 	hands.rotation = rot
+	shot.transform = hands.transform.translated_local(Vector3(0, -0.066, -0.475))
 	hands.visible = retract < 0.999

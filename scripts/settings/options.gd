@@ -42,7 +42,7 @@ const HINTS := {
 	"ssao": "Add subtle contact shadows around edges and furniture.",
 	"ssil": "Add bounced light from surfaces visible in the current frame.",
 	"fov": "Set the horizontal angle of view in degrees.",
-	"camera_shake": "Reduce movement from walking and breathing. Zero disables shake.",
+	"camera_shake": "Adjust walking, breathing and recoil. Zero disables camera shake.",
 	"bodycam": "Select a camera profile. Change a slider to customize the lens.",
 	"auto_exposure": "Adapt the camera to changes in brightness when you enter a building.",
 	"distortion": "Curve the edges of the image to simulate a wide-angle lens.",
@@ -58,7 +58,7 @@ const HINTS := {
 	"master_volume": "Adjust the level of all sounds.",
 	"environment_volume": "Adjust the wind, dripping water and distant machinery.",
 	"footsteps_volume": "Adjust the level of your footsteps.",
-	"equipment_volume": "Adjust sounds from your flashlight and handheld gear.",
+	"equipment_volume": "Adjust the EC-7 report, flashlight and gear sounds.",
 	"ui_volume": "Adjust menu selection sounds."
 }
 const LEVELS := ["Off", "Medium", "High", "Ultra"]

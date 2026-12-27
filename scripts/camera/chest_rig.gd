@@ -7,6 +7,8 @@ const Profile = preload("res://scripts/player/movement_profile.gd")
 @onready var camera: Camera3D = $Camera
 @onready var flashlight: SpotLight3D = $Flashlight
 var profile: Profile
+var shot_rotation := Vector3.ZERO
+var shot_age := 1.0
 var shake := 0.55
 var horizontal_fov := 108.0
 var turn := Vector2.ZERO
@@ -49,7 +51,14 @@ func _update_projection(zoom: float) -> void:
 	camera.fov = rad_to_deg(2.0 * atan(tan(horizontal * 0.5) / maxf(aspect, 0.25)))
 
 
+func shot_impulse(side: float, strength: float) -> void:
+	shot_rotation = Vector3(0.045, 0.011 * side, -0.028 * side) * strength
+	shot_age = 0.0
+
+
 func reset(pitch: float) -> void:
+	shot_age = 1.0
+	shot_rotation = Vector3.ZERO
 	turn = Vector2.ZERO
 	lean = 0.0
 	_elapsed = 0.0
@@ -125,6 +134,9 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 		(-turn.x * 0.36 + amplitude * sin(phase) * 0.0032) * scale,
 		-deg_to_rad(profile.lean_degrees) * lean * safe + rock * scale
 	)
+	shot_age += delta
+	var response := exp(-shot_age * 14.0) * sin(shot_age * 32.0)
+	rotation += shot_rotation * response * shake
 	_update_projection(zoom)
 	if flashlight.visible:
 		_follow_lens(delta)

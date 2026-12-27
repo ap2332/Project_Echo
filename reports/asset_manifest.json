@@ -1532,7 +1532,7 @@
     "license": "Project terms to the extent permitted",
     "downloaded_utc": "2026-12-27",
     "usage": "Location beds, equipment, UI, contacts and interactions",
-    "changes": "Trimming, level, filtering, loop crossfades and encoding. See tools/import/foley.py.",
+    "changes": "Trimming, level, filtering, loop crossfades and encoding. See tools/import/foley.py. Two EC-7 reports trimmed to 64000 stereo frames at 48 kHz with peak normalization and tail fades.",
     "files": [
       {
         "path": "assets/audio/blocked.wav",
@@ -1677,6 +1677,14 @@
       {
         "path": "assets/audio/wind.ogg",
         "sha256": "601a33237d60a71de432d54a2e07f69f6a91b306d40dc51692a84faa23417211"
+      },
+      {
+        "path": "assets/audio/ec7_0.wav",
+        "sha256": "cda66fbc1f7ff99a41a5a038b79c10bd6e51f5dd5905781dc52a76944e40633d"
+      },
+      {
+        "path": "assets/audio/ec7_1.wav",
+        "sha256": "97185ae2ab073aee0a09da0ffff0e9ae4db10a38b666b2d8b5b6228c383894c8"
       }
     ]
   }

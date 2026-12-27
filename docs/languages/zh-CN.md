@@ -1,8 +1,12 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-linux-x86_64.zip)
+
+[▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+按鼠标左键让 EC-7 单发射击。用 Equipment 调节枪声，用 Camera shake 调节镜头晃动。射击不会造成伤害。
 
 [![观看完整实机视频](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

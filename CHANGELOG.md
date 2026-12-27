@@ -1,5 +1,12 @@
 # Release history
 
+## 1.3.0 — Acoustic response
+
+* Click the left mouse button to fire the EC-7 once. Each shot has a short flash and recoil.
+* Listen for changes in the echo as you move between the yard, stairs and warehouse.
+* Impacts leave up to 32 marks. Metal, wood and masonry produce different particles.
+* Use Equipment to adjust shot volume. Set Camera shake to zero to disable camera recoil.
+
 ## 1.2.0 — South Yard
 * Updated the EC-7 sight, enclosure and grip. Added hooks, sockets and drawer plates to the workshop. The new 18-second video shows the model update.
 

@@ -73,3 +73,14 @@ godot --resolution 1280x720 --audio-driver Dummy --disable-vsync --script tests/
 ```
 
 Check the 26 PNG files in `screenshots/field12/`. Each pair shows the same camera position with the lens off and on. See [the review](../reports/field12.md) for the settings.
+
+## Record the EC-7 audio test
+
+Use the default controls and a fresh settings profile. Start at low volume. The recording contains brief flashes.
+
+```sh
+godot --resolution 1280x720 --audio-driver Dummy --disable-vsync --fixed-fps 24 --write-movie exports/acoustics.avi --script tests/sound_demo.gd
+ffmpeg -i exports/acoustics.avi -t 7.5 -c:v libx264 -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart screenshots/Acoustics.mp4
+```
+
+Check for six reports. The first two occur outside. The next two occur on the stairs. The last two occur at the workbench.

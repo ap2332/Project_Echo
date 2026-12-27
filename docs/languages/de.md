@@ -1,8 +1,12 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.2.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.2.0)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.3.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.2.0-models-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.0-linux-x86_64.zip)
+
+[▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+Mit der linken Maustaste feuern Sie die EC-7 ab. Equipment regelt den Ton und Camera shake die Kamerabewegung. Die Schüsse verursachen keinen Schaden.
 
 [![Ganzes Video ansehen](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

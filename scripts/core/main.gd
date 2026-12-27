@@ -49,6 +49,7 @@ func command(action:String) -> void:
 			player.set_torch(false)
 			player.teleport_to(Vector3(-12,-.11,21),Vector3(-29,2.65,8))
 			player.camera.fov=56.
+			gear.shot.reset()
 			gear.hide()
 			lens.hide()
 			ui.show_main()
@@ -104,6 +105,7 @@ func _notification(what:int) -> void:
 func shutdown() -> void:
 	if state=="closing":return
 	state="closing"
+	gear.shot.reset()
 	get_tree().paused=false
 	player.set_active(false)
 	sound.shutdown()

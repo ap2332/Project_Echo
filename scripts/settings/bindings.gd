@@ -15,6 +15,7 @@ const NAMES := {
 	"lean_right": "Lean right",
 	"interact": "Interact",
 	"flashlight": "Flashlight",
+	"fire": "Fire EC-7",
 	"aim": "Aim",
 	"inspect": "Inspect gear",
 	"switch_gear": "Switch gear",
