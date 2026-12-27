@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_7nwr4"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_diff_1k.jpg" id="2_5k7t8"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_nor_gl_1k.jpg" id="3_8jy6c"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_arm_1k.jpg" id="4_womxn"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="5_k8nbo"]
+
+[resource]
+resource_name = "Iron"
+render_priority = 0
+shader = ExtResource("1_7nwr4")
+shader_parameter/base_map = ExtResource("2_5k7t8")
+shader_parameter/normal_map = ExtResource("3_8jy6c")
+shader_parameter/orm_map = ExtResource("4_womxn")
+shader_parameter/weather = ExtResource("5_k8nbo")
+shader_parameter/pigment = Color(0.34117648, 0.29411766, 0.23137255, 1)
+shader_parameter/average = Color(0.32941177, 0.28627452, 0.24313726, 1)
+shader_parameter/tile_m = 2.0
+shader_parameter/rough = 0.64
+shader_parameter/metal = 0.69
+shader_parameter/relief = 0.62
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 6

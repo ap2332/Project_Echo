@@ -1,0 +1,6 @@
+numpy>=2.0,<3
+scipy>=1.13
+Pillow>=10
+OpenEXR==3.5.5
+embreex==4.4.0.post1
+psutil>=5.9

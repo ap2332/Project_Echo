@@ -1,0 +1,49 @@
+extends SceneTree
+var checks:Dictionary={}
+func _initialize():execute.call_deferred()
+func verify(label:String,result:bool):
+	checks[label]=result
+	print("PASS " if result else "FAIL ",label)
+func execute():
+	var game=load("res://scenes/main/main.tscn").instantiate()
+	root.add_child(game)
+	await process_frame
+	verify("Main menu",game.state=="menu" and game.ui._menu.visible)
+	for label in ["controls","settings"]:
+		game.ui._on_command(label)
+		await process_frame
+		verify(label,game.ui._panel.visible)
+		game.ui.handle_escape()
+		await process_frame
+	var prefs=load("res://scripts/settings/preferences.gd")
+	var copy=game.ui.values.duplicate(true)
+	copy.mouse_sensitivity=.219
+	prefs.save(copy,"user://verification.cfg")
+	verify("Persist sensitivity",is_equal_approx(prefs.load_saved("user://verification.cfg").mouse_sensitivity,.219))
+	game.command("start")
+	await physics_frame
+	verify("Start",game.player.active and game.gear.visible)
+	game.command("pause")
+	verify("Pause",paused and game.ui._menu.visible)
+	game.command("resume")
+	verify("Resume",not paused and game.player.active)
+	game.command("restart")
+	verify("Restart",game.player.position.distance_to(Vector3(-22.74,-.09,23.61))<.1)
+	for i in 4:
+		copy.merge(load("res://resources/quality_presets/presets.gd").LEVELS[i],true)
+		game.configure(copy)
+		verify("Preset "+str(i),is_equal_approx(root.scaling_3d_scale,copy.scale))
+	copy.bodycam=false
+	game.configure(copy)
+	verify("Clean",not game.lens.visible)
+	verify("Lighting",game.site.get_node("Skylight").light_data.get_user_count()>50 and get_nodes_in_group("echo_fixtures").size()==80)
+	verify("Buses",AudioServer.bus_count>=6 and game.sound.clips.size()==29)
+	verify("Doors",get_nodes_in_group("echo_doors").size()>=24)
+	game.command("menu")
+	verify("Return",not game.player.active)
+	var f=FileAccess.open("res://reports/integration.json",FileAccess.WRITE)
+	f.store_string(JSON.stringify(checks,"  "))
+	f.close()
+	game.sound.shutdown()
+	await create_timer(.22,true,false,true).timeout
+	quit(int(false in checks.values()))

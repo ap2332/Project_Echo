@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/print.gdshader" id="1_bef7q"]
+[ext_resource type="Texture2D" path="res://assets/decals/site_atlas.png" id="2_s2ejl"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="3_auq2f"]
+
+[resource]
+resource_name = "Sign"
+render_priority = 0
+shader = ExtResource("1_bef7q")
+shader_parameter/ink = ExtResource("2_s2ejl")
+shader_parameter/weather = ExtResource("3_auq2f")
+shader_parameter/glow = 0.035
+shader_parameter/distress = 0.16

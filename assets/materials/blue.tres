@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_5mvcb"]
+[ext_resource type="Texture2D" path="res://assets/textures/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg" id="2_cj71j"]
+[ext_resource type="Texture2D" path="res://assets/textures/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg" id="3_4mlm2"]
+[ext_resource type="Texture2D" path="res://assets/textures/blue_plaster_weathered/blue_plaster_weathered_arm_1k.jpg" id="4_vlfqk"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="5_rgqfr"]
+
+[resource]
+resource_name = "Blue"
+render_priority = 0
+shader = ExtResource("1_5mvcb")
+shader_parameter/base_map = ExtResource("2_cj71j")
+shader_parameter/normal_map = ExtResource("3_4mlm2")
+shader_parameter/orm_map = ExtResource("4_vlfqk")
+shader_parameter/weather = ExtResource("5_rgqfr")
+shader_parameter/pigment = Color(0.2627451, 0.35686275, 0.38431373, 1)
+shader_parameter/average = Color(0.5294118, 0.64705884, 0.627451, 1)
+shader_parameter/tile_m = 2.0
+shader_parameter/rough = 0.55
+shader_parameter/metal = 0.25
+shader_parameter/relief = 0.19
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 6

@@ -1,0 +1,26 @@
+# PROJECT ECHO · 雨后的卡尔德货运站
+
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+下午三点半，园区空无一人。从停车场进入接待大厅，上楼查看会议室，再回到一楼穿过连廊，经过仓库的装卸区回到室外。这是一款没有战斗和任务时限的第一人称探索游戏。
+
+## 开始探索
+
+下载适用于 Windows 或 Linux 的 x86-64 压缩包，解压后将可执行文件和 PCK 放在同一文件夹。启动游戏，选择 **Start Demo**。如果画面卡顿，在 **Settings → Graphics** 选择 Low。游戏支持离线运行。
+
+| ⌨ | 简体中文 |
+| --- | --- |
+| W A S D · Mouse | 移动和转向 |
+| Shift · Ctrl · Alt · Space | 奔跑、蹲下、慢走、跳跃 |
+| Q · E | 左右探身 |
+| F · T | 操作门和开关、切换手电筒 |
+| RMB · G · X · H | 瞄准、检查、切换、放低装备 |
+| V · F3 · F12 · Esc | 切换随身摄像机效果、性能信息、截图、暂停 |
+
+**Godot 4.8** — 使用 Godot 4.8 正式版导入项目。资源导入完成后按 F5。可在 Camera 选项卡将镜头晃动调为零。 [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+本项目包含 AI 生成的代码、美术和音效。原创代码可选择 MIT-0 或 0BSD 许可。分发时请保留第三方许可与署名。
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)

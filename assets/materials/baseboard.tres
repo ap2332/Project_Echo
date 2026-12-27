@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Baseboard"
+albedo_color = Color(0.25882354, 0.27450982, 0.25882354, 1)
+metallic = 0.11
+roughness = 0.59

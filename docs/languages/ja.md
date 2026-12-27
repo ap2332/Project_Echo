@@ -1,0 +1,26 @@
+# PROJECT ECHO · 雨上がりの貨物ターミナル
+
+[English](../../README.md) · [日本語](./ja.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+午後3時半、無人の物流施設を胸元のカメラで探索します。駐車場から受付を通り、階段を上って会議室へ。1階に戻り、連絡通路から倉庫に入り、荷役場を抜けて屋外に出ます。戦闘や時間制限はありません。
+
+## 起動方法
+
+Windows または Linux の x86-64 版を展開します。実行ファイルと PCK を同じフォルダーに置きます。起動後に **Start Demo** を選択します。動作が重い場合は **Settings → Graphics** で Low を選択します。オフラインで遊べます。
+
+| ⌨ | 日本語 |
+| --- | --- |
+| W A S D · Mouse | 移動と視点操作 |
+| Shift · Ctrl · Alt · Space | 走る、しゃがむ、ゆっくり歩く、跳ぶ |
+| Q · E | 左右に身を乗り出す |
+| F · T | ドアやスイッチの操作、懐中電灯 |
+| RMB · G · X · H | 照準、点検、装備の切り替え、下げる |
+| V · F3 · F12 · Esc | カメラ効果、性能表示、画面保存、一時停止 |
+
+**Godot 4.8** — Godot 4.8 安定版でプロジェクトを読み込み、インポート完了後に F5 を押します。Camera で揺れをゼロにできます。 [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+コード、グラフィック、効果音の一部に生成 AI を使用しています。独自コードには MIT-0 または 0BSD を選択できます。第三者のライセンスと著作権表示を保持してください。
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)

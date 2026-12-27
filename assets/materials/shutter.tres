@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_28417"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_diff_1k.jpg" id="2_lmpn2"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_nor_gl_1k.jpg" id="3_oy32n"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal_plate_02/metal_plate_02_arm_1k.jpg" id="4_c7g63"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="5_ugrfj"]
+
+[resource]
+resource_name = "Shutter"
+render_priority = 0
+shader = ExtResource("1_28417")
+shader_parameter/base_map = ExtResource("2_lmpn2")
+shader_parameter/normal_map = ExtResource("3_oy32n")
+shader_parameter/orm_map = ExtResource("4_c7g63")
+shader_parameter/weather = ExtResource("5_ugrfj")
+shader_parameter/pigment = Color(0.46666667, 0.49019608, 0.4745098, 1)
+shader_parameter/average = Color(0.32941177, 0.28627452, 0.24313726, 1)
+shader_parameter/tile_m = 2.0
+shader_parameter/rough = 0.48
+shader_parameter/metal = 0.29
+shader_parameter/relief = 0.34
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 6

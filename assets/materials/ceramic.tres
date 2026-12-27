@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Ceramic"
+albedo_color = Color(0.79607844, 0.7882353, 0.7254902, 1)
+roughness = 0.27

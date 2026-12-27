@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_2xy03"]
+[ext_resource type="Texture2D" path="res://assets/textures/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg" id="2_73ws0"]
+[ext_resource type="Texture2D" path="res://assets/textures/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg" id="3_a5inm"]
+[ext_resource type="Texture2D" path="res://assets/textures/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg" id="4_q7h1n"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="5_pisw7"]
+
+[resource]
+resource_name = "Office"
+render_priority = 0
+shader = ExtResource("1_2xy03")
+shader_parameter/base_map = ExtResource("2_73ws0")
+shader_parameter/normal_map = ExtResource("3_a5inm")
+shader_parameter/orm_map = ExtResource("4_q7h1n")
+shader_parameter/weather = ExtResource("5_pisw7")
+shader_parameter/pigment = Color(0.78431374, 0.77254903, 0.7254902, 1)
+shader_parameter/average = Color(0.67058825, 0.6392157, 0.627451, 1)
+shader_parameter/tile_m = 2.48
+shader_parameter/rough = 0.74
+shader_parameter/metal = 0.0
+shader_parameter/relief = 0.39
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 3

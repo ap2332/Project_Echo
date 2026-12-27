@@ -1,0 +1,367 @@
+{
+  "seed": 4803,
+  "metres_per_unit": 1,
+  "bounds_xz_m": [
+    [
+      -60,
+      -50
+    ],
+    [
+      60,
+      50
+    ]
+  ],
+  "floor_height_m": 3.4,
+  "rooms_and_waypoints": [
+    [
+      "L1 Meeting  A",
+      [
+        -34.6,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "L1 Office  01",
+      [
+        -28.2,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "L1 Kitchen",
+      [
+        -17.7,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "L1 WC  /  W",
+      [
+        -13.76,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "L1 WC  /  M",
+      [
+        -11.24,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "L1 Power",
+      [
+        -8.2,
+        0.035,
+        -2.72
+      ]
+    ],
+    [
+      "Janitor",
+      [
+        -8.27,
+        0.035,
+        2.67
+      ]
+    ],
+    [
+      "Reception",
+      [
+        -22,
+        0.035,
+        8.8
+      ]
+    ],
+    [
+      "Staff",
+      [
+        -31.15,
+        0.035,
+        2.59
+      ]
+    ],
+    [
+      "Lobby",
+      [
+        -22,
+        0.035,
+        2.59
+      ]
+    ],
+    [
+      "Dispatch",
+      [
+        -14.88,
+        0.035,
+        2.59
+      ]
+    ],
+    [
+      "L1 corridor west",
+      [
+        -36,
+        0.035,
+        0
+      ]
+    ],
+    [
+      "L1 corridor east",
+      [
+        -7.3,
+        0.035,
+        0
+      ]
+    ],
+    [
+      "L2 Files",
+      [
+        -34.6,
+        3.435,
+        -2.72
+      ]
+    ],
+    [
+      "L2 Service",
+      [
+        -28.2,
+        3.435,
+        -2.72
+      ]
+    ],
+    [
+      "L2 Studio",
+      [
+        -16.55,
+        3.435,
+        -2.72
+      ]
+    ],
+    [
+      "L2 WC  /  W",
+      [
+        -11.2,
+        3.435,
+        -2.72
+      ]
+    ],
+    [
+      "L2 WC  /  M",
+      [
+        -7.75,
+        3.435,
+        -2.72
+      ]
+    ],
+    [
+      "Director",
+      [
+        -31.13,
+        3.435,
+        2.59
+      ]
+    ],
+    [
+      "Board",
+      [
+        -22,
+        3.435,
+        2.59
+      ]
+    ],
+    [
+      "Lounge",
+      [
+        -11.8,
+        3.435,
+        2.59
+      ]
+    ],
+    [
+      "L2 corridor west",
+      [
+        -36,
+        3.435,
+        0
+      ]
+    ],
+    [
+      "L2 corridor east",
+      [
+        -7.3,
+        3.435,
+        0
+      ]
+    ],
+    [
+      "Stair base",
+      [
+        -23,
+        0.035,
+        -2.62
+      ]
+    ],
+    [
+      "Stair top",
+      [
+        -23,
+        3.435,
+        -9.85
+      ]
+    ],
+    [
+      "Transfer",
+      [
+        -2,
+        0.035,
+        0
+      ]
+    ],
+    [
+      "Freight west",
+      [
+        4,
+        0.035,
+        0
+      ]
+    ],
+    [
+      "Freight center",
+      [
+        23,
+        0.035,
+        0
+      ]
+    ],
+    [
+      "Freight east",
+      [
+        42.21,
+        0.035,
+        -1
+      ]
+    ],
+    [
+      "Bay 9",
+      [
+        9,
+        -0.08499999999999999,
+        17.11
+      ]
+    ],
+    [
+      "Bay 23",
+      [
+        23,
+        -0.08499999999999999,
+        17.11
+      ]
+    ],
+    [
+      "Parking",
+      [
+        -22,
+        -0.08499999999999999,
+        23.61
+      ]
+    ],
+    [
+      "Entrance",
+      [
+        -22,
+        -0.08499999999999999,
+        47
+      ]
+    ],
+    [
+      "Gatehouse",
+      [
+        -14.59,
+        0.035,
+        41.339999999999996
+      ]
+    ],
+    [
+      "Equipment",
+      [
+        -2.2,
+        -0.08499999999999999,
+        -22.7
+      ]
+    ]
+  ],
+  "prop_counts": {
+    "korean_fire_extinguisher_01": 6,
+    "fire_alarm": 2,
+    "AirVent": 36,
+    "Outlet": 12,
+    "AirHandler": 11,
+    "WetFloorSign_01": 2,
+    "Bollard": 15,
+    "Rack": 24,
+    "PalletB": 34,
+    "BinStack": 33,
+    "PalletA": 61,
+    "Wrap": 28,
+    "Pallet": 24,
+    "industrial_storage_cart": 2,
+    "cardboard_box_01": 5,
+    "Bench": 3,
+    "metal_toolbox": 2,
+    "portable_generator": 2,
+    "wooden_crate_01": 1,
+    "Barrel_02": 5,
+    "FireHose": 1,
+    "Drain": 88,
+    "Stop": 14,
+    "LightMast": 9,
+    "utility_box_01": 15,
+    "Desk": 7,
+    "Chair": 32,
+    "Terminal": 12,
+    "Boxcar_Blue": 6,
+    "Boxcar_Red": 5,
+    "shrub_02": 94,
+    "Alder0": 113,
+    "Alder1": 49,
+    "GrassTuft": 469,
+    "weed_plant_02": 92,
+    "Reception": 1,
+    "Mug": 11,
+    "Sofa": 6,
+    "Coffee": 4,
+    "Water": 4,
+    "Bin": 8,
+    "Clock": 5,
+    "Computer": 7,
+    "Files": 12,
+    "Locker": 36,
+    "metal_office_desk": 4,
+    "Conference": 2,
+    "Kitchen": 2,
+    "Sink": 4,
+    "Toilet": 4,
+    "office_notepads": 1
+  },
+  "placed_props": 1425,
+  "batches": 84,
+  "dynamic_doors": 24,
+  "switches_and_inspectables": 28,
+  "fixtures": 80,
+  "probes": 7,
+  "zone_occluders": 248,
+  "static_shapes": 1127,
+  "indirect_light": {
+    "sheets": 1,
+    "size": 2048,
+    "passes": 3,
+    "rays": 48,
+    "density_scale": 1.0,
+    "scene_triangles": 53296,
+    "digest": "df081fb38358930c82eb4dc17eab72c2d20f494ec5245d3f20c25525fedf35c8"
+  }
+}

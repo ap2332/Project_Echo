@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_3jjw2"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_diff_2k.jpg" id="2_nsa6y"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_disp_2k.jpg" id="3_52fyr"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_nor_gl_2k.jpg" id="4_d3r4q"]
+[ext_resource type="Texture2D" path="res://assets/textures/concrete_floor_damaged_01/concrete_floor_damaged_01_arm_2k.jpg" id="5_dcy1e"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="6_o24cs"]
+
+[resource]
+resource_name = "Industrial Floor"
+render_priority = 0
+shader = ExtResource("1_3jjw2")
+shader_parameter/base_map = ExtResource("2_nsa6y")
+shader_parameter/normal_map = ExtResource("4_d3r4q")
+shader_parameter/orm_map = ExtResource("5_dcy1e")
+shader_parameter/height_map = ExtResource("3_52fyr")
+shader_parameter/weather = ExtResource("6_o24cs")
+shader_parameter/pigment = Color(0.5568628, 0.54901963, 0.5176471, 1)
+shader_parameter/average = Color(0.30588236, 0.2627451, 0.20784314, 1)
+shader_parameter/tile_m = 5.0
+shader_parameter/rough = 0.52
+shader_parameter/metal = 0.0
+shader_parameter/relief = 0.54
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 7

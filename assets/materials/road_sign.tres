@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/print.gdshader" id="1_v3jtj"]
+[ext_resource type="Texture2D" path="res://assets/decals/site_atlas.png" id="2_dwx5f"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="3_hibot"]
+
+[resource]
+resource_name = "Road Sign"
+render_priority = 0
+shader = ExtResource("1_v3jtj")
+shader_parameter/ink = ExtResource("2_dwx5f")
+shader_parameter/weather = ExtResource("3_hibot")
+shader_parameter/glow = 0.035
+shader_parameter/distress = 1.0

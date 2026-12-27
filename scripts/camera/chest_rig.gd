@@ -1,0 +1,143 @@
+extends Node3D
+## Inertial chest mount. The player's body responds directly to the mouse.
+## The recorded image has a small, bounded lag and a damped return to rest.
+
+const Profile = preload("res://scripts/player/movement_profile.gd")
+
+@onready var camera: Camera3D = $Camera
+@onready var flashlight: SpotLight3D = $Flashlight
+var profile: Profile
+var shake := 0.55
+var horizontal_fov := 108.0
+var turn := Vector2.ZERO
+var lean := 0.0
+var _elapsed := 0.0
+var _cycle_strength := 0.0
+var _last_velocity := Vector3.ZERO
+var _offset := Vector3.ZERO
+var _recoil := Vector3.ZERO
+var _step_filter := 0.0
+var _clearance := PhysicsShapeQueryParameters3D.new()
+var _beam := PhysicsRayQueryParameters3D.new()
+
+
+func _ready() -> void:
+	var lens_guard := SphereShape3D.new()
+	lens_guard.radius = 0.115
+	_clearance.shape = lens_guard
+	_clearance.collision_mask = 1
+	_beam.collision_mask = 1
+	get_viewport().size_changed.connect(_refresh_projection)
+
+
+func configure(values: Dictionary) -> void:
+	shake = clampf(values.get("camera_shake", shake), 0.0, 1.0)
+	horizontal_fov = clampf(values.get("fov", horizontal_fov), 90.0, 120.0)
+	_refresh_projection()
+
+
+func _refresh_projection() -> void:
+	if profile:
+		_update_projection(get_parent().aim)
+
+
+func _update_projection(zoom: float) -> void:
+	var size := get_viewport().get_visible_rect().size
+	var aspect := size.x / size.y if size.y > 0.0 else 16.0 / 9.0
+	var horizontal := deg_to_rad(horizontal_fov - zoom * profile.zoom_degrees)
+	# KEEP_HEIGHT expects a vertical field of view, even on an ultrawide screen.
+	camera.fov = rad_to_deg(2.0 * atan(tan(horizontal * 0.5) / maxf(aspect, 0.25)))
+
+
+func reset(pitch: float) -> void:
+	turn = Vector2.ZERO
+	lean = 0.0
+	_elapsed = 0.0
+	_cycle_strength = 0.0
+	_last_velocity = Vector3.ZERO
+	_offset = Vector3.ZERO
+	_recoil = Vector3.ZERO
+	_step_filter = 0.0
+	position = Vector3.UP * profile.chest
+	rotation = Vector3(pitch, 0, 0)
+	flashlight.rotation = Vector3.ZERO
+	_update_projection(0.0)
+
+
+func _integrate_inertia(local_velocity: Vector3, delta: float) -> Vector3:
+	# Analytic underdamped oscillator. This keeps the same timing at any tick rate.
+	_recoil += (_last_velocity - local_velocity).limit_length(5.5) * Vector3(0.087, 0.061, 0.072)
+	_last_velocity = local_velocity
+	const DECAY := 11.0
+	const FREQUENCY := 14.0
+	var x0 := _offset
+	var v0 := _recoil
+	var damp := exp(-DECAY * delta)
+	var sine := sin(FREQUENCY * delta) / FREQUENCY
+	var cosine := cos(FREQUENCY * delta)
+	_offset = damp * (cosine * x0 + sine * (v0 + DECAY * x0))
+	_recoil = damp * (cosine * v0 - sine * (DECAY * v0 + (DECAY * DECAY + FREQUENCY * FREQUENCY) * x0))
+	return _offset.limit_length(0.047)
+
+
+func _lens_clearance(base: Vector3, motion: Vector3) -> float:
+	var body := get_parent_node_3d().global_transform
+	_clearance.transform = Transform3D(Basis.IDENTITY, body * base)
+	_clearance.motion = body.basis * motion
+	var travel := get_world_3d().direct_space_state.cast_motion(_clearance)
+	return travel[0] if travel.size() else 0.0
+
+
+func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vector2, rise: float) -> void:
+	_elapsed = fmod(_elapsed + delta, 120.0 * TAU)
+	var zoom: float = player.aim
+	var low: float = player.crouch_amount
+	var run: float = player.sprint_amount
+	var phase: float = player.stride
+	var movement: float = player.horizontal_speed if player.is_on_floor() else 0.0
+	var velocity_local := player.global_basis.inverse() * player.velocity
+	turn = ((turn + look) * exp(-delta * 16.0)).clamp(Vector2(-0.08, -0.08), Vector2(0.08, 0.08))
+	var lean_goal := Input.get_axis(&"lean_left", &"lean_right") * (1.0 - run)
+	lean = lerpf(lean, lean_goal, 1.0 - exp(-11.6 * delta))
+	_cycle_strength = lerpf(_cycle_strength, clampf(movement / profile.walk, 0.0, 1.0), 1.0 - exp(-13.0 * delta))
+	# The vertical correction absorbs discrete kerbs, not jumps or the stair slope.
+	_step_filter = clampf((_step_filter - rise) * exp(-delta * 17.0), -0.15, 0.15)
+	var height := lerpf(profile.chest, profile.low_chest, low)
+	var amplitude := _cycle_strength * (1.0 + 1.14 * run) * (1.0 - low * 0.36)
+	var scale := shake * (1.0 - 0.67 * zoom)
+	var bob := Vector3(
+		0.021 * sin(phase) + 0.0028 * sin(phase * 2.0),
+		-0.019 * cos(phase * 2.0) + 0.0031 * sin(phase),
+		0.009 * sin(phase * 2.0 + 0.4)
+	) * amplitude
+	var breath := sin(_elapsed * 1.40)
+	bob.y += 0.0035 * breath
+	var inertia := _integrate_inertia(velocity_local, delta)
+	var shift := Vector3(lean * profile.lean_offset, _step_filter, -0.054)
+	shift += (bob + inertia) * scale
+	var base := Vector3.UP * height
+	var safe := _lens_clearance(base, shift)
+	position = base + shift * safe
+	var rock := 0.0083 * sin(phase + 0.16) * amplitude + turn.x * 0.36 - velocity_local.x * 0.0035
+	var nod := 0.0042 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * 0.57
+	rotation = Vector3(
+		pitch + (nod - 0.31 * turn.y) * scale,
+		(-turn.x * 0.36 + amplitude * sin(phase) * 0.0032) * scale,
+		-deg_to_rad(profile.lean_degrees) * lean * safe + rock * scale
+	)
+	_update_projection(zoom)
+	if flashlight.visible:
+		_follow_lens(delta)
+
+
+func _follow_lens(delta: float) -> void:
+	var lag := Vector3(-turn.y, -turn.x, 0.0) * 0.38 * shake
+	flashlight.rotation = flashlight.rotation.lerp(lag, 1.0 - exp(-25.0 * delta))
+	_beam.from = flashlight.global_position
+	_beam.to = _beam.from - flashlight.global_basis.z * 5.3
+	var hit := get_world_3d().direct_space_state.intersect_ray(_beam)
+	var distance := _beam.from.distance_to(hit.position) if not hit.is_empty() else 5.3
+	# Limit near-field glare on a wall. Power drops faster than it recovers.
+	var power := 0.10 + 12.5 * smoothstep(0.03, 4.85, distance)
+	var response := 36.0 if power < flashlight.light_energy else 7.0
+	flashlight.light_energy = lerpf(flashlight.light_energy, power, 1.0 - exp(-response * delta))

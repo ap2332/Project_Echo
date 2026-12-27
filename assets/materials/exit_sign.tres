@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/print.gdshader" id="1_fy248"]
+[ext_resource type="Texture2D" path="res://assets/decals/site_atlas.png" id="2_isbe3"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="3_mr1da"]
+
+[resource]
+resource_name = "Exit Sign"
+render_priority = 0
+shader = ExtResource("1_fy248")
+shader_parameter/ink = ExtResource("2_isbe3")
+shader_parameter/weather = ExtResource("3_mr1da")
+shader_parameter/glow = 1.27
+shader_parameter/distress = 0.16

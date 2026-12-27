@@ -1,0 +1,6 @@
+[gd_resource type="Texture2DArray" format=3]
+
+[ext_resource type="Image" path="res://resources/environments/radiance_0.res" id="1"]
+
+[resource]
+_images = Array[Image]([ExtResource("1")])

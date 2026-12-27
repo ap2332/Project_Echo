@@ -1,0 +1,13 @@
+.godot/
+.export/
+export_credentials.cfg
+exports/*
+!exports/.gdignore
+*.blend[0-9]
+*.tmp
+*.log
+__pycache__/
+.venv/
+.env*
+.DS_Store
+source_assets/.build/

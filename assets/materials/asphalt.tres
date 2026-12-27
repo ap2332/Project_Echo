@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/field_surface.gdshader" id="1_7ikwd"]
+[ext_resource type="Texture2D" path="res://assets/textures/asphalt_04/asphalt_04_diff_2k.jpg" id="2_51tri"]
+[ext_resource type="Texture2D" path="res://assets/decals/catchment.png" id="3_pr6xf"]
+[ext_resource type="Texture2D" path="res://assets/textures/asphalt_04/asphalt_04_disp_2k.jpg" id="4_js83j"]
+[ext_resource type="Texture2D" path="res://assets/textures/asphalt_04/asphalt_04_nor_gl_2k.jpg" id="5_15wcf"]
+[ext_resource type="Texture2D" path="res://assets/textures/asphalt_04/asphalt_04_arm_2k.jpg" id="6_15fsg"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="7_ep02q"]
+
+[resource]
+resource_name = "Asphalt"
+render_priority = 0
+shader = ExtResource("1_7ikwd")
+shader_parameter/base_map = ExtResource("2_51tri")
+shader_parameter/normal_map = ExtResource("5_15wcf")
+shader_parameter/orm_map = ExtResource("6_15fsg")
+shader_parameter/height_map = ExtResource("4_js83j")
+shader_parameter/weather = ExtResource("7_ep02q")
+shader_parameter/basins = ExtResource("3_pr6xf")
+shader_parameter/pigment = Color(0.34509805, 0.34901962, 0.34901962, 1)
+shader_parameter/average = Color(0.52156866, 0.5058824, 0.49411765, 1)
+shader_parameter/tile_m = 4.04
+shader_parameter/rough = 0.58
+shader_parameter/metal = 0.0
+shader_parameter/relief = 0.81
+shader_parameter/day_scale = 1.0
+shader_parameter/family = 1

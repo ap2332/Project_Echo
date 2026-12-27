@@ -1,0 +1,64 @@
+{
+  "audit_utc": "2026-12-27T05:40:28Z",
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.64",
+  "architecture": "x86_64",
+  "cpu": {
+    "model": "Intel Xeon Platinum 8573C",
+    "logical_cpus": 3,
+    "quota": "200000 100000"
+  },
+  "ram": {
+    "host_bytes": 10452434944,
+    "cgroup_limit_bytes": 8589934592
+  },
+  "disk_free_bytes": 6882447360,
+  "graphics": {
+    "hardware_gpu": "unavailable",
+    "device_nodes": [],
+    "vram_dedicated_bytes": "unavailable",
+    "vulkan": "1.4.305",
+    "driver": "Mesa 25.0.7-2+deb13u1, llvmpipe (LLVM 19.1.7, 256 bits)",
+    "device_type": "CPU, shared memory",
+    "display": "Xvfb X11 virtual screen at 4096x2304x24",
+    "godot_runtime_probe": "Vulkan 1.4.305 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 19.1.7, 256 bits)"
+  },
+  "godot": {
+    "preinstalled": "4.7.2.stable.official.ed1daf0bf",
+    "preinstalled_path": "/usr/local/bin/godot",
+    "used": "4.8.stable.official.6b1d9928d",
+    "used_path": "/workspace/scratch/bin/Godot_v4.8-stable_linux.x86_64",
+    "cli_test": true,
+    "release": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+    "verified_release_artifacts": {
+      "Godot_v4.8-stable_export_templates.tpz": "sha256:b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+      "Godot_v4.8-stable_linux.x86_64.zip": "sha256:df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893"
+    },
+    "rendering_method": "Forward+",
+    "templates": "4.8.stable"
+  },
+  "blender": {
+    "path": "/usr/bin/blender",
+    "version": "Blender 4.3.2"
+  },
+  "python": "3.12.14",
+  "network": "HTTPS access to Godot, Debian, Poly Haven and Google Fonts verified. GitHub repository creation returned HTTP 403.",
+  "tools": {
+    "image": [
+      "Pillow",
+      "ImageMagick",
+      "OpenEXR"
+    ],
+    "audio": [
+      "FFmpeg",
+      "Sound",
+      "SciPy"
+    ],
+    "capture": [
+      "Godot ViewportTexture",
+      "Godot Movie Maker",
+      "Xvfb",
+      "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+    ]
+  }
+}

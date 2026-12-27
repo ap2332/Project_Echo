@@ -1,0 +1,26 @@
+# PROJECT ECHO · La terminal después de la lluvia
+
+[English](../../README.md) · [Español](./es.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+Son las 15:30. Explora un centro logístico vacío con una cámara corporal. Desde el aparcamiento, entra en recepción y sube a la sala de reuniones. Baja y cruza el pasillo hasta el almacén. Sal por los muelles de carga. No hay combates ni límite de tiempo.
+
+## Inicio
+
+Descomprime la versión x86-64 para Windows o Linux. Conserva el ejecutable y el archivo PCK en la misma carpeta. Abre el juego y selecciona **Start Demo**. Si va lento, elige Low en **Settings → Graphics**. Puedes jugar sin conexión.
+
+| ⌨ | Español |
+| --- | --- |
+| W A S D · Mouse | Moverse y mirar |
+| Shift · Ctrl · Alt · Space | Correr, agacharse, caminar despacio, saltar |
+| Q · E | Inclinarse a ambos lados |
+| F · T | Usar puertas e interruptores, encender la linterna |
+| RMB · G · X · H | Apuntar, examinar, cambiar y bajar el equipo |
+| V · F3 · F12 · Esc | Efectos de cámara, rendimiento, captura, pausa |
+
+**Godot 4.8** — Importa el proyecto con Godot 4.8 estable. Pulsa F5 al terminar. Puedes desactivar el movimiento de la cámara en Camera. [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+Incluye código, gráficos y sonidos generados por IA. Elige MIT-0 o 0BSD para el código original. Conserva las licencias y los créditos de terceros.
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)

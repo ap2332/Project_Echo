@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/alder.gdshader" id="1_d8xub"]
+[ext_resource type="Texture2D" path="res://assets/decals/alder.png" id="2_fhth6"]
+
+[resource]
+resource_name = "Canopy"
+render_priority = 0
+shader = ExtResource("1_d8xub")
+shader_parameter/leaves = ExtResource("2_fhth6")

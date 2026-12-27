@@ -1,0 +1,19 @@
+{
+  "Buses": true,
+  "Clean": true,
+  "Doors": true,
+  "Lighting": true,
+  "Main menu": true,
+  "Pause": true,
+  "Persist sensitivity": true,
+  "Preset 0": true,
+  "Preset 1": true,
+  "Preset 2": true,
+  "Preset 3": true,
+  "Restart": true,
+  "Resume": true,
+  "Return": true,
+  "Start": true,
+  "controls": true,
+  "settings": true
+}

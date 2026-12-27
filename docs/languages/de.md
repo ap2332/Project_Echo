@@ -1,0 +1,26 @@
+# PROJECT ECHO · Das Frachtterminal nach dem Regen
+
+[English](../../README.md) · [Deutsch](./de.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+Es ist 15:30 Uhr. Erkunde das verlassene Gelände mit einer Körperkamera. Geh vom Parkplatz zum Empfang und über die Treppe zum Besprechungsraum. Kehre ins Erdgeschoss zurück. Durch den Verbindungsgang erreichst du die Lagerhalle und über die Laderampen den Hof. Es gibt weder Kämpfe noch ein Zeitlimit.
+
+## Spiel starten
+
+Entpacke die x86-64-Version für Windows oder Linux. Lass die ausführbare Datei und die PCK-Datei im selben Ordner. Starte das Spiel und wähle **Start Demo**. Bei geringer Leistung wähle Low unter **Settings → Graphics**. Das Spiel funktioniert offline.
+
+| ⌨ | Deutsch |
+| --- | --- |
+| W A S D · Mouse | Bewegen und umsehen |
+| Shift · Ctrl · Alt · Space | Rennen, ducken, langsam gehen, springen |
+| Q · E | Nach links oder rechts lehnen |
+| F · T | Türen und Schalter bedienen, Taschenlampe umschalten |
+| RMB · G · X · H | Zielen, prüfen, Ausrüstung wechseln und senken |
+| V · F3 · F12 · Esc | Kameraeffekte, Leistung, Bildschirmfoto, Pause |
+
+**Godot 4.8** — Importiere das Projekt in Godot 4.8 Stable. Drücke danach F5. Unter Camera kannst du die Kamerabewegung auf null stellen. [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+Das Projekt enthält KI-generierten Code sowie KI-generierte Grafik und Geräusche. Für eigenen Code gilt wahlweise MIT-0 oder 0BSD. Behalte die Lizenzhinweise und Urheberangaben Dritter bei.
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)

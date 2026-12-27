@@ -1,0 +1,226 @@
+{
+  "checks": [
+    {
+      "name": "spawn supported",
+      "observed": "0.0002604163019",
+      "status": "PASS"
+    },
+    {
+      "name": "no footsteps at rest",
+      "observed": "0",
+      "status": "PASS"
+    },
+    {
+      "name": "walk speed",
+      "observed": "1.99999809265137",
+      "status": "PASS"
+    },
+    {
+      "name": "distance-driven steps",
+      "observed": "3",
+      "status": "PASS"
+    },
+    {
+      "name": "sprint speed",
+      "observed": "4.4999885559082",
+      "status": "PASS"
+    },
+    {
+      "name": "quiet walk speed",
+      "observed": "0.79999923706055",
+      "status": "PASS"
+    },
+    {
+      "name": "crouching speed",
+      "observed": "1.10000610351562",
+      "status": "PASS"
+    },
+    {
+      "name": "braking",
+      "observed": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "jump and landing",
+      "observed": "0.4898861348629",
+      "status": "PASS"
+    },
+    {
+      "name": "smooth crouch height",
+      "observed": "0.90578120946884",
+      "status": "PASS"
+    },
+    {
+      "name": "low ceiling prevents standing",
+      "observed": "(4.0, 0.001, -1.664166)",
+      "status": "PASS"
+    },
+    {
+      "name": "automatic standing under clear headroom",
+      "observed": "(4.0, 0.001, -4.113934)",
+      "status": "PASS"
+    },
+    {
+      "name": "small kerb",
+      "observed": "(12.0, 0.147, -1.592492)",
+      "status": "PASS"
+    },
+    {
+      "name": "stair slope up",
+      "observed": "(-4.0, 3.401, -8.404774)",
+      "status": "PASS"
+    },
+    {
+      "name": "stair slope down",
+      "observed": "(-4.0, 0.001, 2.300809)",
+      "status": "PASS"
+    },
+    {
+      "name": "surface routing",
+      "observed": "54",
+      "status": "PASS"
+    },
+    {
+      "name": "wetness field",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "toggle crouch",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "toggle sprint",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "horizontal field of view",
+      "observed": "108.0",
+      "status": "PASS"
+    },
+    {
+      "name": "lean stops before wall",
+      "observed": "7.88488292694092",
+      "status": "PASS"
+    },
+    {
+      "name": "lean recovers",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "opposite lean",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "aim narrows field of view",
+      "observed": "91.0328140258789",
+      "status": "PASS"
+    },
+    {
+      "name": "shake zero",
+      "observed": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "breathing motion",
+      "observed": "0.00334990024567",
+      "status": "PASS"
+    },
+    {
+      "name": "torch on",
+      "observed": "5.97593212127686",
+      "status": "PASS"
+    },
+    {
+      "name": "torch off",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "interaction reach",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "closed door in focus",
+      "observed": "Open  ·  Reception",
+      "status": "PASS"
+    },
+    {
+      "name": "hinge swings away",
+      "observed": "1.71042266695444",
+      "status": "PASS"
+    },
+    {
+      "name": "enter door sweep",
+      "observed": "6.05916738510132",
+      "status": "PASS"
+    },
+    {
+      "name": "door anti-pinch",
+      "observed": "1.71042266695444",
+      "status": "PASS"
+    },
+    {
+      "name": "clear doorway",
+      "observed": "4.35750198364258",
+      "status": "PASS"
+    },
+    {
+      "name": "door closes",
+      "observed": "0.0",
+      "status": "PASS"
+    },
+    {
+      "name": "two-sided hinge",
+      "observed": "-1.71042266695444",
+      "status": "PASS"
+    },
+    {
+      "name": "switch focus",
+      "observed": "Turn off  ·  Lights",
+      "status": "PASS"
+    },
+    {
+      "name": "local switch",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "visible emitter follows light",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "power cut",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "power restoration remembers switches",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "inspect",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "wall occludes interaction",
+      "observed": "",
+      "status": "PASS"
+    },
+    {
+      "name": "input disabled",
+      "observed": "",
+      "status": "PASS"
+    }
+  ],
+  "failed": 0,
+  "passed": 44
+}

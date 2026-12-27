@@ -1,0 +1,357 @@
+{
+  "checks": [
+    {
+      "name": "Arrival to loading bay / Spawn supported",
+      "observed": "(-22.0, -0.119927, 47.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Parking",
+      "observed": "(-22.0, -0.119, 23.60953)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Enter through left glass leaf",
+      "observed": "(-22.74, 0.013, 8.988396)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Reception",
+      "observed": "(-22.00592, 0.013, 8.801506)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Lobby",
+      "observed": "(-21.99999, 0.001, 2.577695)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Stair base",
+      "observed": "(-23.0, 0.001, -2.617253)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Stair top",
+      "observed": "(-23.0, 3.401, -9.844173)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Clear stairwell balustrade",
+      "observed": "(-22.89001, 3.401, 0.001603)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Board",
+      "observed": "(-21.98749, 3.401, 2.590015)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Stair top",
+      "observed": "(-22.98588, 3.401, -9.849996)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Stair base",
+      "observed": "(-22.99998, 0.001, -2.632927)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Return to ground floor",
+      "observed": "(-23.0, 0.001, -0.00883)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / L1 corridor east",
+      "observed": "(-7.309668, 0.001, -0.000005)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Transfer",
+      "observed": "(-1.98582, 0.001, 0.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Freight west",
+      "observed": "(4.002934, 0.001, -0.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Freight center",
+      "observed": "(22.99266, 0.001, -0.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Arrival to loading bay / Bay 23",
+      "observed": "(23.0, -0.119, 17.11813)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Spawn supported",
+      "observed": "(-22.74, -0.119875, 23.61)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Direct walk from starting point",
+      "observed": "(-22.74, 0.001, -0.005257)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 corridor west",
+      "observed": "(-35.99631, 0.001, -0.000001)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 Meeting  A",
+      "observed": "(-34.59998, 0.001, -2.723921)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Staff",
+      "observed": "(-31.15, 0.001, 2.590594)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 Office  01",
+      "observed": "(-28.20001, 0.001, -2.723913)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 Kitchen",
+      "observed": "(-17.69999, 0.001, -2.723901)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Dispatch",
+      "observed": "(-14.88, 0.001, 2.590594)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 WC  /  W",
+      "observed": "(-13.76001, 0.008463, -2.723201)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 WC  /  M",
+      "observed": "(-11.24001, 0.008463, -2.723192)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Janitor",
+      "observed": "(-8.270062, -0.000057, 2.657185)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L1 Power",
+      "observed": "(-8.200157, 0.000863, -2.713831)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Stair base",
+      "observed": "(-23.00002, 0.000863, -2.623847)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Stair top",
+      "observed": "(-23.0, 3.399943, -9.846528)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Clear stairwell balustrade",
+      "observed": "(-22.89001, 3.400863, 0.001356)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 corridor west",
+      "observed": "(-36.01247, 3.400863, -0.000001)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 Files",
+      "observed": "(-34.60002, 3.399943, -2.72381)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Director",
+      "observed": "(-31.13, 3.400863, 2.590469)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 Service",
+      "observed": "(-28.19999, 3.399943, -2.723797)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 Studio",
+      "observed": "(-16.55, 3.399943, -2.723796)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Lounge",
+      "observed": "(-11.8, 3.399943, 2.59047)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 WC  /  W",
+      "observed": "(-11.19999, 3.408463, -2.722935)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 WC  /  M",
+      "observed": "(-7.750008, 3.408463, -2.72308)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 corridor east",
+      "observed": "(-7.292562, 3.399943, -0.000004)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / L2 corridor west",
+      "observed": "(-36.01299, 3.400863, -0.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / West emergency exit",
+      "observed": "(-39.73667, 3.400863, -0.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Outdoor stair descent",
+      "observed": "(-39.75, 0.000863, 8.417096)",
+      "status": "PASS"
+    },
+    {
+      "name": "Office circuit / Return to pavement",
+      "observed": "(-39.75, -0.119137, 14.6041)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Spawn supported",
+      "observed": "(9.0, -0.119875, 17.11)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Enter raised dock",
+      "observed": "(9.0, -0.000057, 8.691631)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Pass rack end",
+      "observed": "(6.862016, -0.000057, 0.010407)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Freight center",
+      "observed": "(23.01742, 0.000863, -0.000011)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Freight east",
+      "observed": "(42.20996, 0.000863, -0.990685)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / East emergency exit",
+      "observed": "(46.13043, -0.119137, -1.000001)",
+      "status": "PASS"
+    },
+    {
+      "name": "Outdoor service track / Equipment",
+      "observed": "(-2.199947, -0.120057, -22.69391)",
+      "status": "PASS"
+    },
+    {
+      "name": "Gatehouse / Spawn supported",
+      "observed": "(-22.0, -0.119875, 47.0)",
+      "status": "PASS"
+    },
+    {
+      "name": "Gatehouse / Gatehouse",
+      "observed": "(-14.59218, -0.000057, 41.34)",
+      "status": "PASS"
+    },
+    {
+      "name": "Gatehouse / Gatehouse exit",
+      "observed": "(-22.01106, -0.119137, 41.34)",
+      "status": "PASS"
+    },
+    {
+      "name": "Coverage / All packed waypoints reached",
+      "observed": "[]",
+      "status": "PASS"
+    },
+    {
+      "name": "Coverage / Walking remains grounded",
+      "observed": "Longest airborne interval 0 ticks",
+      "status": "PASS"
+    }
+  ],
+  "distance_m": 591.47,
+  "doors_opened_by_action": [
+    "/root/Calder/Admin_2_Interior/Door_Conference2",
+    "/root/Calder/Admin_1_Interior/Door_Office  01",
+    "/root/Calder/Admin_1_Interior/Door_Dispatch",
+    "/root/Calder/Admin_1_Interior/Door_WC  _  W",
+    "/root/Calder/Admin_1_Interior/Door_WC  _  M",
+    "/root/Calder/Admin_1_Interior/Door_Janitor",
+    "/root/Calder/Admin_1_Interior/Door_Power",
+    "/root/Calder/Admin_2_Interior/Door_Conference2",
+    "/root/Calder/Admin_2_Interior/Door_Files",
+    "/root/Calder/Admin_2_Interior/Door_Director",
+    "/root/Calder/Admin_2_Interior/Door_Service",
+    "/root/Calder/Admin_2_Interior/Door_WC  _  W",
+    "/root/Calder/Admin_2_Interior/Door_WC  _  M",
+    "/root/Calder/Admin_2_Shell/Door_Exit",
+    "/root/Calder/Freight_Shell/Door_East exit",
+    "/root/Calder/Guard_Station/Door_Exit"
+  ],
+  "failed": 0,
+  "failures": [],
+  "footsteps": {
+    "asphalt": 163,
+    "concrete": 185,
+    "metal": 35,
+    "tile": 414,
+    "wet": 6
+  },
+  "max_airborne_ticks": 0,
+  "passed": 57,
+  "visited": [
+    "Entrance",
+    "Parking",
+    "Reception",
+    "Lobby",
+    "Stair base",
+    "Stair top",
+    "Board",
+    "L1 corridor east",
+    "Transfer",
+    "Freight west",
+    "Freight center",
+    "Bay 23",
+    "L1 corridor west",
+    "L1 Meeting  A",
+    "Staff",
+    "L1 Office  01",
+    "L1 Kitchen",
+    "Dispatch",
+    "L1 WC  /  W",
+    "L1 WC  /  M",
+    "Janitor",
+    "L1 Power",
+    "L2 corridor west",
+    "L2 Files",
+    "Director",
+    "L2 Service",
+    "L2 Studio",
+    "Lounge",
+    "L2 WC  /  W",
+    "L2 WC  /  M",
+    "L2 corridor east",
+    "Bay 9",
+    "Freight east",
+    "Equipment",
+    "Gatehouse"
+  ],
+  "waypoints": 35
+}

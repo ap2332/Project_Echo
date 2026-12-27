@@ -1,0 +1,26 @@
+# PROJECT ECHO · 비가 그친 화물 터미널
+
+[English](../../README.md) · [한국어](./ko.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+오후 3시 30분, 인적이 끊긴 물류 단지를 가슴에 단 카메라로 둘러보세요. 주차장에서 안내 데스크를 지나 2층 회의실로 올라갑니다. 다시 내려와 연결 통로를 따라 창고로 들어가 하역장으로 나가세요. 전투와 시간제한은 없습니다.
+
+## 시작하기
+
+Windows 또는 Linux용 x86-64 압축 파일을 풀고 실행 파일과 PCK 파일을 같은 폴더에 두세요. 게임을 실행하고 **Start Demo**를 선택하세요. 느리면 **Settings → Graphics**에서 Low를 선택하세요. 인터넷 없이 플레이할 수 있습니다.
+
+| ⌨ | 한국어 |
+| --- | --- |
+| W A S D · Mouse | 이동 및 시점 조절 |
+| Shift · Ctrl · Alt · Space | 달리기, 웅크리기, 천천히 걷기, 점프 |
+| Q · E | 좌우로 기울이기 |
+| F · T | 문과 스위치 조작, 손전등 |
+| RMB · G · X · H | 조준, 점검, 장비 전환, 내리기 |
+| V · F3 · F12 · Esc | 카메라 효과, 성능 표시, 화면 저장, 일시 정지 |
+
+**Godot 4.8** — Godot 4.8 안정판으로 프로젝트를 가져온 후 F5를 누르세요. Camera에서 흔들림을 0으로 설정할 수 있습니다. [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+AI로 생성한 코드, 그래픽 및 효과음이 포함되어 있습니다. 자체 코드는 MIT-0 또는 0BSD를 적용합니다. 타사 라이선스와 저작권 표시를 유지하세요.
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)

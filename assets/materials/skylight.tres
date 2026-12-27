@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/glazing.gdshader" id="1_282s6"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="2_yjjok"]
+
+[resource]
+resource_name = "Skylight"
+render_priority = 0
+shader = ExtResource("1_282s6")
+shader_parameter/residue = ExtResource("2_yjjok")
+shader_parameter/roof = true

@@ -1,0 +1,69 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/camera/chest_rig.gd" id="2_rig"]
+[ext_resource type="Script" path="res://scripts/player/movement_profile.gd" id="3_profile"]
+
+[sub_resource type="Resource" id="Resource_movement"]
+script = ExtResource("3_profile")
+
+[sub_resource type="CapsuleShape3D" id="Capsule_player"]
+radius = 0.32
+height = 1.75
+
+[sub_resource type="Gradient" id="Gradient_beam"]
+offsets = PackedFloat32Array(0, 0.16, 0.34, 0.61, 0.85, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.986, 0.986, 0.988, 1, 0.831, 0.838, 0.86, 1, 0.626, 0.635, 0.654, 1, 0.442, 0.452, 0.466, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_beam"]
+gradient = SubResource("Gradient_beam")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+floor_constant_speed = true
+floor_snap_length = 0.27
+max_slides = 7
+platform_floor_layers = 0
+script = ExtResource("1_player")
+profile = SubResource("Resource_movement")
+
+[node name="Capsule" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.875, 0)
+shape = SubResource("Capsule_player")
+
+[node name="Bodycam" type="Node3D" parent="."]
+position = Vector3(0, 1.475, 0)
+script = ExtResource("2_rig")
+
+[node name="Camera" type="Camera3D" parent="Bodycam"]
+fov = 75.495
+near = 0.035
+far = 235.0
+
+[node name="EquipmentAnchor" type="Node3D" parent="Bodycam/Camera"]
+
+[node name="Flashlight" type="SpotLight3D" parent="Bodycam"]
+visible = false
+position = Vector3(0.061, -0.054, -0.034)
+light_color = Color(1, 0.978, 0.933, 1)
+light_energy = 3.2
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.56
+light_projector = SubResource("GradientTexture2D_beam")
+light_bake_mode = 0
+light_cull_mask = 1
+shadow_enabled = true
+shadow_bias = 0.023
+shadow_normal_bias = 0.52
+shadow_blur = 1.2
+shadow_caster_mask = 1
+spot_range = 18.0
+spot_attenuation = 1.12
+spot_angle = 25.0
+spot_angle_attenuation = 0.67

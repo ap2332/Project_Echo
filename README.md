@@ -1,0 +1,46 @@
+# PROJECT ECHO
+
+[繁體中文](docs/languages/zh-TW.md) · [简体中文](docs/languages/zh-CN.md) · [日本語](docs/languages/ja.md) · [한국어](docs/languages/ko.md) · [Español](docs/languages/es.md) · [Deutsch](docs/languages/de.md) · [Français](docs/languages/fr.md) · [Português](docs/languages/pt.md) · [Italiano](docs/languages/it.md) · [Русский](docs/languages/ru.md) · [العربية](docs/languages/ar.md) · [Bahasa Indonesia](docs/languages/id.md) · [हिन्दी](docs/languages/hi.md)
+
+**Calder Freight, Terminal 03 · 15:30 · After the rain**
+
+![The freight terminal in the running game](screenshots/Menu.png)
+
+Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies, weapons that fire, or mission timers.
+
+[Download version 1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+
+## Start the demo
+
+1. Select the archive for Windows or Linux on an x86-64 computer.
+2. Extract all files into one folder. Keep the executable and the PCK file together.
+3. On Windows, start `Project_Echo.exe`. On Linux, run `./Project_Echo.x86_64`.
+4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.
+
+Use a Vulkan graphics device for Forward+. The first start can take time while the driver compiles shaders. You can play offline.
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| W A S D / mouse | Move / look |
+| Shift / Ctrl / Alt / Space | Run / crouch / move slowly / jump |
+| Q / E | Lean left / right |
+| F / T | Use the nearest control in view / switch the flashlight |
+| Right mouse button / G | Aim / inspect the instrument |
+| X / H | Change the instrument / lower or raise it |
+| V | Switch between the body camera and the clean view |
+| F3 / F12 | Show performance data / save a PNG |
+| Esc | Pause or resume |
+
+Use **Settings → Camera** to set camera shake to zero. Set the horizontal field of view there. Settings and screen captures stay in the [Godot user data folder](https://docs.godotengine.org/en/4.8/tutorials/io/data_paths.html) for PROJECT ECHO.
+
+## Open the project
+
+Use the standard [Godot 4.8 stable editor](https://godotengine.org/download/archive/4.8-stable/). Import `project.godot`. Wait for the asset import to finish. Press F5. Open `scenes/world/calder.tscn` to edit the site. You do not need Blender or Python to play or edit the saved scene.
+
+[Build and test instructions](docs/BUILD.md) · [Version history](CHANGELOG.md) · [Asset sources](reports/asset_manifest.json)
+
+## Credits and rights
+
+ap2332 and Codex made this project. It contains AI-generated code, geometry, sound effects and documentation. Choose [MIT-0](LICENSE-mit-0.md) or [0BSD](LICENSE-0bsd.md) for the original code. Third-party attribution requirements can apply. Keep the [license notices](LICENSES.md) with any copy of the game.

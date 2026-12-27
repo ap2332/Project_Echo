@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/materials/glazing.gdshader" id="1_cprqi"]
+[ext_resource type="Texture2D" path="res://assets/decals/weather.png" id="2_twkyn"]
+
+[resource]
+resource_name = "Glass"
+render_priority = 0
+shader = ExtResource("1_cprqi")
+shader_parameter/residue = ExtResource("2_twkyn")
+shader_parameter/roof = false

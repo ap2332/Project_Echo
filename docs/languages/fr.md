@@ -1,0 +1,26 @@
+# PROJECT ECHO · Le terminal après la pluie
+
+[English](../../README.md) · [Français](./fr.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+
+![Calder Freight](../../screenshots/Menu.png)
+
+Il est 15 h 30. Explorez un site logistique désert avec une caméra piéton. Du parking, rejoignez l’accueil et montez à la salle de réunion. Redescendez et empruntez la passerelle vers l’entrepôt. Sortez par les quais de chargement. Aucun combat ni temps limité.
+
+## Démarrage
+
+Décompressez la version x86-64 pour Windows ou Linux. Gardez le fichier PCK et l’exécutable dans le même dossier. Lancez le jeu et choisissez **Start Demo**. En cas de ralentissement, choisissez Low dans **Settings → Graphics**. Le jeu fonctionne hors ligne.
+
+| ⌨ | Français |
+| --- | --- |
+| W A S D · Mouse | Se déplacer et regarder |
+| Shift · Ctrl · Alt · Space | Courir, s’accroupir, marcher lentement, sauter |
+| Q · E | Se pencher à gauche ou à droite |
+| F · T | Utiliser les portes et les interrupteurs, allumer la lampe |
+| RMB · G · X · H | Viser, examiner, changer et abaisser le matériel |
+| V · F3 · F12 · Esc | Effets de caméra, performances, capture, pause |
+
+**Godot 4.8** — Importez le projet dans Godot 4.8 stable. Appuyez ensuite sur F5. Dans Camera, réglez les secousses sur zéro si nécessaire. [project.godot](../../project.godot) · [F5](../BUILD.md)
+
+Ce projet inclut du code, des graphismes et des sons générés par IA. Le code original est sous licence MIT-0 ou 0BSD, au choix. Conservez les licences et les mentions des tiers.
+
+[LICENSES](../../LICENSES.md) · [CC0](../../reports/asset_manifest.json) · [PNG](../../screenshots/)
