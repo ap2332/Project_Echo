@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.1)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.2)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-linux-x86_64.zip)
+
+[▶ गलियारे की खिड़कियों से आती रोशनी और फ़र्श पर घिसाव · 1.3.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.2/screenshots/Bridge.mp4)
 
 [▶ सीढ़ियों पर खिड़की की ओर मुड़ते समय स्वचालित एक्सपोज़र · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 

@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.1)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.2)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-linux-x86_64.zip)
+
+[▶ 玻璃走廊的侧窗光影与地板磨痕 · 1.3.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.2/screenshots/Bridge.mp4)
 
 [▶ 楼梯间转身测试与外窗自动曝光 · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 

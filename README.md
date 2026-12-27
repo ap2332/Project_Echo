@@ -5,6 +5,12 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Transfer hall · 1.3.2
+
+[Watch the walk through the passage](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.2/screenshots/Bridge.mp4) · [Test results](reports/bridge.md)
+
+Follow the signs to the transfer hall. Look for the joints between the metal plates and the marks from the carts. Seven steel fins limit the sunlight that enters through the side windows.
+
 ## Window exposure · 1.3.1
 
 [Watch the camera turn in the stairwell](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4) · [Test results](reports/window_meter.md)
@@ -25,7 +31,7 @@ Click the left mouse button once for each shot. Use **Audio → Equipment** to a
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.3.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.1) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.3.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.2) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -38,7 +44,7 @@ Press **G** to inspect the EC-7 training prop. Look for the new sight ring and t
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.1-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.2-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

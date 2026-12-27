@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.2 — Transfer hall
+
+* Seven steel fins shade the side windows of the passage.
+* The deck has a rougher finish, joints between plates and wheel marks.
+* The new camera test follows the same path with and without the changes.
+
 ## 1.3.1 — Window exposure
 
 * The camera now detects exterior windows near the center of the view. It reduces exposure by up to 0.4 EV.

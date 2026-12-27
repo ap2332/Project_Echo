@@ -14,6 +14,8 @@ uniform float rough = 0.6;
 uniform float metal = 0.0;
 uniform float relief = 0.6;
 uniform float day_scale = 1.0;
+uniform bool bridge_deck = false;
+uniform vec3 to_sun = vec3(0.0);
 uniform int family = 0;
 varying vec3 world;
 varying vec3 axis;
@@ -133,6 +135,37 @@ void fragment() {
         mark*=smoothstep(.22,.73,grit.r+.24*age.b);
         paint*=1.-.62*mark;
         gloss+=.22*mark;
+    }
+    if (bridge_deck && axis.y > .9) {
+        // Grit accumulates against the upstands. Cart traffic polishes two narrow tracks.
+        float clearance = max(1.6375 - abs(world.z), 0.);
+        float margin = exp(-clearance * 5.);
+        float track = abs(abs(world.z + .13 * sin(world.x * .86)) - .42);
+        float polish = (1. - smoothstep(.025, .12, track)) * smoothstep(.13, .7, grit.r);
+        float joint = abs(fract((world.x + 5.84) / 1.28 + .5) - .5) * 1.28;
+        float aa = max(fwidth(world.x), .002);
+        float seam = 1. - smoothstep(.003, .003 + aa, joint);
+        seam *= min(1., .012 / aa);
+        paint *= (.52 + .29 * grit.b) * (1. - .56 * seam - .23 * polish);
+        paint *= mix(vec3(1.), vec3(.54, .42, .33), margin * (.48 + age.g * .52));
+        gloss += .12 * margin - .16 * polish;
+        ao *= 1. - .82 * exp(-clearance * 13.);
+        // Analytic transmission for the fixed afternoon sun. Project each deck
+        // point back to the glass and account for the full depth of the fins.
+        if (to_sun.z > .01 && to_sun.y > .0) {
+            vec2 slope = to_sun.xy / to_sun.z;
+            vec2 pane = world.xy + (1.72 - world.z) * slope;
+            float penumbra = .027 + .018 * max(0., pane.y);
+            float frame = min(min(pane.y - .95, 2.73 - pane.y), abs(pane.y - 2.48) - .036);
+            frame = min(frame, min(pane.x + 5.84, 1.84 - pane.x));
+            float fin_center = pane.x + .31 * slope.x;
+            float dx = abs(mod(fin_center + 5.84 + .64, 1.28) - .64);
+            float fin = dx - .052 - abs(slope.x) * .255;
+            float aperture = smoothstep(-penumbra, penumbra, min(frame, fin));
+            float dust = texture(weather, pane * vec2(.41, .62)).g;
+            float transmission = aperture * (.68 + .32 * dust);
+            EMISSION = paint * vec3(3.9, 3.34, 2.66) * transmission * ao;
+        }
     }
     ALBEDO = clamp(paint*day_scale,vec3(.003),vec3(.96));
     ROUGHNESS = clamp(gloss,.048,.99);
