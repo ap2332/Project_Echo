@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.6)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.7)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.6-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.7-linux-x86_64.zip)
+
+[▶ गोदाम में बदलाव से पहले और बाद का दृश्य · 1.3.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.7/screenshots/TerminalComparison.mp4)
 
 [▶ छाया में कपड़ा (गोली चलने पर चमक) · 1.3.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.6/screenshots/ClothComparison.mp4)
 

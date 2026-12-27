@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.7 — From the racks to bay 02
+
+* The sorting hall has open shelf slots, tied loads, loose packing material and worn door frames.
+* Glass and concrete vary in roughness. The lens keeps more detail at the edges.
+* The [environment test](reports/terminal.md) records camera position, exposure and elapsed time for each frame.
+
 ## 1.3.6 — Fabric in shade
 
 * Woven surfaces use the baked fold shadows without a second sky mask.

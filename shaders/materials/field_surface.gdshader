@@ -142,6 +142,38 @@ void fragment() {
         paint*=1.-.62*mark;
         gloss+=.22*mark;
     }
+    // Water trails at panel joints. Fork scrapes break the lower paint locally.
+    if (family == 4 && axis.y < .4) {
+        float span = axis.x > .7 ? world.z+19. : world.x-2.;
+        float joint = abs(fract(span/3.5+.5)-.5)*3.5;
+        float seam = 1.-smoothstep(.008,.012+fwidth(span),joint);
+        float leak = (1.-smoothstep(.02,.12+.51*age.b,joint)) *
+                     smoothstep(.31,.74,age.r*.4+grit.g*.6);
+        float depth = min(abs(world.y-.39),abs(world.y-.83));
+        float scrape = (1.-smoothstep(.012,.025+.103*grit.r,depth)) *
+                       smoothstep(.43,.62,age.b*.57+grit.b*.43);
+        paint *= (1.-.52*seam)*(1.-leak*vec3(.34,.39,.43));
+        paint = mix(paint,vec3(.25,.19,.13)*(.45+grit.r),scrape);
+        gloss = mix(gloss,.42,leak);
+        gloss = mix(gloss,.92,scrape);
+        normal_weight += scrape*.35;
+        ao *= 1.-.43*seam;
+    }
+    // Scuffed hazard paint faces the sorting hall at the three shutter jambs.
+    if (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01) {
+        float jamb = abs(mod(world.x - 2.,14.) - 7.) - 2.7;
+        float h = world.y;
+        float aa = max(fwidth(h),.004);
+        float edge = min(min(jamb-.04,.43-jamb),min(h-.08,2.43-h));
+        float panel = smoothstep(-aa,aa,edge+.024*(grit.g-.5));
+        float phase = (h - .8*jamb)/.53;
+        float stripe = smoothstep(.22-aa,.26+aa,abs(fract(phase)-.5));
+        float flakes = smoothstep(.28,.64,grit.b*.6+age.r*.4);
+        float scrape = smoothstep(.075,.16,abs(h-.67)+.12*grit.g);
+        float coverage = panel * mix(.14,.92,flakes) * (.45+.55*scrape);
+        paint = mix(paint, mix(vec3(.014),vec3(.79,.39,.036),stripe),coverage);
+        gloss = mix(gloss,.58,coverage);
+    }
     if (sorting_floor && axis.y > .9) {
         // Warehouse plan from freight.py. Distance to the nearest loaded row.
         float aisle = abs(world.x - 23.);
@@ -166,11 +198,21 @@ void fragment() {
         paint *= mix(vec3(.38,.40,.43),vec3(1.08,1.01,.93),light);
         paint *= (1. - .42*rubber) * (1. - .45*shelter) * (.79 + .32*age.b);
         gloss = clamp(gloss + .19 + .12*shelter - .21*rubber,.37,.95);
-        normal_weight *= 1.32;
+        // Water carried in over the sill collects in the two wheel paths.
+        float near_door = smoothstep(4.,10.9,world.z)*(1.-smoothstep(1.,2.55,aisle));
+        float damp = near_door*smoothstep(.36,.63,.48*age.g+.27*grit.g+.25*rubber);
+        paint *= mix(vec3(1.),mix(vec3(.52,.59,.66),vec3(.68,.60,.49),sun),damp);
+        gloss = mix(gloss,.16+.13*grit.b,damp);
+        normal_weight *= 1.32-.71*damp;
+        // Loose dust lodged along the outer pallet rails.
+        float dirt = shelter*smoothstep(.41,.65,.44*age.g+.56*grit.r);
+        paint = mix(paint,vec3(.064,.046,.029)*(.5+grit.g),dirt*.72);
+        gloss = mix(gloss,.96,dirt);
+        ao *= 1.-.32*dirt;
     }
     if (kraft) {
         // Keep the tint fixed on the pallet as the camera moves.
-        float batch = fract(stock + step(0.,pallet_pos.x)*.37 + step(0.,pallet_pos.z)*.23);
+        float batch = fract(stock + smoothstep(.43,.82,pallet_pos.y)*.27 + step(0.,pallet_pos.x)*.37 + step(0.,pallet_pos.z)*.23);
         vec2 edge = abs(abs(pallet_pos.xz) - vec2(.281,.212));
         float fold = smoothstep(.247,.273,edge.x) * smoothstep(.179,.204,edge.y);
         float wear = fold * smoothstep(.27,.66,grit.b);

@@ -14,6 +14,7 @@ var counter:=0.
 
 func _ready() -> void:
 	preload("res://scripts/rendering/bridge.gd").fit(site.get_node("Transfer_Bridge"))
+	preload("res://scripts/rendering/packing.gd").new().fit(site)
 	get_tree().auto_accept_quit=false
 	add_child(sound)
 	sound.process_mode=Node.PROCESS_MODE_PAUSABLE

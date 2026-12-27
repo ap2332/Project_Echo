@@ -16,7 +16,7 @@ void fragment(){
     float radius=length(p*vec2(1.0,.64));
     float rim=smoothstep(.62,1.12,radius);
     vec2 u=.5+.5*p*(1.+distortion*(.201*r+.023*r*r-.494));
-    float lod=clamp(2.45*rim*distortion*1.72+log2(0.001*float(textureSize(frame,0).x))*rim,0.,4.);
+    float lod=clamp(1.18*rim*rim*distortion*1.72+log2(float(textureSize(frame,0).x)/1920.)*rim,0.,4.);
     vec2 offset=p*vec2(.0085,.012)*rim*aberration;
     float aspect=SCREEN_PIXEL_SIZE.y/SCREEN_PIXEL_SIZE.x;
     vec2 trail=(sweep+spin*vec2(-p.y/aspect,p.x*aspect))*blur;
