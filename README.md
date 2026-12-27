@@ -8,7 +8,9 @@
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies, weapons that fire, or mission timers.
 
-[Download version 1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0) · [Watch the 30-second walk](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+
+The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
 ## Start the demo
 

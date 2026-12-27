@@ -1,0 +1,346 @@
+{
+  "method": "Godot Vulkan Forward+ ViewportTexture readback, X11, CPU driver",
+  "paired_stations": 12,
+  "files": [
+    {
+      "file": "screenshots/01_Entrance_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 129.644,
+      "std_luma": 42.56,
+      "sha256": "c9fbae9babf203914687898b67b3584224be1e6032eb79cc2141dba01aebb09d"
+    },
+    {
+      "file": "screenshots/01_Entrance_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 145.387,
+      "std_luma": 46.786,
+      "sha256": "0fb6550e85616ee840dace1cfe1feafec3a6926643e5d7fcad3c39a121ffb4c2"
+    },
+    {
+      "file": "screenshots/02_Exterior_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 111.074,
+      "std_luma": 36.897,
+      "sha256": "c61ce7b51ff97e8e507266620ad43f5547662f7dfcea4884e674a9e9d7e4ff08"
+    },
+    {
+      "file": "screenshots/02_Exterior_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 127.739,
+      "std_luma": 45.904,
+      "sha256": "881b9e49d1ef673c492f3887e45dfa00f4248c401d0e3369537339dc9250e0c5"
+    },
+    {
+      "file": "screenshots/03_Wet_Parking_Lot_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 122.078,
+      "std_luma": 38.295,
+      "sha256": "42f89dd18d290a0e531d8e9a580babc7f453a9c921d155578ba13c1ca9826220"
+    },
+    {
+      "file": "screenshots/03_Wet_Parking_Lot_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 139.382,
+      "std_luma": 45.003,
+      "sha256": "2e6d125e753b88b02fe9265f096ce2da3853ac9fe9ebf42df6388bbc838a736f"
+    },
+    {
+      "file": "screenshots/04_Reception_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 100.04,
+      "std_luma": 27.804,
+      "sha256": "5f6c9851410ae00a163d47154142971bfdd30c6480f8f405b4f7299aca4be638"
+    },
+    {
+      "file": "screenshots/04_Reception_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 110.474,
+      "std_luma": 29.587,
+      "sha256": "532ca9f203a8b520e43decfee1323d725fd3de3f69b58c669d77ea3fd5ed0a95"
+    },
+    {
+      "file": "screenshots/05_Office_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 95.09,
+      "std_luma": 33.824,
+      "sha256": "84aff0b92261596837dbe074d3454e9c10d315b2bbc16d2a44b097ef2163d427"
+    },
+    {
+      "file": "screenshots/05_Office_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 108.571,
+      "std_luma": 39.043,
+      "sha256": "ba152c1337ac3e417b89b54723b7b64a4e1c981154bce3fb19426f4876fa5987"
+    },
+    {
+      "file": "screenshots/06_Corridor_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 94.578,
+      "std_luma": 30.761,
+      "sha256": "4dbcb42d97fb6ecaa98eee8d7eebe76e82ec053bd480646e39f2f01a7dbeb9c9"
+    },
+    {
+      "file": "screenshots/06_Corridor_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 103.346,
+      "std_luma": 31.882,
+      "sha256": "5d18d5ad7e88537bd66ec8d2068d0e999479b330c80c7b917b3235bb1ad0dc61"
+    },
+    {
+      "file": "screenshots/07_Stairwell_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 92.258,
+      "std_luma": 25.798,
+      "sha256": "d81ca054588841258afb189f1a24a0783d877aa92d406c898d3f1509e78cf52d"
+    },
+    {
+      "file": "screenshots/07_Stairwell_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 101.08,
+      "std_luma": 23.699,
+      "sha256": "dfd42240216bd30b912cb72fdfd09ee794fa8187b974e238838680790febff8e"
+    },
+    {
+      "file": "screenshots/08_Meeting_Room_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 96.558,
+      "std_luma": 32.429,
+      "sha256": "c3af4dce41567771045b2e7f465bc3e3e13d85af3e08f91a6de90098c78e7b7e"
+    },
+    {
+      "file": "screenshots/08_Meeting_Room_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 109.665,
+      "std_luma": 37.622,
+      "sha256": "3f86b7b2a05bffaf2143f78706d0afb52b62decfae972eb84c23aabe7fb045ba"
+    },
+    {
+      "file": "screenshots/09_Warehouse_Entrance_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 62.052,
+      "std_luma": 29.358,
+      "sha256": "ff24af30377ab72fe62a1c094edb87622422da766e2cadade04aa80c5d9a3173"
+    },
+    {
+      "file": "screenshots/09_Warehouse_Entrance_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 69.838,
+      "std_luma": 34.266,
+      "sha256": "711863b85fb05facd6ed80b7878dc6c73beb2a638c63d3d9bd30213bb9f562bd"
+    },
+    {
+      "file": "screenshots/10_Warehouse_Interior_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 75.139,
+      "std_luma": 26.636,
+      "sha256": "c4f908994b8cc19e89321454c6ee7d528af171d1ddc5db94c1e6bff454434c14"
+    },
+    {
+      "file": "screenshots/10_Warehouse_Interior_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 84.193,
+      "std_luma": 30.941,
+      "sha256": "b858e14a548c99667f820239ccc4f5ee4fabd2abb0a6c090e6a3b97e11dec22f"
+    },
+    {
+      "file": "screenshots/11_Loading_Area_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 89.631,
+      "std_luma": 36.087,
+      "sha256": "b3362f4e4ba1d2d863de9a943a83eb08faab66519b21c46d93d52758551c49c1"
+    },
+    {
+      "file": "screenshots/11_Loading_Area_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 103.886,
+      "std_luma": 46.396,
+      "sha256": "7719b0c4efdf8b4cb01bbbaf390ae94bf9c9ed486f0d87fc3d35dad83340d5da"
+    },
+    {
+      "file": "screenshots/12_Flashlight_Demo_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 90.326,
+      "std_luma": 20.363,
+      "sha256": "17f46778a41c5e107f5cbd14afc40325353bd78729f9a9a9c69d2b633de086ba"
+    },
+    {
+      "file": "screenshots/12_Flashlight_Demo_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 99.321,
+      "std_luma": 19.717,
+      "sha256": "921741e23c37228bb781832ec735797fdce929f92faecd0109b8d69be335f066"
+    },
+    {
+      "file": "screenshots/Board_Off_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 16.848,
+      "std_luma": 33.405,
+      "sha256": "c8fceadaa22d48a3f7879e1a097a6aaf6c39d73e9bbf480b2e8ac3b15337c6cb"
+    },
+    {
+      "file": "screenshots/Board_Off_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 17.621,
+      "std_luma": 35.376,
+      "sha256": "ebd03d09fe5b84808ac7a03b136bd09aecdf00f0358f1deb9fdb93bf552744d4"
+    },
+    {
+      "file": "screenshots/Board_On_Bodycam.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 87.823,
+      "std_luma": 29.109,
+      "sha256": "40de46efa4df3f6ffd2117ca2ca8dd4329d78306e2f0f3b466faa26509562d68"
+    },
+    {
+      "file": "screenshots/Board_On_Clean.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 95.449,
+      "std_luma": 26.738,
+      "sha256": "3def7a296ace27a97b4839172dddcb5fa8cb421247d27a0674086637ce0c961d"
+    },
+    {
+      "file": "screenshots/Equipment.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 107.853,
+      "std_luma": 42.332,
+      "sha256": "ddf7ec36f174a7bbeba64bd0c47eba1f9a1a8d77b13880959eb57bbb99b447a1"
+    },
+    {
+      "file": "screenshots/Menu.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean_luma": 73.642,
+      "std_luma": 44.257,
+      "sha256": "669b77beb4f4a2f6d5129a14cd4694d42547d6fdd6131b0627984d26be0e02cc"
+    },
+    {
+      "file": "screenshots/Quality_0.png",
+      "size": [
+        960,
+        540
+      ],
+      "mean_luma": 95.129,
+      "std_luma": 19.981,
+      "sha256": "b8f86b4872fb689cd9582fa541c0eb814818e48110ec8a0dd2e40b2d1783ebc6"
+    },
+    {
+      "file": "screenshots/Quality_1.png",
+      "size": [
+        960,
+        540
+      ],
+      "mean_luma": 94.263,
+      "std_luma": 20.793,
+      "sha256": "2819c87fe473091ba8be693242d32731180235d2574f2dd0697922f3f20b4216"
+    },
+    {
+      "file": "screenshots/Quality_2.png",
+      "size": [
+        960,
+        540
+      ],
+      "mean_luma": 88.48,
+      "std_luma": 19.246,
+      "sha256": "c4526841d19519d997ce6a353492f36b9b40c3da8c5fe45f00bd3fac20f8721d"
+    },
+    {
+      "file": "screenshots/Quality_3.png",
+      "size": [
+        960,
+        540
+      ],
+      "mean_luma": 87.482,
+      "std_luma": 19.396,
+      "sha256": "3e5fb45df7de6fb636c537a16c6f3e4dda434e66a9f880700bf84bfccf96fee8"
+    }
+  ]
+}

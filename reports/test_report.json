@@ -1,0 +1,53 @@
+{
+  "player_checks": {
+    "status": "PASS",
+    "passed": 44
+  },
+  "player_routes": {
+    "status": "PASS",
+    "passed": 57
+  },
+  "equipment_scenario": {
+    "status": "PASS",
+    "passed": 15
+  },
+  "integration": {
+    "status": "PASS",
+    "passed": 17
+  },
+  "total_assertions": 133,
+  "project": {
+    "clean_import": "PASS",
+    "linux_headless_launch": "PASS",
+    "resource_scan": "PASS",
+    "resource_count": 485,
+    "runtime_note": "One Jolt job capacity warning in concurrent headless checks. No failed assertions."
+  },
+  "visual": {
+    "12_paired_1080p_views": "PASS",
+    "board_light_on_and_off": "PASS",
+    "1080p_switch_to_ultra": "FAIL (8 GiB OOM, exit 137)",
+    "3840x2160": "SKIPPED (memory pressure)",
+    "paired_review": "See graphics.json and visual_quality_report.md",
+    "physical_gpu": "SKIPPED",
+    "Low": "PASS (960x540)",
+    "Medium": "PASS (960x540)",
+    "High": "PASS (960x540)",
+    "Ultra": "PASS (960x540)"
+  },
+  "benchmark": {
+    "ten_minute_graphical_run": "PASS",
+    "60fps_on_test_device": "FAIL",
+    "details": "benchmark_report.json",
+    "warning": "Software rendering. Auto exposure enabled for stability exercise, off by default after review."
+  },
+  "distribution": {
+    "Linux_export": "PASS",
+    "Windows_export": "PASS",
+    "Windows_launch": "SKIPPED (no native environment)",
+    "Linux_headless_start": "PASS",
+    "zip_integrity": "PASS",
+    "GitHub_archive_PCK_comparison": "PASS",
+    "video": "PASS (Godot Movie Maker, H.264/AAC, 1280x720 at fixed 24 FPS, 724 frames)"
+  }
+}
