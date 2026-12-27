@@ -93,6 +93,15 @@ func _start() -> void:
 	_setup()
 	await _step(3)
 	_expect(gear.aim_allowed(), "Ready stance")
+	_expect(is_equal_approx(gear._sky_fill, 1.0), "Open sky")
+	var canopy := _box("Canopy", Vector3(14,.2,14), Vector3(0,3,0))
+	await _step(10)
+	_expect(gear._sky_fill > 0.0 and gear._sky_fill < 1.0, "Smooth entry under canopy")
+	await _step(36)
+	_expect(gear._sky_fill < .01, "Covered equipment")
+	canopy.queue_free()
+	await _step(46)
+	_expect(gear._sky_fill > .99, "Return to open sky")
 	_expect(gear.hands.get_child_count() == 5, "Both arms, two instruments and sight")
 	var valid := true
 	for mesh: MeshInstance3D in gear.hands.get_children():

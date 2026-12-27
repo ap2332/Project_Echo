@@ -41,6 +41,10 @@ var _check := 0.0
 var _carry := 0.0
 var _stride_weight := 0.0
 var _swapped := false
+var _sky_query := PhysicsRayQueryParameters3D.new()
+var _sky_timer := 0.0
+var _sky_target := 1.0
+var _sky_fill := -1.0
 var _sweep := PhysicsShapeQueryParameters3D.new()
 
 func _ready() -> void:
@@ -49,6 +53,7 @@ func _ready() -> void:
 		_player = _player.get_parent()
 	var volume := SphereShape3D.new()
 	volume.radius = 0.095
+	_sky_query.collision_mask = 1
 	_sweep.shape = volume
 	_sweep.collision_mask = 1
 	_sweep.margin = 0.002
@@ -120,6 +125,8 @@ func _finish(source: StandardMaterial3D, key: String) -> Material:
 
 func reset_gear() -> void:
 	shot.reset()
+	_sky_timer = 0.0
+	_sky_fill = -1.0
 	_clock = 0.0
 	_switch = 0.0
 	_check = 0.0
@@ -186,12 +193,38 @@ func _clearance(delta: float) -> void:
 	# Move inward immediately on approach. Relax more slowly after a corner.
 	wall_response = maxf(response, lerpf(wall_response, response, 1.0 - exp(-11.0 * delta)))
 
+# Approximate incident sky behind and above the wearer. A bright opening in
+# front should not light the camera-facing side of a sleeve.
+func _update_fill(delta: float) -> void:
+	_sky_timer -= delta
+	if _sky_timer <= 0.0:
+		_sky_timer = .10
+		var space := get_world_3d().direct_space_state
+		var rear := global_basis.z.slide(Vector3.UP).normalized()
+		var side := rear.cross(Vector3.UP)
+		_sky_query.from = global_position
+		var open := 0
+		for direction in [Vector3.UP, rear + Vector3.UP * .55 + side * .65, rear + Vector3.UP * .55 - side * .65]:
+			_sky_query.to = global_position + direction * 24.0
+			if space.intersect_ray(_sky_query).is_empty():
+				open += 1
+		_sky_target = open / 3.0
+	var fill := _sky_target if _sky_fill < 0.0 else lerpf(_sky_fill, _sky_target, 1.0 - exp(-9.0 * delta))
+	if is_equal_approx(fill, _sky_fill):
+		return
+	_sky_fill = fill
+	for model in hands.get_children():
+		if model is MeshInstance3D:
+			model.set_instance_shader_parameter(&"sky_fill", fill)
+
+
 func _physics_process(delta: float) -> void:
 	if not is_visible_in_tree() or _player == null:
 		return
 	var state: Dictionary = _player.get_gear_state()
 	if not state.active:
 		return
+	_update_fill(delta)
 	_clearance(delta)
 	_gestures(delta)
 	var allowed: bool = aim_allowed() and not reader_equipped and state.sprint < 0.12

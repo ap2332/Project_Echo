@@ -14,11 +14,17 @@ uniform float relief = 0.35;
 uniform float fade = 0.0;
 uniform float mean_luminance = 0.08;
 uniform int finish = 0;
+instance uniform float sky_fill = 1.0;
 
 void fragment() {
+    // Camera-facing surfaces receive less sky under a roof. Keep a narrow
+    // highlight on grazing edges and leave the display and reticle emissive.
+    float rim = pow(1.0 - clamp(dot(NORMAL, VIEW), 0.0, 1.0), 3.0);
+    float fill = mix(0.23, 1.0, sky_fill);
+    float diffuse = mix(fill, 1.0, 0.62 * rim);
     if (finish == 1 || finish == 2) {
         vec3 badge = texture(colour_map, UV).rgb;
-        ALBEDO = badge;
+        ALBEDO = badge * diffuse;
         ROUGHNESS = rough_base;
         METALLIC = 0.02;
         if (finish == 2) {
@@ -35,10 +41,11 @@ void fragment() {
         float grain = clamp(luma / mean_luminance, 0.48, 1.8);
         float wear = smoothstep(0.12, 0.72, COLOR.g) * fade * smoothstep(0.49, 1.37, grain);
         vec3 coating = pigment.rgb * mix(1.0, grain, 0.50);
-        ALBEDO = mix(coating, vec3(0.24, 0.24, 0.22), wear) * mix(0.68, 1.0, COLOR.r);
+        ALBEDO = mix(coating, vec3(0.24, 0.24, 0.22), wear) * mix(0.55, 1.0, COLOR.r) * diffuse;
         NORMAL_MAP = texture(normal_map, tiled).rgb;
         NORMAL_MAP_DEPTH = relief;
-        AO = mix(0.32, 1.0, COLOR.r) * surface.r;
+        AO = mix(0.24, 1.0, COLOR.r) * surface.r * mix(0.46, 1.0, diffuse);
+        SPECULAR = mix(0.18, 0.5, diffuse);
         AO_LIGHT_AFFECT = 0.62;
         ROUGHNESS = clamp(rough_base + 0.38*(surface.g - 0.64) - wear * 0.22, 0.16, 0.98);
         METALLIC = mix(metal_base, 0.74, wear);

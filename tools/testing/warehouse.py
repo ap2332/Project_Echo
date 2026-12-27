@@ -16,10 +16,10 @@ REGIONS = {
 }
 
 
-def sample(path):
+def sample(path, regions=REGIONS, start=26):
     raw = subprocess.check_output([
         "ffmpeg", "-v", "error", "-i", path, "-vf",
-        "trim=start_frame=26:end_frame=30,scale=768:432:flags=area:out_range=full,format=gray",
+        f"trim=start_frame={start}:end_frame={start + 4},scale=768:432:flags=area:out_range=full,format=gray",
         "-f", "rawvideo", "-"
     ])
     size = 768 * 432
@@ -29,7 +29,7 @@ def sample(path):
         frame = raw[i * size:(i + 1) * size]
         yield [statistics.median(b"".join(frame[y * 768 + x0:y * 768 + x1]
                                          for y in range(y0, y1)))
-               for x0, y0, x1, y1 in REGIONS.values()]
+               for x0, y0, x1, y1 in regions.values()]
 
 
 if __name__ == "__main__":

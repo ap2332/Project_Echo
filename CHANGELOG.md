@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.5 — Equipment in shade
+
+* The glove, sleeve and equipment materials respond to the cover above and behind the player.
+* The scanner display and sight pin keep their emission.
+* A [recorded test](reports/foreground.md) compares the equipment and loading door under the same conditions.
+
 ## 1.3.4 — Warehouse
 
 * Floor shading follows the fixed roof openings and the four storage rows.
