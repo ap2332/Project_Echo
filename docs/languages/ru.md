@@ -1,12 +1,12 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+[English](../../README.md) · [Русский](./ru.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 
 [![Смотреть полное видео](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ Смотреть полное видео · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ Смотреть полное видео · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 Сейчас 15:30. Исследуйте пустой логистический комплекс с нагрудной камерой. Пройдите от парковки к стойке регистрации и поднимитесь в переговорную. Спуститесь и пройдите по коридору на склад. Через погрузочную зону можно выйти во двор. Боя и ограничения времени нет.
 

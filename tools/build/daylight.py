@@ -139,13 +139,14 @@ def bake(s,passes=2,rays=40,scale=1,force=False):
                 direction=np.cos(theta)[:,None]*r[:,None]*b[:,0]+np.sin(theta)[:,None]*r[:,None]*b[:,1]+np.sqrt(1-r2)[:,None]*b[:,2]
                 if order==0:
                     hit=scene.run(p,direction)
-                    # CIE overcast approximation, with more energy at the zenith.
-                    sky=(hit<0)*(.43+.89*np.maximum(direction[:,1],0.0))
+                    # Soft cloud break aligned with the direct light. Limit diffuse fill in shade.
+                    toward=np.clip(.267*direction[:,0]+.809*direction[:,1]+.524*direction[:,2],0.,1.)
+                    sky=(hit<0)*(.21+.56*np.maximum(direction[:,1],0.0)+1.32*toward**10)
                     intensity+=sky[:,None]*V([1.27,1.39,1.505])
                 else:
                     hit=scene.run(p,direction,output=1)
                     target,bounced=bounce(hit,refs,colors,previous)
-                    intensity[target]+=bounced
+                    intensity[target]+=bounced*.68
             field.reshape(-1,3)[idx]=intensity/samples
             if j%16==0:print('  batch',j,'elapsed %.1fs'%(time.time()-t),flush=True)
         filter_charts(s,field,.99 if order==0 else 1.19)

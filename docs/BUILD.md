@@ -51,3 +51,15 @@ ffmpeg -i exports/walk.avi -c:v libx264 -pix_fmt yuv420p -crf 17 -c:a aac -movfl
 ```
 
 The recorder drives the game at a fixed time step. Playback speed does not measure real-time performance.
+
+## Compare camera and lighting changes
+
+Create a separate checkout at tag `v1.0.0`. Copy `tests/optics.gd` to its tests folder. Import the checkout with Godot 4.8. Run the first command there. Copy the resulting 22 baseline PNGs from `screenshots/optics/` into the same folder in your current checkout. Run the last two commands in your current checkout.
+
+```sh
+godot --resolution 960x540 --audio-driver Dummy --disable-vsync --script tests/optics.gd -- baseline
+godot --resolution 960x540 --audio-driver Dummy --disable-vsync --script tests/optics.gd
+python3 tools/visual_analysis/compare.py
+```
+
+The comparison uses Pillow and NumPy. Use a clean preferences file. The test selects Low with native scaling, SSAO and fixed exposure. Each version uses its own lighting and materials. The final movement exercise enables exposure control. Check the log for gain and camera motion. The comparison does not measure frame rate.

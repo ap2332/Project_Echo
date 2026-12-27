@@ -91,11 +91,23 @@ void fragment() {
         float opacity = smoothstep(.29,.535,age.r*.36+grit.b*.64);
         paint *= .32 + .66*opacity;
     }
+    if (family >= 3 && family <= 7) {
+        float scuff = smoothstep(.46,.79,age.g*.48+grit.b*.52);
+        gloss += (grit.g-.5)*.19 + scuff*.08;
+        paint *= .97 + .2*(age.b-.5) - .14*scuff;
+    }
     ALBEDO = clamp(paint*day_scale,vec3(.003),vec3(.96));
     ROUGHNESS = clamp(gloss,.048,.99);
     METALLIC = clamp(metal_amount+0.027*orm.b,0.,1.);
     AO = clamp(ao,0.16,1.0);
     AO_LIGHT_AFFECT = .19;
-    NORMAL_MAP = texture(normal_map,p).rgb;
+    vec3 detail_normal = texture(normal_map,p).rgb;
+    if (family >= 3 && family <= 5) {
+        vec2 fine=texture(normal_map,p*5.17 + age.r*.05).xy-.5;
+        detail_normal.xy += fine*.34*(1.-smoothstep(2.,7.,length(VERTEX)));
+    }
+    NORMAL_MAP = detail_normal;
+    // Suppress broad sky reflections on porous interior finishes.
+    SPECULAR = family == 7 ? .29 : ((family >= 3 && family <= 5) ? .26 : .50);
     NORMAL_MAP_DEPTH = normal_weight;
 }

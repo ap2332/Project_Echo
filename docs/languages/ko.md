@@ -1,12 +1,12 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+[English](../../README.md) · [한국어](./ko.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 
 [![전체 플레이 영상 보기](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ 전체 플레이 영상 보기 · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ 전체 플레이 영상 보기 · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 오후 3시 30분, 인적이 끊긴 물류 단지를 가슴에 단 카메라로 둘러보세요. 주차장에서 안내 데스크를 지나 2층 회의실로 올라갑니다. 다시 내려와 연결 통로를 따라 창고로 들어가 하역장으로 나가세요. 전투와 시간제한은 없습니다.
 

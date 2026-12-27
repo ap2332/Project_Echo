@@ -23,6 +23,14 @@ func execute():
 	game.command("start")
 	await physics_frame
 	verify("Start",game.player.active and game.gear.visible)
+	var camera:Camera3D=game.player.camera
+	game._update_shutter(camera,1./60.)
+	camera.rotate_y(.08)
+	game._update_shutter(camera,1./60.)
+	var shift:Vector2=game.lens.material.get_shader_parameter("sweep")
+	verify("Turn shutter",shift.length()>.001 and shift.length()<.0091)
+	game._update_shutter(camera,1./60.)
+	verify("Rest shutter",game.lens.material.get_shader_parameter("sweep")==Vector2.ZERO)
 	game.command("pause")
 	verify("Pause",paused and game.ui._menu.visible)
 	game.command("resume")

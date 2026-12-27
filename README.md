@@ -6,17 +6,21 @@
 
 [![Watch the full walkthrough](screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ Watch the full walkthrough · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ Watch the full walkthrough · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies, weapons that fire, or mission timers.
 
-[Download version 1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
+## Camera update 1.1.0
+
+[Compare 22 locations](reports/optics.md). Select **Settings → Camera → Camera profile**. Use **Comfortable** for less movement. Set **Turn blur** to zero to disable motion blur. Switch off **Auto exposure** for fixed exposure.
+
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 230 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

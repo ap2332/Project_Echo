@@ -7,7 +7,7 @@ const Bindings := preload("res://scripts/settings/bindings.gd")
 const TABS := {
 	"Display": ["display_mode", "resolution", "vsync", "fps_limit"],
 	"Graphics": ["preset", "scale", "aa", "upscaling", "shadows", "gi", "reflect", "fog", "ssao", "ssil"],
-	"Camera": ["fov", "camera_shake", "bodycam", "auto_exposure", "distortion", "vignette", "aberration", "grain"],
+	"Camera": ["fov", "camera_shake", "bodycam", "auto_exposure", "distortion", "vignette", "aberration", "grain", "motion_blur"],
 	"Input": ["mouse_sensitivity", "invert_y", "toggle_crouch", "toggle_sprint", "bindings"],
 	"Audio": ["master_volume", "environment_volume", "footsteps_volume", "equipment_volume", "ui_volume"]
 }
@@ -17,9 +17,9 @@ const LABELS := {
 	"aa": "Anti-aliasing", "upscaling": "Upscaling", "shadows": "Shadow quality",
 	"gi": "Global illumination", "reflect": "Reflections", "fog": "Volumetric fog",
 	"ssao": "Screen-space ambient occlusion", "ssil": "Screen-space indirect lighting",
-	"fov": "Field of view", "camera_shake": "Camera shake", "bodycam": "Bodycam effects",
+	"fov": "Field of view", "camera_shake": "Camera shake", "bodycam": "Camera profile",
 	"auto_exposure": "Auto exposure", "distortion": "Lens distortion", "vignette": "Vignette",
-	"aberration": "Chromatic aberration", "grain": "Sensor noise",
+	"aberration": "Chromatic aberration", "grain": "Sensor noise", "motion_blur": "Turn blur",
 	"mouse_sensitivity": "Mouse sensitivity", "invert_y": "Invert vertical view",
 	"toggle_crouch": "Toggle crouch", "toggle_sprint": "Toggle sprint",
 	"bindings": "Key bindings", "master_volume": "Master volume",
@@ -43,11 +43,12 @@ const HINTS := {
 	"ssil": "Add bounced light from surfaces visible in the current frame.",
 	"fov": "Set the horizontal angle of view in degrees.",
 	"camera_shake": "Reduce movement from walking and breathing. Zero disables shake.",
-	"bodycam": "Switch between the bodycam lens and a clean view of the same scene.",
+	"bodycam": "Select a camera profile. Change a slider to customize the lens.",
 	"auto_exposure": "Adapt the camera to changes in brightness when you enter a building.",
 	"distortion": "Curve the edges of the image to simulate a wide-angle lens.",
 	"vignette": "Adjust the light falloff at the edge of the lens.",
 	"aberration": "Offset the color channels slightly near the edges of the frame.",
+	"motion_blur": "Set blur during camera turns. Zero disables it.",
 	"grain": "Adjust the fine sensor noise in dark areas.",
 	"mouse_sensitivity": "Set how far the view turns for each pixel of mouse movement.",
 	"invert_y": "Move the mouse up to look down.",
@@ -75,7 +76,7 @@ static func lock_reason(key: String, draft: Dictionary) -> String:
 		return "Fullscreen follows the desktop. Use render scale to adjust 3D resolution."
 	if key == "aa" and draft.upscaling == 2:
 		return "FSR 2.2 includes temporal filtering. Change upscaling to select another method."
-	if key in ["distortion", "vignette", "aberration", "grain"] and not draft.bodycam:
+	if key in ["distortion", "vignette", "aberration", "grain", "motion_blur"] and not draft.bodycam:
 		return "Turn on bodycam effects to use this lens setting."
 	if key == "pause":
 		return "Escape is reserved for pause and menu navigation."
@@ -85,6 +86,7 @@ static func lock_reason(key: String, draft: Dictionary) -> String:
 static func format_value(key: String, draft: Dictionary, is_binding := false) -> String:
 	if is_binding:
 		return Bindings.label(draft.bindings[key])
+	if key=="bodycam":return PROFILE_NAMES[profile_index(draft)]
 	var v: Variant = draft[key]
 	match key:
 		"resolution":
@@ -113,6 +115,12 @@ static func format_value(key: String, draft: Dictionary, is_binding := false) ->
 
 static func step_value(draft: Dictionary, key: String, amount: int) -> void:
 	var was: Variant = draft[key]
+	if key=="bodycam":
+		var profile := profile_index(draft)
+		var index := posmod(profile+amount,4) if profile!=4 else (0 if amount>0 else 3)
+		draft.bodycam=index!=0
+		for j in PROFILE_KEYS.size():draft[PROFILE_KEYS[j]]=OPTICS[index][j]
+		return
 	if key == "resolution":
 		var allowed := available_sizes(draft.resolution)
 		draft[key] = allowed[posmod(allowed.find(was) + amount, allowed.size())]
@@ -141,3 +149,24 @@ static func available_sizes(current: Vector2i) -> Array[Vector2i]:
 		if value == current or not desktop.has_area() or value.min(desktop.size) == value:
 			out.append(value)
 	return out
+
+const PROFILE_NAMES := ["Clean", "Comfortable", "Bodycam", "Raw Bodycam", "Custom"]
+const PROFILE_KEYS := ["camera_shake","distortion","vignette","aberration","grain","motion_blur"]
+const OPTICS := [
+	[0.,0.,0.,0.,0.,0.],
+	[.18,.23,.19,.08,.12,0.],
+	[.55,.55,.4,.3,.3,.55],
+	[.82,.79,.61,.53,.43,.85]
+]
+
+static func profile_index(draft:Dictionary) -> int:
+	if not draft.bodycam:
+		return 0
+	for i in range(1,OPTICS.size()):
+		var matches := true
+		for j in PROFILE_KEYS.size():
+			if not is_equal_approx(draft[PROFILE_KEYS[j]],OPTICS[i][j]):
+				matches=false
+				break
+		if matches:return i
+	return 4

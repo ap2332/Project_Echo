@@ -1,4 +1,6 @@
 {
+  "version": "1.1.0",
+  "runtime": "Godot 4.8 stable, Linux, Vulkan Forward+ llvmpipe",
   "player_checks": {
     "status": "PASS",
     "passed": 44
@@ -13,41 +15,41 @@
   },
   "integration": {
     "status": "PASS",
-    "passed": 17
+    "passed": 19
   },
-  "total_assertions": 133,
-  "project": {
-    "clean_import": "PASS",
-    "linux_headless_launch": "PASS",
-    "resource_scan": "PASS",
-    "resource_count": 485,
-    "runtime_note": "One Jolt job capacity warning in concurrent headless checks. No failed assertions."
+  "resource_scan": {
+    "failures": [],
+    "loaded": {
+      "gd": 40,
+      "gdshader": 6,
+      "glb": 5,
+      "gltf": 14,
+      "hdr": 1,
+      "jpg": 118,
+      "ogg": 7,
+      "png": 5,
+      "res": 179,
+      "tres": 77,
+      "tscn": 5,
+      "ttf": 2,
+      "wav": 29
+    }
   },
-  "visual": {
-    "12_paired_1080p_views": "PASS",
-    "board_light_on_and_off": "PASS",
-    "1080p_switch_to_ultra": "FAIL (8 GiB OOM, exit 137)",
-    "3840x2160": "SKIPPED (memory pressure)",
-    "paired_review": "See graphics.json and visual_quality_report.md",
-    "physical_gpu": "SKIPPED",
-    "Low": "PASS (960x540)",
-    "Medium": "PASS (960x540)",
-    "High": "PASS (960x540)",
-    "Ultra": "PASS (960x540)"
-  },
-  "benchmark": {
-    "ten_minute_graphical_run": "PASS",
-    "60fps_on_test_device": "FAIL",
-    "details": "benchmark_report.json",
-    "warning": "Software rendering. Auto exposure enabled for stability exercise, off by default after review."
-  },
-  "distribution": {
-    "Linux_export": "PASS",
-    "Windows_export": "PASS",
-    "Windows_launch": "SKIPPED (no native environment)",
-    "Linux_headless_start": "PASS",
-    "zip_integrity": "PASS",
-    "GitHub_archive_PCK_comparison": "PASS",
-    "video": "PASS (Godot Movie Maker, H.264/AAC, 1280x720 at fixed 24 FPS, 724 frames)"
-  }
+  "camera_profiles": "PASS",
+  "exposure_response_hz": [
+    24,
+    60,
+    120
+  ],
+  "fixed_views": 22,
+  "screenshots": 66,
+  "turn_and_rest": "PASS",
+  "visual_result": "PARTIAL \u2014 see optics.md",
+  "linux_headless_start": "PASS",
+  "windows_export": "PASS",
+  "windows_execution": "SKIPPED",
+  "hardware_fps": "SKIPPED",
+  "ultra_1080p_memory_retest": "SKIPPED",
+  "warning": "Jolt job saturation warning during concurrent tests. All routes completed.",
+  "previous_benchmark": "benchmark_report.json applies to 1.0.0 only"
 }

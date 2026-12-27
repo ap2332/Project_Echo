@@ -118,8 +118,8 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 	var base := Vector3.UP * height
 	var safe := _lens_clearance(base, shift)
 	position = base + shift * safe
-	var rock := 0.0083 * sin(phase + 0.16) * amplitude + turn.x * 0.36 - velocity_local.x * 0.0035
-	var nod := 0.0042 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * 0.57
+	var rock := (0.015 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + turn.x * 0.36 - velocity_local.x * 0.0035
+	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * 0.57
 	rotation = Vector3(
 		pitch + (nod - 0.31 * turn.y) * scale,
 		(-turn.x * 0.36 + amplitude * sin(phase) * 0.0032) * scale,

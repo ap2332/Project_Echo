@@ -10,10 +10,12 @@
   "Preset 1": true,
   "Preset 2": true,
   "Preset 3": true,
+  "Rest shutter": true,
   "Restart": true,
   "Resume": true,
   "Return": true,
   "Start": true,
+  "Turn shutter": true,
   "controls": true,
   "settings": true
 }

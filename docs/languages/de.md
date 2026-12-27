@@ -1,12 +1,12 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 
 [![Ganzes Video ansehen](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ Ganzes Video ansehen · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ Ganzes Video ansehen · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 Es ist 15:30 Uhr. Erkunde das verlassene Gelände mit einer Körperkamera. Geh vom Parkplatz zum Empfang und über die Treppe zum Besprechungsraum. Kehre ins Erdgeschoss zurück. Durch den Verbindungsgang erreichst du die Lagerhalle und über die Laderampen den Hof. Es gibt weder Kämpfe noch ein Zeitlimit.
 

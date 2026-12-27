@@ -1,12 +1,12 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 
 [![पूरा वीडियो देखें](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ पूरा वीडियो देखें · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ पूरा वीडियो देखें · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 दोपहर के साढ़े तीन बजे हैं। सीने पर लगे कैमरे से खाली परिसर में घूमें। पार्किंग से स्वागत कक्ष तक जाएँ और सीढ़ियों से बैठक कक्ष तक चढ़ें। नीचे आकर गलियारे से गोदाम पहुँचें। लदान क्षेत्र से बाहर निकलें। यहाँ लड़ाई या समय सीमा नहीं है।
 

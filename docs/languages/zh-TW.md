@@ -1,14 +1,18 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.0.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.0.0)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.1.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.1.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.0.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.1.0-linux-x86_64.zip)
 
 [![觀看完整實機影片](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)
 
-**[▶ 觀看完整實機影片 · 0:30 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
+**[▶ 觀看完整實機影片 · 0:30 · MP4 · v1.0.0](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.0.0/screenshots/Walkthrough.mp4)**
 
 下午三點半，園區空無一人。從停車場走入接待大廳，沿樓梯登上二樓會議室，再回一樓穿過連廊，從倉庫裝卸口回到戶外。這是一款無戰鬥、無任務時限的第一人稱探索遊戲。
+
+## 1.1.0 攝影機更新
+
+[查看 22 組實機對照](../../reports/optics.md)。在 Settings → Camera 選擇 Camera profile，Comfortable 可減少晃動。將 Turn blur 調至零即可停用轉向模糊。關閉 Auto exposure 可固定曝光。
 
 ## 開始探索
 

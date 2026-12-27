@@ -6,22 +6,22 @@ const LEVELS: Array[Dictionary] = [
 	{
 		"preset": 0, "scale": 0.5, "aa": 1, "upscaling": 0, "shadows": 0,
 		"gi": 1, "reflect": 0, "fog": 0, "ssao": false, "ssil": false,
-		"bodycam": true, "auto_exposure": false
+		"bodycam": true, "auto_exposure": true
 	},
 	{
 		"preset": 1, "scale": 0.8, "aa": 1, "upscaling": 1, "shadows": 1,
 		"gi": 1, "reflect": 1, "fog": 1, "ssao": true, "ssil": false,
-		"bodycam": true, "auto_exposure": false
+		"bodycam": true, "auto_exposure": true
 	},
 	{
 		"preset": 2, "scale": 1.0, "aa": 2, "upscaling": 0, "shadows": 2,
 		"gi": 2, "reflect": 2, "fog": 2, "ssao": true, "ssil": true,
-		"bodycam": true, "auto_exposure": false
+		"bodycam": true, "auto_exposure": true
 	},
 	{
-		"preset": 3, "scale": 1.0, "aa": 4, "upscaling": 0, "shadows": 3,
+		"preset": 3, "scale": 1.0, "aa": 2, "upscaling": 0, "shadows": 3,
 		"gi": 3, "reflect": 3, "fog": 3, "ssao": true, "ssil": true,
-		"bodycam": true, "auto_exposure": false
+		"bodycam": true, "auto_exposure": true
 	},
 ]
 

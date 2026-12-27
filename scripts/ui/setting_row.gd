@@ -127,7 +127,7 @@ func _draw() -> void:
 		draw_rect(bar, ink)
 		draw_rect(Rect2(bar.end.x - 3, mid - 8, 6, 16), ink)
 		Art.text(self, value, Art.MONO, 18, Rect2(size.x - 99, 0, 79, size.y), ink, HORIZONTAL_ALIGNMENT_RIGHT)
-	elif _draft[key] is bool:
+	elif _draft[key] is bool and key != "bodycam":
 		var on: bool = _draft[key]
 		var track := Rect2(size.x - 68, mid - 10, 48, 20)
 		var fill := Art.ACCENT if on else Art.DUST

@@ -1,5 +1,12 @@
 # Release history
 
+## 1.1.0 — Optical Realism
+
+* Reduced ambient fill, narrowed lamp cones and adjusted shadow contact.
+* Added four camera profiles, edge softness, turn blur and sky visibility exposure control.
+* Added close surface detail and a 22-view regression check.
+* Changed Ultra to TAA. Software Vulkan uses TAA for multisampling requests.
+
 ## 1.0.0 — Calder Freight
 
 * Added a two-storey office, an enclosed transfer passage, a sorting hall and an outdoor service yard.

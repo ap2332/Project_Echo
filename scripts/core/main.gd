@@ -32,6 +32,8 @@ func _ready() -> void:
 	command("menu")
 
 func configure(values:Dictionary) -> void:
+	exposure.enabled=values.auto_exposure
+	lens.material.set_shader_parameter("blur",values.motion_blur)
 	player.configure(values)
 	sound.configure(values)
 	rendering.apply(site,get_viewport(),values,lens)
@@ -88,6 +90,7 @@ func _input(event:InputEvent) -> void:
 			if not metrics:ui.set_metrics("")
 
 func _process(dt:float) -> void:
+	if state=="playing":_update_shutter(player.camera,dt)
 	if state=="paused":return
 	sound.update(player.global_position,dt)
 	counter+=dt
@@ -106,3 +109,21 @@ func shutdown() -> void:
 	sound.shutdown()
 	await get_tree().create_timer(.18,true,false,true).timeout
 	get_tree().quit()
+
+var exposure := preload("res://scripts/rendering/exposure.gd").new()
+var last_view := Vector3.ZERO
+
+func _physics_process(dt: float) -> void:
+	if state != "playing":return
+	var cam:Camera3D = player.camera
+	var attrs:CameraAttributes = site.get_node("Weather/Overcast").camera_attributes
+	attrs.exposure_multiplier = exposure.update(cam, player.flashlight.visible, dt)
+
+func _update_shutter(cam: Camera3D, dt: float) -> void:
+	var view := -cam.global_basis.z
+	var sweep := Vector2.ZERO
+	if last_view.dot(view) > 0.96 and not last_view.is_equal_approx(view):
+		var local := cam.global_basis.inverse() * last_view
+		sweep = (Vector2(local.x,-local.y) * .004 / maxf(dt,.001)).limit_length(.009)
+	last_view = view
+	lens.material.set_shader_parameter("sweep",sweep)

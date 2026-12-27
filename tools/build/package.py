@@ -3,7 +3,7 @@ import pathlib
 import zipfile
 
 Path = pathlib.Path
-version = "1.0.0"
+version = "1.1.0"
 for os_name in ("Linux", "Windows"):
     folder = Path("exports/Project_Echo_Demo") / os_name
     archive = Path(f"../Project_Echo-{version}-{os_name.lower()}-x86_64.zip")

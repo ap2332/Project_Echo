@@ -26,7 +26,7 @@ static func defaults() -> Dictionary:
 		"resolution": Vector2i(1280, 720), "display_mode": 0, "vsync": true, "fps_limit": 0,
 		"camera_shake": 0.55, "fov": 108.0, "mouse_sensitivity": 0.105,
 		"invert_y": false, "toggle_crouch": false, "toggle_sprint": false,
-		"distortion": 0.55, "vignette": 0.4, "aberration": 0.3, "grain": 0.35,
+		"distortion": 0.55, "vignette": 0.4, "aberration": 0.3, "grain": 0.30, "motion_blur": 0.55,
 		"master_volume": 0.8, "environment_volume": 0.85, "footsteps_volume": 0.8,
 		"equipment_volume": 0.85, "ui_volume": 0.65, "bindings": Bindings.defaults()
 	}
