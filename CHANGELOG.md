@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.15 — Trees along the yard wall
+
+* The tops of the trees vary in width and height. Gaps in the inner branches let more light through.
+* See the [outline, color and frame time measurements](reports/crown.md).
+
 ## 1.3.14 — Cool light on blue paint
 
 * The blue paint near the door scatters cool light across the surface. Water stains have less effect on the reflection.

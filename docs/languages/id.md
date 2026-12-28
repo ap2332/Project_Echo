@@ -1,8 +1,10 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.3.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.14)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.3.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.15)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.15-linux-x86_64.zip)
+
+[▶ Cahaya di sela tajuk pohon di halaman · 1.3.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.15/screenshots/CrownComparison.mp4)
 
 [▶ Pantulan cahaya dingin pada cat biru · 1.3.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.14/screenshots/CoatComparison.mp4)
 
