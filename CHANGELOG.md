@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.10 — Wall paint and tree crowns
+
+* Light from the open bays changes the color of the lower wall. Worn areas show older paint and exposed concrete.
+* The alder trees have smaller leaves and uneven groups of branches. More light passes between the branches.
+* The [environment report](reports/alder.md) includes the wall tests and the frame times.
+
 ## 1.3.9 — Cloud cover and wet pavement
 
 * The sky and its reflection share the same cloud pattern. Wet surfaces have a smoother finish.

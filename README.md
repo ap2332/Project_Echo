@@ -5,14 +5,20 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Wall paint and tree crowns · 1.3.10
+
+[Compare both views](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudAfter.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderAfter.mp4) · [Measurements](reports/alder.md)
+
+Look at the blue wall at 3 seconds. Then look at the branches above the fence at 7 seconds. Both cameras follow the same path for 10 seconds. The software renderer made the 1080p videos offline. Playback is at 60 fps.
+
+<details>
+<summary>Earlier tests of lighting and camera movement</summary>
+
 ## Cloud cover and wet pavement · 1.3.9
 
 [Compare both views](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.8/screenshots/SillAfter.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudAfter.mp4) · [Measurements](reports/cloud.md)
 
 Watch the light on the wet pavement as the camera leaves bay 02. Both 10-second clips use the same path and exposure. The software renderer made the 1080p clips offline. Playback is at 60 fps.
-
-<details>
-<summary>Earlier tests of lighting and camera movement</summary>
 
 ## Daylight at bay 02 · 1.3.8
 
@@ -86,10 +92,9 @@ Click the left mouse button once for each shot. Use **Audio → Equipment** to a
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.3.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.9) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.3.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.10) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
-
 
 ## Models, light and materials
 
@@ -99,7 +104,7 @@ Press **G** to inspect the EC-7 training prop. Look for the new sight ring and t
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.9)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.10)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-linux-x86_64.zip)
+
+[▶ 牆面漆層與樹冠對照 · 1.3.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderComparison.mp4)
 
 [▶ 雲層與濕地坪反射對照 · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 

@@ -10,8 +10,13 @@ void vertex(){
     // Vary the crown above the branches. The trunk and its base stay fixed.
     vec3 origin = MODEL_MATRIX[3].xyz;
     vec3 seed = fract(vec3(.173,.572,.346)*origin.x+vec3(.325,.253,.691)*origin.z);
-    float top = smoothstep(2.8,10.,VERTEX.y);
-    VERTEX.xz *= mix(vec2(1.),vec2(.77,.84)+.39*seed.xy,top);
+    float top = smoothstep(3.2,11.6,VERTEX.y);
+    // Differentiate the windward and sheltered sides of each tree.
+    float side = dot(VERTEX.xz,vec2(cos(seed.z*6.28),sin(seed.z*6.28)));
+    float reach = smoothstep(-3.,3.,side);
+    VERTEX.y += top*(reach-.5)*(seed.x*3.1-1.1);
+    VERTEX.xz *= 1.+top*(reach-.5)*.39;
+    VERTEX.xz *= mix(vec2(1.),vec2(.79,.86)+.44*seed.xy,top);
     VERTEX.xz += top*(seed.yz-.5)*1.9;
     VERTEX.y += top*(seed.x-.5)*1.66;
     vec3 p=(MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
@@ -19,15 +24,16 @@ void vertex(){
     exposure_to_sky=clamp(.056*p.y+.51*patch-.18,.02,1.);
     leaf_light=mix(vec3(.35,.67,1.16),vec3(1.53,1.26,.68),exposure_to_sky);
     leaf_light*=mix(vec3(.38,.83,.94),vec3(1.18,.77,.39),seed.y);
-    gaps=mix(.32,.57,seed.z);
+    gaps=mix(.18,.38,seed.z);
     VERTEX.x += sin(p.z*.57+p.x*.419+p.y*.58+TIME*.718)*.032;
 }
 
 void fragment(){
-    vec4 c=texture(leaves,UV);
+    // Retain fine breaks in the silhouette at the edge of the yard.
+    vec4 c=texture(leaves,UV,-.65);
     // Dark veins catch less sky. Exposed tips have a narrower specular lobe.
     float tip=clamp(exposure_to_sky+.62*(c.g-.21),0.,1.);
-    ALBEDO=c.rgb*leaf_light*(.63+.72*tip);
+    ALBEDO=c.rgb*leaf_light*(.58+.98*tip);
     // Thin leaf edges transmit warmer light, shaded clusters get diffuse sky.
     float thin=smoothstep(.15,.62,c.g+.38*tip-.22*c.a);
     ALBEDO*=mix(vec3(.66,.88,1.23),vec3(1.19,1.06,.77),thin);

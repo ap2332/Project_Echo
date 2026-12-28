@@ -146,15 +146,16 @@ def canopy(s):
                 for t in [rng.uniform(.31,.54),rng.uniform(.691,.95)]:
                     twig(p+l*v*t,l*rng.uniform(.45,.71),angle+sign*rng.uniform(.318,1.19),depth-1)
             else:
-                for i in range(8):
+                for i in range(6):
                     c=p+(b-p)*rng.uniform(.06,1.14)
                     a=angle+sign*rng.uniform(.22,1.46)
-                    v1=np.array([np.cos(a),np.sin(a)])*rng.uniform(17.,32.)
+                    v1=np.array([np.cos(a),np.sin(a)])*rng.uniform(10.,24.)
                     u1=np.array([v1[1],-v1[0]])*.325
-                    color=tuple(np.uint8(np.clip(np.array([78,89,48])*rng.uniform(.45,1.46)+rng.uniform(-6,7,3),0,255)))+(255,)
+                    color=tuple(np.uint8(np.clip(np.array([84,106,51])*rng.uniform(.45,1.46)+rng.uniform(-6,7,3),0,255)))+(255,)
                     d.polygon([tuple(c),tuple(c+v1*.39+u1),tuple(c+v1),tuple(c+v1*.39-u1)],fill=color)
-    for k in range(8):
-        twig(np.array([512,524]),rng.uniform(143,205),k*np.pi/4,3)
+    # Uneven fans leave windows between shoots when many cards overlap.
+    for angle,length in [(-2.71,176),(-1.52,212),(-.43,163),(.68,184),(2.11,139)]:
+        twig(np.array([496,538]),length,angle,3)
     image.save(ART/'alder.png')
 
 def generate_graphics(s):

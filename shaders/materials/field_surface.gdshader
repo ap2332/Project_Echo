@@ -207,6 +207,17 @@ void fragment() {
         float lip=smoothstep(.56,.607,failure)*(1.-chip)*apron;
         vec3 cement=vec3(.45,.358,.24)*(.48+.79*grain.b)*(.71+.6*grit.b);
         paint*=mix(vec3(1.),vec3(1.68,1.48,1.29),apron);
+        if (world.x<30.) {
+            // Thin top coat near the slab and along old roller passes.
+            float film = texture(weather,plane*vec2(.195,.36)+vec2(.24,.43)+.12*erode.rb).r;
+            float lift = .47*film+.34*erode.g+.12*grit.b+.07*grain.g;
+            float old = smoothstep(.435,.56,lift+.048*impact)*apron;
+            float flakes2 = smoothstep(.571,.61,lift+.057*impact+.068*exp(-h*2.3))*apron;
+            chip=max(chip,flakes2);
+            lip=max(lip,.69*old*(1.-chip));
+            paint=mix(paint,vec3(.115,.176,.213)*(.38+grit.g),old*.72);
+            gloss=mix(gloss,.79,old);
+        }
         paint=mix(paint,cement,chip);
         paint*=1.-.37*lip;
         normal_weight+=chip*.47+lip*.84;
@@ -230,6 +241,10 @@ void fragment() {
             float reveal=(1.-smoothstep(.0,4.5,jamb))*(1.-smoothstep(2.4,4.7,h));
             vec3 bounce=mix(vec3(.063,.085,.115),vec3(.165,.13,.087),
                             reveal*(1.-smoothstep(.31,2.24,h)));
+            float skylight = (1.-smoothstep(.05,5.1,jamb)) * smoothstep(0.,1.55,h);
+            float floorlight = (1.-smoothstep(.16,1.7,h)) * reveal;
+            bounce += vec3(.105,.16,.208)*(.32+1.9*skylight)
+                    + vec3(.37,.238,.12)*floorlight;
             EMISSION=paint*bounce*ao*(.61+.86*reveal)*smoothstep(.0,.17,h);
         }
     }
