@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.21 — Partly unloaded pallets
+
+* Three pallets on rack 02 hold 14 cartons with different sizes, labels and folds.
+* A geometry test checks support and clearance for the carton bodies.
+* See the [regional measurements and frame times](reports/cargo.md).
+
 ## 1.3.20 — Light and shadow below the skylights
 
 * The skylights and the light on the floor use the same dirt pattern. The sprinkler pipes also block the light.

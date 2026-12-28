@@ -1,8 +1,10 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.3.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.20)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.3.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.21)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-linux-x86_64.zip)
+
+[▶ Angebrochene Paletten im Regal · 1.3.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoComparison.mp4)
 
 [▶ Licht und Schatten unter den Oberlichtern · 1.3.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.20/screenshots/PaneComparison.mp4)
 

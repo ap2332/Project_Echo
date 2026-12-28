@@ -5,13 +5,27 @@ const PAPER := Color("c3bb9f")
 const INK := Color("352c2a")
 const BAND := Color("135350")
 var _mesh := SurfaceTool.new()
+var _has_cases := false
+var _cases := SurfaceTool.new()
 var _rng := RandomNumberGenerator.new()
 
 
 func fit(site: Node3D) -> void:
 	_rng.seed = 746151
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
+	_cases.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_dress_rows(site)
+	if _has_cases:
+		var stock := MeshInstance3D.new()
+		stock.name = "PickedCases"
+		var kraft := ShaderMaterial.new()
+		kraft.shader = preload("res://shaders/materials/picked.gdshader")
+		kraft.set_shader_parameter("wear",preload("res://assets/decals/weather.png"))
+		kraft.set_shader_parameter("fibres",preload("res://assets/textures/plywood/plywood_diff_1k.jpg"))
+		_cases.set_material(kraft)
+		stock.mesh = _cases.commit()
+		stock.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+		site.add_child(stock)
 	# Keep the central lane and the shutter paths clear.
 	_carton(Vector3(18.73,.006,3.89), -.43)
 	_carton(Vector3(26.81,.006,3.29), .81)
@@ -119,18 +133,26 @@ func _dress_rows(site: Node3D) -> void:
 				pose.origin.x += _rng.randf_range(-.088,.088)
 				if _rng.randf() < .48:
 					pose.basis = pose.basis.rotated(Vector3.UP, PI)
-				loads.set_instance_transform(kept,pose)
-				kept += 1
+				var picked := row == 2 and kind.begins_with("Pallet") and (absf(p.z-2.979)<.01 and p.y<1.5
+						or absf(p.z-4.321)<.01 and absf(p.y-1.453)<.01)
+				if picked:
+					_partial_load(site,pose,0 if p.y<1. else (1 if p.z<4. else 2))
+				else:
+					loads.set_instance_transform(kept,pose)
+					kept += 1
 				if kind.begins_with("Pallet") and _rng.randf() < .51:
-					_bind(pose, 1.022 if kind == "PalletA" else .951)
+					_bind(pose, 1.022 if kind == "PalletA" else .951, picked)
 			loads.visible_instance_count = kept
 			node.multimesh = loads
 
 
-func _bind(pose: Transform3D, height: float) -> void:
+func _bind(pose: Transform3D, height: float, cut: bool) -> void:
 	var tint := BAND if _rng.randf() < .6 else Color("d1b57a")
 	for side in [-1.,1.]:
 		var x: float = side * _rng.randf_range(.16,.39)
+		# Consume the same random sequence for untouched loads and floor litter.
+		if cut:
+			continue
 		var width := pose.basis.x * .022
 		var a := pose * Vector3(x,.109,-.427)
 		var b := pose * Vector3(x,height,-.427)
@@ -139,3 +161,101 @@ func _bind(pose: Transform3D, height: float) -> void:
 		_quad(a,b,b+width,a+width,tint)
 		_quad(b,c,c+width,b+width,tint)
 		_quad(c,d,d+width,c+width,tint)
+
+
+# Use the same deck and orientation as the full loads. Local +Z faces the aisle.
+func _partial_load(site: Node3D, frame: Transform3D, layout: int) -> void:
+	if frame.basis.z.x < 0.:
+		frame.basis = frame.basis.rotated(Vector3.UP,PI)
+	_has_cases = true
+	var deck := MeshInstance3D.new()
+	deck.name = "PickDeck%d" % layout
+	deck.mesh = preload("res://resources/geometry/prop_pallet.res")
+	deck.transform = frame
+	deck.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+	site.add_child(deck)
+	var base := frame.translated_local(Vector3.UP*.1415)
+	# Rear cases rest on the deck, independently of the front stack.
+	_case(base,Vector3(-.276,0,-.209),Vector3(.527,.54,.38),.018,Color("89613d"),2)
+	if layout != 2:
+		_case(base,Vector3(.272,0,-.204),Vector3(.516,.38,.377),-.028,Color("ae8455"),0)
+	if layout == 0:
+		_case(base,Vector3(-.238,0,.215),Vector3(.586,.354,.379),-.047,Color("9c7049"),1)
+		_case(base,Vector3(-.246,.354,.215),Vector3(.496,.287,.328),.026,Color("b18b5d"),3)
+		_case(base,Vector3(.307,0,.22),Vector3(.432,.227,.36),.058,Color("786044"),2)
+	elif layout == 1:
+		_case(base,Vector3(-.30,0,.213),Vector3(.443,.253,.382),.025,Color("a4815c"),0)
+		_case(base,Vector3(-.30,.253,.21),Vector3(.407,.306,.34),-.02,Color("97653a"),2)
+		_case(base,Vector3(.247,0,.216),Vector3(.542,.375,.353),-.065,Color("ac7847"),4)
+	else:
+		_case(base,Vector3(-.278,0,.21),Vector3(.517,.586,.369),.016,Color("b48a54"),1)
+		_case(base,Vector3(.293,0,.14),Vector3(.447,.164,.50),.12,Color("967345"),3)
+		_case(base,Vector3(.285,.164,.14),Vector3(.361,.131,.412),-.018,Color("c1a070"),0)
+
+
+func _panel(a: Vector3, b: Vector3, c: Vector3, d: Vector3, tint: Color) -> void:
+	var normal := (c-a).cross(b-a).normalized()
+	_cases.set_normal(normal)
+	_cases.set_color(tint)
+	for point: Vector3 in [a,b,c,a,c,d]:
+		var u := point.z if absf(normal.x) > .7 else point.x
+		var v := point.z if absf(normal.y) > .7 else point.y
+		_cases.set_uv(Vector2(u,-v))
+		_cases.add_vertex(point)
+
+
+# Darken the narrow contact band at the foot, with a lighter crease at the lid.
+func _case(deck: Transform3D, offset: Vector3, size: Vector3, yaw: float, tint: Color, mark: int) -> void:
+	var f := deck * Transform3D(Basis(Vector3.UP,yaw),offset)
+	var x := f.basis.x*size.x*.5
+	var z := f.basis.z*size.z*.5
+	var h := f.basis.y*size.y
+	var c := f.origin
+	var corners := [c-x+z,c+x+z,c+x-z,c-x-z]
+	for i in 4:
+		var a: Vector3 = corners[i]
+		var b: Vector3 = corners[(i+1)%4]
+		var face := tint.darkened(.06*(i%3))
+		_panel(a,a+h*.055,b+h*.055,b,face.darkened(.42))
+		var crease := a.lerp(b,.035)
+		_panel(a+h*.055,a+h*.965,crease+h*.965,crease+h*.055,face.darkened(.16))
+		_panel(crease+h*.055,crease+h*.965,b+h*.965,b+h*.055,face)
+		_panel(a+h*.965,a+h,b+h,b+h*.965,face.lightened(.08))
+	_panel(c-x+z,c+x+z,c+x-z,c-x-z,tint.darkened(.72))
+	var top := c+h
+	if mark == 4:
+		# One flap folds down. The other three rise away from the contents.
+		var fold := top+z+z*.32-h*.57
+		_panel(top-x+z,fold-x,fold+x,top+x+z,tint.darkened(.16))
+		_panel(top+x-z,top-x-z,top-x-z*1.15+h*.6,top+x-z*1.15+h*.53,tint)
+		for side in [-1.,1.]:
+			var edge: Vector3 = x*side
+			var tip := edge*1.13+h*.44
+			_panel(top+edge-z,top+edge+z,top+tip+z*.94,top+tip-z,tint.lightened(.06))
+		var inside := c+h*.78
+		_panel(inside-x*.9-z*.89,inside+x*.9-z*.89,inside+x*.9+z*.89,inside-x*.9+z*.89,KRAFT.darkened(.35))
+		return
+	_panel(top-x-z,top+x-z,top+x+z,top-x+z,tint.lightened(.07))
+	var tape := Color("b49769") if mark != 3 else Color("e2dcc3")
+	var strip := x*.108
+	top += f.basis.y*.001
+	_panel(top-strip-z,top+strip-z,top+strip+z,top-strip+z,tape)
+	var front := c+z+f.basis.z*.0015
+	var lip := front+h
+	_panel(lip-strip,lip+strip,lip+strip-h*.23,lip-strip-h*.19,tape.darkened(.11))
+	if mark == 1 or mark == 3:
+		var center := front+x*.43+h*.52
+		var w := x*.34
+		var v := f.basis.y*minf(.061,size.y*.29)
+		_panel(center-w-v,center-w+v,center+w+v,center+w-v,PAPER)
+		for j in 12:
+			var bar := center+f.basis.z*.002+x*(.048*j-.27)
+			var width := x*(.009+.006*(j%3))
+			_panel(bar-v*.46,bar+v*.67,bar+width+v*.67,bar+width-v*.46,INK)
+	if mark == 2 or mark == 1:
+		# Pair of stencilled orientation arrows.
+		var y := f.basis.y*.039
+		for shift in [-.70,-.50]:
+			var p: Vector3 = front+x*shift+h*.48
+			_panel(p-y,p+y*.48,p+y*.48+x*.055,p-y+x*.055,INK)
+			_panel(p-x*.055+y*.46,p+y*1.05,p+x*.052+y*1.05,p+x*.115+y*.46,INK)

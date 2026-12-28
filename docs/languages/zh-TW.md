@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.20)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.21)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-linux-x86_64.zip)
+
+[▶ 貨架上拆取中的紙箱 · 1.3.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoComparison.mp4)
 
 [▶ 天窗透光與地坪陰影 · 1.3.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.20/screenshots/PaneComparison.mp4)
 
