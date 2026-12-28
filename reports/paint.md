@@ -23,7 +23,7 @@ Run `python3 tools/testing/paint.py` with FFmpeg and NumPy. See [all decoded reg
 | Sky opening, 300–539 | 219.29 → 219.27 | 11.60 → 11.59 |
 | Pavement, 300–539 | 119.35 → 119.35 | 8.99 → 8.99 |
 
-At 5–9 s the full image averaged 115.249 → 115.246. Near white covered 0.181% → 0.175% of the full view, 10.15% → 9.69% of the sky opening and 0% of the pavement in both clips. The encoder can change pixel values between captures.
+At 5–9 s the full image averaged 115.249 → 115.246. Near white covered 0.18046% → 0.17451% of the full view, 10.15% → 9.69% of the sky opening and 0% of the pavement in both clips. The encoder can change pixel values between captures.
 
 At frame 101, the 192 × 96 patch at (180, 412) had a median Y of 48.31 → 52.67. For 8, 32 and 96 pixel tiles, the median within-tile standard deviations went from 2.58, 3.97 and 4.81 to 2.85, 4.75 and 8.03. A wall patch in the private reference near 12:20.65 measured 1.94, 3.97 and 8.90. The reference wall had a stronger blue bias and a median Y of 89.93. Differences in framing, compression and lighting limit this comparison. The new material still has more fine contrast than that sample.
 
