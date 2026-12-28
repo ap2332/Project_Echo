@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.9 — Cloud cover and wet pavement
+
+* The sky and its reflection share the same cloud pattern. Wet surfaces have a smoother finish.
+* The tree crowns vary in shape, color and density. The perimeter wall shows patches of moisture and mineral deposits.
+* The [environment report](reports/cloud.md) compares local color and light. It also tests the cost of the previous shader changes.
+
 ## 1.3.8 — Daylight at bay 02
 
 * The camera limits glare in bright areas and uses less gain in the open yard.

@@ -39,6 +39,8 @@ void fragment(){
     float peak=max(max(c.r,c.g),c.b);
     float excess=max(peak-.88,0.);
     c*=(peak-excess+excess/(1.+excess*1.25))/max(peak,.0001);
+    // Leave room for small, bright cloud openings and their specular images.
+    c*=1.+.063*smoothstep(.885,1.01,peak);
     float shade=.31*r+.92*smoothstep(.865,1.19,radius)+.75*smoothstep(1.03,1.18,radius);
     c*=max(.022,1.-vignette*shade);
     float n=fract(52.982*fract(dot(FRAGCOORD.xy,vec2(.06711056,.00583715))+fract(TIME*19.319)));

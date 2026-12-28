@@ -1,30 +1,41 @@
 shader_type spatial;
 render_mode cull_disabled, diffuse_burley;
+
 uniform sampler2D leaves : source_color, filter_linear_mipmap, repeat_disable;
-varying float height;
-varying vec3 crown;
-varying flat float batch;
+varying vec3 leaf_light;
+varying float exposure_to_sky;
+varying flat float gaps;
+
 void vertex(){
+    // Vary the crown above the branches. The trunk and its base stay fixed.
+    vec3 origin = MODEL_MATRIX[3].xyz;
+    vec3 seed = fract(vec3(.173,.572,.346)*origin.x+vec3(.325,.253,.691)*origin.z);
+    float top = smoothstep(2.8,10.,VERTEX.y);
+    VERTEX.xz *= mix(vec2(1.),vec2(.77,.84)+.39*seed.xy,top);
+    VERTEX.xz += top*(seed.yz-.5)*1.9;
+    VERTEX.y += top*(seed.x-.5)*1.66;
     vec3 p=(MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
-    height=p.y;
-    crown=p;
-    batch=fract(dot(MODEL_MATRIX[3].xz,vec2(.143,.517)));
+    float patch=.5+.5*sin(p.x*1.07+p.z*.73+seed.z*6.28)*sin(p.y*1.51-p.z*.96);
+    exposure_to_sky=clamp(.056*p.y+.51*patch-.18,.02,1.);
+    leaf_light=mix(vec3(.35,.67,1.16),vec3(1.53,1.26,.68),exposure_to_sky);
+    leaf_light*=mix(vec3(.38,.83,.94),vec3(1.18,.77,.39),seed.y);
+    gaps=mix(.32,.57,seed.z);
     VERTEX.x += sin(p.z*.57+p.x*.419+p.y*.58+TIME*.718)*.032;
 }
+
 void fragment(){
     vec4 c=texture(leaves,UV);
-    ALBEDO=c.rgb*vec3(.64,.784,.83)*clamp(.62+height*.046,.63,1.21);
-    // Broad groups of leaves alternate between sky fill and sun-facing tips.
-    float phase=batch*6.28+crown.z*.61;
-    float tuft=.48+.28*sin(crown.x*1.52+phase+sin(crown.y*2.8))*sin(crown.y*1.89-crown.z)
-              +.19*sin(crown.y*3.43+phase+sin(crown.x*2.48))+.14*(c.g-.32);
-    float tip=smoothstep(.22,.86,tuft*.62+height*.032+batch*.14);
-    ALBEDO*=mix(vec3(.40,.55,.62),vec3(1.24,1.16,.89),tip);
-    ALBEDO*=mix(vec3(.84,.94,1.),vec3(1.1,1.,.81),batch);
-    vec3 up=(VIEW_MATRIX*vec4(0.,1.,0.,0.)).xyz;
-    NORMAL=normalize(mix(NORMAL,up,.52+.23*tip));
-    ROUGHNESS=.88;
-    SPECULAR=.16;
+    // Dark veins catch less sky. Exposed tips have a narrower specular lobe.
+    float tip=clamp(exposure_to_sky+.62*(c.g-.21),0.,1.);
+    ALBEDO=c.rgb*leaf_light*(.63+.72*tip);
+    // Thin leaf edges transmit warmer light, shaded clusters get diffuse sky.
+    float thin=smoothstep(.15,.62,c.g+.38*tip-.22*c.a);
+    ALBEDO*=mix(vec3(.66,.88,1.23),vec3(1.19,1.06,.77),thin);
+    EMISSION=c.rgb*mix(vec3(.018,.032,.11),vec3(.32,.106,.015),smoothstep(.39,.83,tip))*(.41+tip);
+    vec3 up=VIEW_MATRIX[1].xyz;
+    NORMAL=normalize(mix(NORMAL,up,.48+.33*tip));
+    ROUGHNESS=.90-.31*tip;
+    SPECULAR=.13+.14*tip;
     ALPHA=c.a;
-    ALPHA_SCISSOR_THRESHOLD=.393;
+    ALPHA_SCISSOR_THRESHOLD=gaps;
 }

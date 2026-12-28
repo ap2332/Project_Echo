@@ -46,6 +46,7 @@ void fragment() {
     paint *= 0.87 + 0.24 * age.r + 0.065 * (grit.b - 0.5);
     float metal_amount = metal;
     float ao = orm.r;
+    float coat = 0.;
 
     if (family == 1 || family == 2) {
         // Drainage field stores hydrography, oil and wheel marks, and fracture traces.
@@ -61,7 +62,10 @@ void fragment() {
         paint *= (1.0-0.66*oil)*(1.0-basin.b*0.86)*(1.0-edge*0.13);
         paint = mix(paint,vec3(0.019,0.025,0.027)+paint*0.18,pool);
         gloss = mix(gloss,0.285+grit.r*0.133,damp);
-        gloss = mix(gloss,0.067+0.071*age.r,pool);
+        // Smooth water reflects the sky. The ragged wet edge keeps the grain of the slab.
+        coat = pool * (.72 + .28 * grit.b);
+        gloss = mix(gloss,.042 + .056*age.r,pool);
+        paint *= mix(vec3(1.),vec3(.64,.81,1.02),damp);
         gloss = mix(gloss,0.185,oil);
         normal_weight *= 1.0-pool*0.979;
         ao = mix(ao,1.0,pool);
@@ -170,7 +174,21 @@ void fragment() {
         float damp=1.-smoothstep(-.1,.63+grit.r*.33,world.y);
         paint*=mix(vec3(.78,.86,.97),vec3(1.29,1.13,.91),batch);
         paint*=1.-.46*bleed-.32*damp-.23*smoothstep(1.64,1.92,edge);
-        gloss=mix(gloss,.38,damp);
+        // Mineral deposits and wet patches interrupt the colour of individual panels.
+        float lime=smoothstep(.39,.65,.52*age.b+.32*grit.r+.16*run);
+        float wetness=clamp(.61*bleed+.79*damp+.33*grit.g,0.,1.);
+        paint*=mix(vec3(.67,.83,1.07),vec3(1.41,1.24,.88),lime);
+        paint=mix(paint,vec3(.28,.236,.165),.59*lime*(1.-wetness));
+        coat=clamp(wetness+.15*run,0.,1.);
+        gloss=mix(gloss,.26,wetness);
+        // Occluded inner faces receive cool sky fill and light from the yard.
+        // Water below the cap interrupts the warmer deposits on dry concrete.
+        float inside = 1.-step(.0,dot((INV_VIEW_MATRIX*vec4(NORMAL,0.)).xz,world.xz));
+        float scale = smoothstep(.34,.61,.42*run+.38*grit.r+.20*age.r);
+        float salt = smoothstep(.32,.65,.53*lime+.24*batch+.23*scale);
+        vec3 fill = mix(vec3(.030,.075,.128),vec3(.207,.134,.064),salt);
+        float reach = smoothstep(-.18,.56,world.y)*(1.-.65*wetness);
+        EMISSION = inside*reach*ao*paint*fill*(.37+.91*scale);
     }
     // Scuffed hazard paint faces the sorting hall at the three shutter jambs.
     if (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01) {
@@ -203,6 +221,9 @@ void fragment() {
         coverage*=1.-.96*smoothstep(.545,.65,failure+.082*grain.g);
         paint = mix(paint, mix(vec3(.014),vec3(.79,.39,.036),stripe),coverage);
         gloss = mix(gloss,.58,coverage);
+        float enamel=(1.-chip)*apron*smoothstep(.26,.71,erode.b+.25*grain.g);
+        gloss=mix(gloss,.33,enamel*.65);
+        coat=enamel*.23;
         // Approximate light returned by the apron and the open sky on this wall.
         // Door 03 is closed. Restrict the fill to the interior face.
         if (world.x<30. && world.z<11.) {
@@ -316,5 +337,6 @@ void fragment() {
     NORMAL_MAP = detail_normal;
     // Suppress broad sky reflections on porous interior finishes.
     SPECULAR = family == 7 ? .29 : ((family >= 3 && family <= 5) ? .26 : .50);
+    SPECULAR=mix(SPECULAR,.57,coat);
     NORMAL_MAP_DEPTH = normal_weight;
 }

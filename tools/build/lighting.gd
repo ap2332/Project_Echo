@@ -7,16 +7,16 @@ func build(builder: Variant) -> void:
     var scene:=WorldEnvironment.new()
     var env:=Environment.new()
     var sky:=Sky.new()
-    var dome:=PanoramaSkyMaterial.new()
-    dome.panorama=load("res://assets/hdri/kloofendal_overcast_puresky_4k.hdr")
-    dome.energy_multiplier=1.0
+    var dome:=ShaderMaterial.new()
+    dome.shader=load("res://shaders/environment/broken_cloud.gdshader")
+    dome.set_shader_parameter("panorama",load("res://assets/hdri/kloofendal_overcast_puresky_4k.hdr"))
+    dome.set_shader_parameter("cloud_field",load("res://assets/decals/weather.png"))
     sky.sky_material=dome
     sky.radiance_size=Sky.RADIANCE_SIZE_256
     sky.process_mode=Sky.PROCESS_MODE_QUALITY
     env.sky=sky
     env.background_mode=Environment.BG_SKY
     env.background_energy_multiplier=1.32
-    env.sky_rotation.y=1.28
     env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
     env.ambient_light_sky_contribution=.0
     env.ambient_light_color=Color("cbd9e5")

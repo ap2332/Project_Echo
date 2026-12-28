@@ -1,8 +1,10 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.3.8](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.8)
+[English](../../README.md) · [Português](./pt.md) · [v1.3.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.9)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.8-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.9-linux-x86_64.zip)
+
+[▶ Nuvens e pavimento molhado · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 
 [▶ Luz do dia na doca de carga · 1.3.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.8/screenshots/SillComparison.mp4)
 
