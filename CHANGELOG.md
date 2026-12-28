@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.18 — Trees behind the south wall
+
+* Ten alders have new positions and heights. The number of trees and the lighting settings stay the same.
+* See the [skyline, color and frame time measurements](reports/grove.md).
+
 ## 1.3.17 — Worn markings at bay 02
 
 * Tire tracks cross the painted bay numbers. Small patches of paint are missing along the lane lines.

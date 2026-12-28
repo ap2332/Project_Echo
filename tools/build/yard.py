@@ -145,6 +145,21 @@ def utilities(s):
     s.marker('Equipment',-2.2,-.12,-22.7)
     s.sound('ping',(-34,3,-27),25,-17)
 
+def south_grove(x, z):
+    # Young regrowth below a gap between two mature stands.
+    if 4 < x < 10:
+        return (x - 1.25, .51 if z > 60 else .38)
+    if 10 <= x < 14:
+        return (x + 1.7, 1.19)
+    if 14 <= x < 17:
+        return (x + 2.45, .66)
+    if 19 < x < 22:
+        return (x - 1.4, 1.28) if z > 64 else (x + .85, .64)
+    if 26 < x < 29:
+        return (x + 1.1, .77)
+    return (x, 1.0)
+
+
 def perimeter(s):
     for name,out,length,center in [('East',90,100,[60,0,0]),('South',0,120,[0,0,50]),('West',-90,100,[-60,0,0]),('North',180,120,[0,0,-50])]:
         s.area("Fence_"+name)
@@ -165,6 +180,9 @@ def perimeter(s):
             for k in range(s.rng.randint(0,3)):
                 p=pos+n*s.rng.uniform(3.5,17.5)+u*s.rng.uniform(-3,3)
                 size=s.rng.uniform(.65,1.34)
+                if name == 'South':
+                    p[0], growth = south_grove(p[0], p[2])
+                    size *= growth
                 s.prop('Alder'+str(k%2),(p[0],-.41,p[2]),s.rng.randrange(359),size)
             if i%5==0:
                 p=pos+n*s.rng.uniform(24,43)

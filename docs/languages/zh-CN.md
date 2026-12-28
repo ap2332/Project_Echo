@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.17)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.18)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-linux-x86_64.zip)
+
+[▶ 南侧围墙后的树群 · 1.3.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.18/screenshots/GroveComparison.mp4)
 
 [▶ 装卸区编号与标线磨损 · 1.3.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.17/screenshots/MarkComparison.mp4)
 
