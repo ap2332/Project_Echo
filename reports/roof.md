@@ -38,3 +38,21 @@ Godot 4.8 used llvmpipe on two virtual CPUs without a hardware GPU. The environm
 | 1.3.12 | 2850.87 | 3675.27 | 4414.88 | 5168.25 |
 
 The median rose 16.6%. At 5–6 s it went from 2187 to 2182 ms. At 6–7 s it went from 2061 to 2731 ms and at 8–9 s from 2107 to 2912 ms. The largest slowdown occurred after the camera left the sorting floor. Separate runs cannot isolate host load or shader cost. Repeat alternating builds on the same idle hardware before attributing the increase to this change.
+
+## Follow-up timing test
+
+[All 36 observations](roof_control.csv)
+
+We changed only the field surface shader in a single Godot 4.8 process. Mask 0 selects the 1.3.11 shader. Mask 1 selects 1.3.12. Both used the 1.3.12 environment with the same Low settings at 1920 × 1080 on llvmpipe. The camera held each recorded pose and gain without a turn. After a full warm-up pass, the test ran masks 0, 1, 1, 0. Each block visited the rack, door and yard. At each stop it discarded two frames and recorded three. Each median below has six observations per shader.
+
+| Pose | Elapsed ms, old → new | Change | Process CPU ms, old → new |
+|---|---:|---:|---:|
+| Rack, frame 0 | 4416.82 → 4404.99 | −0.27% | 8585 → 8485 |
+| Door, frame 240 | 3789.31 → 3772.64 | −0.44% | 7420 → 7375 |
+| Yard, frame 530 | 3027.29 → 3009.25 | −0.60% | 5960 → 5855 |
+
+Elapsed time includes image readback. Process time sums user and system ticks across threads at 100 ticks per second. Two CPUs can supply up to two CPU seconds per second of elapsed time. The test did not encode a movie. The display connection failed after the final block. All 36 records and the six warm-up images were on disk before the error.
+
+The original walk shows a change in two independent timing columns. From 0 to 6 s the frame median went from 2974 to 3050 ms. JPEG storage went from 113.38 to 112.33 ms. From 6 to 10 s the frame median rose from 2119 to 2781 ms. JPEG storage rose from 76.56 to 111.46 ms. Storage occurs outside the frame timer. Slower storage cannot directly account for the difference. Both tasks share CPU resources with the video encoder.
+
+The shader swap did not reproduce the 16.6% increase. The small differences in the table fall within the observed variation. The first runs lack CPU scheduling and encoder logs. The exact cause remains open. These samples cannot predict GPU performance.
