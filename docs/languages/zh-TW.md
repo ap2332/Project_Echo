@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.12)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+
+[▶ 門邊漆面與冷色反射 · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 
 [▶ 天窗採光與捲門投影對照 · 1.3.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.12/screenshots/RoofComparison.mp4)
 

@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.3.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.12)
+[English](../../README.md) · [日本語](./ja.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+
+[▶ 扉脇の塗装と寒色の反射光 · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 
 [▶ 天窓の光とシャッターの影 · 1.3.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.12/screenshots/RoofComparison.mp4)
 

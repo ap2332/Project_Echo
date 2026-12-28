@@ -47,6 +47,7 @@ void fragment() {
     float metal_amount = metal;
     float ao = orm.r;
     float coat = 0.;
+    float coat_height = 0.;
 
     if (family == 1 || family == 2) {
         // Drainage field stores hydrography, oil and wheel marks, and fracture traces.
@@ -255,6 +256,21 @@ void fragment() {
             float floorlight = (1.-smoothstep(.16,1.7,h)) * reveal;
             bounce += vec3(.105,.16,.208)*(.32+1.9*skylight)
                     + vec3(.37,.238,.12)*floorlight;
+            // Keep the fractured skim coat in world space. Moisture rises from
+            // the slab with the highest tide marks at the shutter reveals.
+            float tide = .37 + .64*reveal + 1.65*(age.b-.42) + .73*(erode.g-.45);
+            float line = tide-h+.17*(grit.b-.45)+.075*(grain.g-.46);
+            float rind = smoothstep(-.15,-.018,line)-smoothstep(.0,.09,line);
+            float lost = smoothstep(-.03,.05,line)*smoothstep(.32,.57,erode.r+.17*grit.r);
+            float keep = apron*(1.-coverage);
+            float chalk = rind*keep*(1.-chip);
+            paint=mix(paint,vec3(.32,.30,.24)*(.37+grain.g),.82*chalk);
+            paint*=1.-.24*lost*keep;
+            gloss=mix(gloss,.91,chalk);
+            coat_height = keep*(.0032*chalk-.004*chip-.006*lost+.0013*lip);
+            // Sky return is strongest on intact blue paint above the splash zone.
+            float wash = keep*(1.-chip)*smoothstep(.14,1.06,h)*(.38+.62*reveal);
+            bounce += vec3(.098,.32,.61)*wash*(.37+1.26*age.g);
             EMISSION=paint*bounce*ao*(.61+.86*reveal)*smoothstep(.0,.17,h);
         }
     }
@@ -375,6 +391,17 @@ void fragment() {
     if (family >= 3 && family <= 5) {
         vec2 fine=texture(normal_map,p*5.17 + age.r*.05).xy-.5;
         detail_normal.xy += fine*.34*(1.-smoothstep(2.,7.,length(VERTEX)));
+    }
+    if (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01) {
+        // Screen derivatives yield a view-space slope in metres per metre.
+        vec3 dx_view = dFdx(VERTEX);
+        vec3 dy_view = dFdy(VERTEX);
+        vec3 dir_x = cross(dy_view,NORMAL);
+        vec3 dir_y = cross(NORMAL,dx_view);
+        float area = dot(dx_view,dir_x);
+        vec3 slope_view = (dir_x*dFdx(coat_height)+dir_y*dFdy(coat_height))
+                         * sign(area)/max(abs(area),.0000001);
+        NORMAL = normalize(NORMAL - slope_view/max(1.,length(slope_view)*1.7));
     }
     NORMAL_MAP = detail_normal;
     // Suppress broad sky reflections on porous interior finishes.

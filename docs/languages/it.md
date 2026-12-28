@@ -1,8 +1,10 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.3.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.12)
+[English](../../README.md) · [Italiano](./it.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+
+[▶ Vernice e riflessi freddi · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 
 [▶ Luce dei lucernari e ombre dei portoni · 1.3.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.12/screenshots/RoofComparison.mp4)
 

@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.13 — Reflected light on the door wall
+
+* Intact paint receives cool light from the open bay. A deposit follows the damp line.
+* Changes in surface normals give the broken edges depth. See the [walk measurements](reports/paint.md).
+
 ## 1.3.12 — Skylight and shutter shadows
 
 * The sorting floor uses the height and spacing of the roof frames and steel beams to place shadows.

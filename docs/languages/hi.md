@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.12)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+
+[▶ दीवार का रंग और ठंडी परावर्तित रोशनी · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 
 [▶ रोशनदान की रोशनी और दरवाज़ों की छाया · 1.3.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.12/screenshots/RoofComparison.mp4)
 
