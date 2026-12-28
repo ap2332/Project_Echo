@@ -1,10 +1,10 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.3.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.10)
+[English](../../README.md) · [Italiano](./it.md) · [v1.3.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-linux-x86_64.zip)
 
-[▶ Vernice delle pareti e chiome degli alberi · 1.3.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderComparison.mp4)
+[▶ Vernice delle pareti e chiome degli alberi · 1.3.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.11/screenshots/ReliefComparison.mp4)
 
 [▶ Nuvole e pavimentazione bagnata · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 

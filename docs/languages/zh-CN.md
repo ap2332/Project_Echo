@@ -1,10 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.10)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-linux-x86_64.zip)
 
-[▶ 墙面漆层与树冠对比 · 1.3.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderComparison.mp4)
+[▶ 墙面漆层与树冠对比 · 1.3.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.11/screenshots/ReliefComparison.mp4)
 
 [▶ 云层与湿地面反射对比 · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 

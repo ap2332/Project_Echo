@@ -22,19 +22,19 @@ def canopy(path):
     return gradient.mean(), change.mean(), np.percentile(change, 99)
 
 
-def main():
+def compare(keys, versions):
     data = [np.loadtxt(f"reports/{key}_after.csv", skiprows=1, delimiter=",")
-            for key in ("cloud", "alder")]
+            for key in keys]
     if any(a.shape != (600, 9) for a in data) or not np.array_equal(data[0][:, :7], data[1][:, :7]):
         raise ValueError("Camera poses or gain do not match")
-    with Path("reports/alder_regions.csv").open("w", newline="") as out:
+    with Path(f"reports/{keys[-1]}_regions.csv").open("w", newline="") as out:
         writer = csv.writer(out, lineterminator="\n")
         writer.writerow("version frame seconds gain area mean_y p05_y p95_y mean_r_b sd_r_b pct240 pct250".split())
-        for camera, key, version in zip(data, ["Cloud", "Alder"], ["1.3.9", "1.3.10"]):
-            path = Path(f"screenshots/{key}After.mp4")
+        for camera, key, version in zip(data, keys, versions):
+            path = Path(f"screenshots/{key.capitalize()}After.mp4")
             measure(path, camera, writer, version)
             print(version, "one-pixel contrast, stationary mean and P99 change", canopy(path))
 
 
 if __name__ == "__main__":
-    main()
+    compare(("cloud", "alder"), ("1.3.9", "1.3.10"))

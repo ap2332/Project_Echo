@@ -217,6 +217,16 @@ void fragment() {
             lip=max(lip,.69*old*(1.-chip));
             paint=mix(paint,vec3(.115,.176,.213)*(.38+grit.g),old*.72);
             gloss=mix(gloss,.79,old);
+            // Wide damp patches expose the ochre primer, then the aggregate.
+            float damp_edge = .65*film+.24*age.b+.11*erode.r;
+            float peel = damp_edge+.12*impact+.09*exp(-h*2.)+.07*(grain.r-.5);
+            float primer = smoothstep(.572,.595,peel)*apron;
+            float bare = smoothstep(.635,.661,peel)*apron;
+            float curl = (smoothstep(.549,.573,peel)-smoothstep(.573,.591,peel))*apron;
+            paint = mix(paint,vec3(.32,.204,.085)*(.52+.8*grain.b),primer);
+            chip = max(chip,bare);
+            lip = max(lip,curl);
+            gloss = mix(gloss,.82,primer);
         }
         paint=mix(paint,cement,chip);
         paint*=1.-.37*lip;

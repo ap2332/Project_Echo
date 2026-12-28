@@ -14,6 +14,12 @@ void vertex(){
     // Differentiate the windward and sheltered sides of each tree.
     float side = dot(VERTEX.xz,vec2(cos(seed.z*6.28),sin(seed.z*6.28)));
     float reach = smoothstep(-3.,3.,side);
+    // A low branch bends under its own weight. Keep the crown centre anchored.
+    float limb = smoothstep(.45,3.3,length(VERTEX.xz));
+    float skirt = limb*(1.-smoothstep(5.4,10.,VERTEX.y));
+    float drop = smoothstep(.22,.81,seed.z);
+    VERTEX.y -= skirt*mix(-.76,1.13+1.22*reach,drop);
+    VERTEX.xz *= 1.+.085*skirt*drop;
     VERTEX.y += top*(reach-.5)*(seed.x*3.1-1.1);
     VERTEX.xz *= 1.+top*(reach-.5)*.39;
     VERTEX.xz *= mix(vec2(1.),vec2(.79,.86)+.44*seed.xy,top);
@@ -22,9 +28,11 @@ void vertex(){
     vec3 p=(MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
     float patch=.5+.5*sin(p.x*1.07+p.z*.73+seed.z*6.28)*sin(p.y*1.51-p.z*.96);
     exposure_to_sky=clamp(.056*p.y+.51*patch-.18,.02,1.);
-    leaf_light=mix(vec3(.35,.67,1.16),vec3(1.53,1.26,.68),exposure_to_sky);
+    leaf_light=mix(vec3(.27,.66,1.35),vec3(1.72,1.29,.55),exposure_to_sky);
     leaf_light*=mix(vec3(.38,.83,.94),vec3(1.18,.77,.39),seed.y);
-    gaps=mix(.18,.38,seed.z);
+    // Vary sky and sun tint across each crown. Open gaps in drooping trees.
+    leaf_light *= mix(vec3(.69,.89,1.28),vec3(1.28,1.03,.62),smoothstep(.21,.78,patch));
+    gaps=mix(.18,.38,seed.z)+.09*drop;
     VERTEX.x += sin(p.z*.57+p.x*.419+p.y*.58+TIME*.718)*.032;
 }
 

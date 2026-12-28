@@ -1,10 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.10)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-linux-x86_64.zip)
 
-[▶ दीवार का रंग और पेड़ों की शाखाएँ · 1.3.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.10/screenshots/AlderComparison.mp4)
+[▶ दीवार का रंग और पेड़ों की शाखाएँ · 1.3.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.11/screenshots/ReliefComparison.mp4)
 
 [▶ बादल और गीली सड़क · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 

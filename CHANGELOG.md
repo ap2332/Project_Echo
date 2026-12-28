@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.11 — Exposed primer and low branches
+
+* Worn areas near the loading doors show the primer below the blue paint.
+* Low branches vary in height and color. The [environment report](reports/relief.md) compares two branch shapes.
+
 ## 1.3.10 — Wall paint and tree crowns
 
 * Light from the open bays changes the color of the lower wall. Worn areas show older paint and exposed concrete.
