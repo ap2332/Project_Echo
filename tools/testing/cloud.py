@@ -19,7 +19,7 @@ REGIONS = {
 }
 
 
-def measure(path, camera, writer, version):
+def measure(path, camera, writer, version, extra_regions=None):
     cmd = ["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", str(path),
            "-an", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]
     with subprocess.Popen(cmd, stdout=subprocess.PIPE) as ff:
@@ -30,15 +30,14 @@ def measure(path, camera, writer, version):
             info = [version, index, round(index/60, 6), camera[index, 6]]
             writer.writerow(info+["full", round(float(y.mean()), 4), "", "", "", "",
                                   round(np.mean(y >= 240)*100, 5), round(np.mean(y >= 250)*100, 5)])
-            for name, (x0, y0, x1, y1) in REGIONS.items():
-                if name == "water":
-                    if index != 333:
-                        continue
-                elif name == "wall":
-                    if index != 180:
-                        continue
-                elif not 300 <= index < 540:
-                    continue
+            regions = extra_regions(index) if extra_regions else {}
+            if 300 <= index < 540:
+                regions.update({k: v for k, v in REGIONS.items() if k not in ("wall", "water")})
+            if index == 333:
+                regions["water"] = REGIONS["water"]
+            if index == 180:
+                regions["wall"] = REGIONS["wall"]
+            for name, (x0, y0, x1, y1) in regions.items():
                 tile = y[y0:y1, x0:x1]
                 colors = rgb[y0:y1, x0:x1].astype(np.float32)
                 rb = colors[:, :, 0] - colors[:, :, 2]

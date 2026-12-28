@@ -22,7 +22,7 @@ def canopy(path):
     return gradient.mean(), change.mean(), np.percentile(change, 99)
 
 
-def compare(keys, versions):
+def compare(keys, versions, extra_regions=None):
     data = [np.loadtxt(f"reports/{key}_after.csv", skiprows=1, delimiter=",")
             for key in keys]
     if any(a.shape != (600, 9) for a in data) or not np.array_equal(data[0][:, :7], data[1][:, :7]):
@@ -32,7 +32,7 @@ def compare(keys, versions):
         writer.writerow("version frame seconds gain area mean_y p05_y p95_y mean_r_b sd_r_b pct240 pct250".split())
         for camera, key, version in zip(data, keys, versions):
             path = Path(f"screenshots/{key.capitalize()}After.mp4")
-            measure(path, camera, writer, version)
+            measure(path, camera, writer, version, extra_regions)
             print(version, "one-pixel contrast, stationary mean and P99 change", canopy(path))
 
 

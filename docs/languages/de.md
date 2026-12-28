@@ -1,10 +1,10 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.3.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.11)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.3.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.12-linux-x86_64.zip)
 
-[▶ Wandfarbe und Baumkronen · 1.3.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.11/screenshots/ReliefComparison.mp4)
+[▶ Licht durch Oberlichter und Schatten am Tor · 1.3.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.12/screenshots/RoofComparison.mp4)
 
 [▶ Wolken und nasser Boden · 1.3.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.9/screenshots/CloudComparison.mp4)
 

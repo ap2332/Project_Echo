@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.12 — Skylight and shutter shadows
+
+* The sorting floor uses the height and spacing of the roof frames and steel beams to place shadows.
+* Light at bays 01 and 02 follows the height of each shutter. See the [floor measurements](reports/roof.md).
+
 ## 1.3.11 — Exposed primer and low branches
 
 * Worn areas near the loading doors show the primer below the blue paint.

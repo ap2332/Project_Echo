@@ -266,20 +266,37 @@ void fragment() {
         float gap = length(max(vec2(dx,dz),vec2(0.)));
         float contact = 1. - smoothstep(0., .36, gap);
         float shelter = 1. - smoothstep(.05, 2.1, gap);
-        // Roof slots at 8.35 m. Use the fixed afternoon sun direction.
-        vec2 pane = world.xz + 8.35 * vec2(.266849,.523721) / .809017;
+        // Project to each member at its own elevation (freight.py, DiffuseSun).
+        // The Low shadow map misses thin steel at grazing angles.
+        vec2 slope = vec2(.266849,.523721) / .809017;
+        vec2 pane = world.xz + (8.35-world.y)*slope;
         float opening = min(abs(pane.y + 12.43) - 1.30,
                             min(abs(pane.y + 2.09) - 1.36, abs(pane.y - 7.955) - 1.065));
-        float rib = abs(fract(pane.x * .5 + .5) - .5) * 2.;
-        float sun = (1. - smoothstep(-.16,.16,opening)) * smoothstep(.005,.16,rib);
-        sun *= smoothstep(0.,.2,44. - pane.x);
-        float dock = smoothstep(6.,11.,world.z) * (1. - smoothstep(2.,3.6,min(abs(world.x-9.),aisle)));
+        float aperture = (1.-smoothstep(-.115,.115,opening)) *
+                         smoothstep(0.,.15,min(pane.x-1.79,44.21-pane.x));
+        float rib_x = world.x + (8.242-world.y)*slope.x;
+        float rib = abs(mod(rib_x+1.,2.)-1.);
+        float rail_x = world.x + (8.187-world.y)*slope.x - 2.95;
+        float rail = abs(mod(rail_x+1.435,2.87)-1.435);
+        float penumbra = clamp(.038+fwidth(pane.x),.038,.135);
+        float steel = min(smoothstep(.086-penumbra,.086+penumbra,rib),
+                          smoothstep(.080-penumbra,.080+penumbra,rail));
+        // Each pane transmits a different amount of light. Keep the change in transmission under each frame.
+        float sheet = floor(rib_x*.5)+23.*floor((pane.y+16.)*.1);
+        float clear = .77+.22*fract(sheet*.618034)+.16*(age.b-.5);
+        float sun = aperture*steel*clear;
+        // Intersect the light ray with the two partly open shutters at z=11.
+        vec2 hit = world.xy + (11.-world.z)*vec2(slope.x,1.)/slope.y;
+        float door = min(max(abs(hit.x-9.)-2.555,hit.y-4.11),
+                         max(abs(hit.x-23.)-2.555,hit.y-2.98));
+        float dock = 1.-smoothstep(-.09,.09,door);
         float light = max(sun,dock);
         // Matte dust in sheltered areas, scuffed wheel paths in the central lane.
         float track = abs(abs(world.x - 23. + .15*sin(world.z*.7)) - .68);
         float rubber = (1. - smoothstep(.04,.15,track)) * smoothstep(.3,.68,grit.r + .21*age.g);
         ao *= (1. - .66*contact) * (1. - .54*shelter);
-        paint *= mix(vec3(.38,.40,.43),vec3(1.08,1.01,.93),light);
+        paint *= mix(vec3(.35,.40,.51),vec3(1.45,1.22,.96),light);
+        paint *= 1.-.27*aperture*(1.-steel);
         paint *= (1. - .42*rubber) * (1. - .45*shelter) * (.79 + .32*age.b);
         gloss = clamp(gloss + .19 + .12*shelter - .21*rubber,.37,.95);
         // Water carried in over the sill collects in the two wheel paths.
