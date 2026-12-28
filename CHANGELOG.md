@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.16 — Wet asphalt and tire tracks
+
+* The pavement shows loose stone, damp edges and tire tracks. Water reflects the bright sky.
+* See the [regional measurements and frame times](reports/shore.md).
+
 ## 1.3.15 — Trees along the yard wall
 
 * The tops of the trees vary in width and height. Gaps in the inner branches let more light through.

@@ -70,6 +70,24 @@ void fragment() {
         gloss = mix(gloss,0.185,oil);
         normal_weight *= 1.0-pool*0.979;
         ao = mix(ao,1.0,pool);
+        if (family == 1) {
+            // Broken aggregate above the waterline. Keep the deep water smooth.
+            float stone = .44*grit.b + .34*age.b + .22*height;
+            float exposed = (1.-pool)*smoothstep(.34,.62,stone);
+            float runoff = smoothstep(.28,.47,depth+.11*(grit.r-.46));
+            float margin = runoff*(1.-pool);
+            // Tyre polish persists on high stones. Rain breaks up the tracks.
+            float tread = smoothstep(.35,.64,.43*age.r+.36*grit.r+.21*height);
+            float ruts = smoothstep(.025,.32,basin.g)*(.18+.82*tread);
+            float tar = clamp(.66*margin+.71*ruts+.57*grit.g*damp,0.,1.)*(1.-pool);
+            float fleck = clamp((base.g-average.g)*1.36,-.18,.18);
+            paint *= 1.+((stone-.47)*1.38+fleck)*(1.-pool);
+            paint *= mix(vec3(1.),vec3(.36,.46,.58),tar);
+            paint *= mix(vec3(1.),vec3(1.26,1.13,.93),exposed*(1.-runoff));
+            gloss = mix(gloss,.17+.16*grit.r,tar);
+            gloss += .21*exposed*(1.-tar)-.125*margin;
+            normal_weight *= 1.+.82*exposed-.38*tar;
+        }
         if (pool>0.02) {
             // Millimetric movement. Leave the pavement itself stationary.
             vec2 r = 0.0019*sin(world.zx*vec2(21.0,14.3)+vec2(0.71,0.49)*TIME);
