@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.14 — Cool light on blue paint
+
+* The blue paint near the door scatters cool light across the surface. Water stains have less effect on the reflection.
+* See the [material tests](reports/binder.md) and the [walk measurements](reports/coat.md).
+
 ## 1.3.13 — Reflected light on the door wall
 
 * Intact paint receives cool light from the open bay. A deposit follows the damp line.

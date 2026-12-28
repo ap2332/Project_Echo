@@ -199,6 +199,8 @@ void fragment() {
         float edge = min(min(jamb-.04,.43-jamb),min(h-.08,2.43-h));
         // Flaking areas follow the slab. Smaller cuts reveal the mineral layer.
         vec3 grain=texture(weather,plane*vec2(2.37,1.79)).rgb;
+        // Filter only the fine erosion pattern on the door wall.
+        grain = .58*grain + vec3(.1974);
         vec3 erode=texture(weather,plane*vec2(.34,.47)+.13*age.rb).rgb;
         float apron=1.-smoothstep(1.53,1.91,h+.17*(grit.b-.45));
         float impact=1.-smoothstep(.05,1.8,jamb);
@@ -268,9 +270,11 @@ void fragment() {
             paint*=1.-.24*lost*keep;
             gloss=mix(gloss,.91,chalk);
             coat_height = keep*(.0032*chalk-.004*chip-.006*lost+.0013*lip);
+            // Keep the cool return independent of the vertical drip pattern.
+            normal_weight *= 1.-.36*keep*(1.-chip);
             // Sky return is strongest on intact blue paint above the splash zone.
             float wash = keep*(1.-chip)*smoothstep(.14,1.06,h)*(.38+.62*reveal);
-            bounce += vec3(.098,.32,.61)*wash*(.37+1.26*age.g);
+            bounce += vec3(.072,.38,.86)*wash*(.59+.75*age.b);
             EMISSION=paint*bounce*ao*(.61+.86*reveal)*smoothstep(.0,.17,h);
         }
     }

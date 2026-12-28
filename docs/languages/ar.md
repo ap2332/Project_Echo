@@ -1,8 +1,10 @@
 # PROJECT ECHO · محطة الشحن بعد المطر
 
-[English](../../README.md) · [العربية](./ar.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
+[English](../../README.md) · [العربية](./ar.md) · [v1.3.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.14)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-linux-x86_64.zip)
+
+[▶ انعكاسات باردة على الطلاء الأزرق · 1.3.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.14/screenshots/CoatComparison.mp4)
 
 [▶ طلاء الجدار والانعكاسات الباردة · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 

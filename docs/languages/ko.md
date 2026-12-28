@@ -1,8 +1,10 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
+[English](../../README.md) · [한국어](./ko.md) · [v1.3.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.14)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-linux-x86_64.zip)
+
+[▶ 파란색 도장면의 차가운 반사광 · 1.3.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.14/screenshots/CoatComparison.mp4)
 
 [▶ 출입구 도장과 차가운 반사광 · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 

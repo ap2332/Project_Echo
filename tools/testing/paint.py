@@ -53,15 +53,15 @@ def tile_contrast(path):
             for k in (8, 32, 96)]
 
 
-def main():
-    clips = [("1.3.12", "Roof"), ("1.3.13", "Paint")]
+def main(clips=None, target="reports/paint_regions.csv"):
+    clips = clips or [("1.3.12", "Roof"), ("1.3.13", "Paint")]
     logs = [np.loadtxt(f"reports/{name.lower()}_after.csv", skiprows=1, delimiter=",")
             for _, name in clips]
     if any(log.shape != (600, 9) for log in logs):
         raise ValueError("Expected two complete walks")
     if not np.array_equal(logs[0][:, :7], logs[1][:, :7]):
         raise ValueError("Camera poses or exposure gains differ")
-    with Path("reports/paint_regions.csv").open("w", newline="") as out:
+    with Path(target).open("w", newline="") as out:
         writer = csv.writer(out, lineterminator="\n")
         writer.writerow("version frame seconds gain area mean_y p05_y p95_y mean_r_b sd_r_b pct240 pct250".split())
         for (version, name), log in zip(clips, logs):

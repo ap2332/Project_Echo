@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.13)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.14)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.13-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.14-linux-x86_64.zip)
+
+[▶ 蓝漆上的冷色反光 · 1.3.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.14/screenshots/CoatComparison.mp4)
 
 [▶ 门边漆面与冷色反射 · 1.3.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.13/screenshots/PaintComparison.mp4)
 
