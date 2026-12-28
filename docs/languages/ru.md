@@ -1,8 +1,10 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.3.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.16)
+[English](../../README.md) · [Русский](./ru.md) · [v1.3.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-linux-x86_64.zip)
+
+[▶ Износ разметки у погрузочной площадки · 1.3.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.17/screenshots/MarkComparison.mp4)
 
 [▶ Мокрый асфальт и следы шин · 1.3.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.16/screenshots/ShoreComparison.mp4)
 

@@ -1,8 +1,10 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.3.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.16)
+[English](../../README.md) · [Español](./es.md) · [v1.3.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-linux-x86_64.zip)
+
+[▶ Marcas desgastadas en el muelle de carga · 1.3.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.17/screenshots/MarkComparison.mp4)
 
 [▶ Asfalto mojado y huellas de neumáticos · 1.3.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.16/screenshots/ShoreComparison.mp4)
 

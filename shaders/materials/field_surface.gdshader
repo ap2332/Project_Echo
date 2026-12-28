@@ -121,6 +121,19 @@ void fragment() {
         // A dry film on the racking and paint flakes on the traffic stripes.
         float opacity = smoothstep(.29,.535,age.r*.36+grit.b*.64);
         paint *= .32 + .66*opacity;
+        // Only the horizontal bay lines are 144 mm wide at this elevation.
+        if (axis.y > .98 && abs(world.y+.1125)<.0006) {
+            float centre = world.x < 16. ? 9. : 23.;
+            float across = abs(abs(world.x-centre)-2.52);
+            float edge_wear = smoothstep(.038,.072,across);
+            vec3 chip = texture(weather,plane*vec2(2.19,1.78)).rgb;
+            float abrasion = .37*grit.r+.28*age.b+.35*chip.b+.11*chip.g;
+            float loss = smoothstep(.555,.69,abrasion+.115*edge_wear);
+            paint = mix(paint,vec3(.038,.042,.048)*(.46+chip.r),loss);
+            metal_amount = 0.;
+            gloss = mix(.42+.18*chip.r,.31+.30*age.b,loss);
+            normal_weight += .42*loss;
+        }
     }
     if (family >= 3 && family <= 7) {
         float scuff = smoothstep(.46,.79,age.g*.48+grit.b*.52);

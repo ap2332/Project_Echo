@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.17 — Worn markings at bay 02
+
+* Tire tracks cross the painted bay numbers. Small patches of paint are missing along the lane lines.
+* See the [measurements and asphalt timing test](reports/mark.md).
+
 ## 1.3.16 — Wet asphalt and tire tracks
 
 * The pavement shows loose stone, damp edges and tire tracks. Water reflects the bright sky.

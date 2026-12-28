@@ -1,8 +1,10 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.3.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.16)
+[English](../../README.md) · [한국어](./ko.md) · [v1.3.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.17-linux-x86_64.zip)
+
+[▶ 하역장 번호와 차선의 마모 · 1.3.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.17/screenshots/MarkComparison.mp4)
 
 [▶ 젖은 아스팔트와 타이어 자국 · 1.3.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.16/screenshots/ShoreComparison.mp4)
 
