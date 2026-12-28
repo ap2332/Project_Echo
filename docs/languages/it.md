@@ -1,8 +1,10 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.3.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.18)
+[English](../../README.md) · [Italiano](./it.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+
+[▶ Vernice scrostata al portone di carico · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 
 [▶ Alberi oltre il muro sud · 1.3.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.18/screenshots/GroveComparison.mp4)
 

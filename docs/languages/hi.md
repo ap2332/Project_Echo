@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.18)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+
+[▶ माल उतारने के द्वार के पास उखड़ा रंग · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 
 [▶ दक्षिणी दीवार के पीछे के पेड़ · 1.3.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.18/screenshots/GroveComparison.mp4)
 

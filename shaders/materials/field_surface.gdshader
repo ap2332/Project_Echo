@@ -31,6 +31,27 @@ void vertex() {
     axis = abs(normalize(MODEL_NORMAL_MATRIX * NORMAL));
 }
 
+// Distance to the nearest two fracture nuclei in warped wall coordinates.
+// Local cell sizes follow damp patches. No screen-space noise or moving seed.
+float fracture_gap(vec2 q) {
+    vec2 cell = floor(q);
+    vec2 uv = fract(q);
+    vec2 nearest = vec2(9.);
+    for (int y = -1; y <= 1; y++) {
+        for (int x = -1; x <= 1; x++) {
+            vec2 shift = vec2(float(x),float(y));
+            vec3 key = fract((cell + shift).xyx * vec3(.1031,.1030,.0973));
+            key += dot(key,key.yzx + 33.33);
+            vec2 seed = fract((key.xx + key.yz) * key.zy);
+            vec2 delta = shift + .09 + .82*seed - uv;
+            float d = dot(delta,delta);
+            nearest = vec2(min(nearest.x,d), min(nearest.y,max(nearest.x,d)));
+        }
+    }
+    nearest = sqrt(nearest);
+    return nearest.y - nearest.x;
+}
+
 void fragment() {
     // Primary UVs are in metres. A separate low-frequency layer crosses UV islands.
     vec2 p = UV / tile_m;
@@ -301,6 +322,28 @@ void fragment() {
             paint*=1.-.24*lost*keep;
             gloss=mix(gloss,.91,chalk);
             coat_height = keep*(.0032*chalk-.004*chip-.006*lost+.0013*lip);
+            // A broken skin survives between the damp core and sound paint.
+            if (h < 1.94) {
+                vec2 q = world.xy*vec2(4.6,5.15) + .42*age.rg + .092*grit.rb + .053*grain.bg;
+                q += .22*sin(q.yx*1.43) + .055*sin(q.yx*5.8+q.xy*2.);
+                float gap = fracture_gap(q);
+                float footprint = max(aa*5.15,.021);
+                float skin = keep*(1.-chip)*smoothstep(.24,.47,erode.g+.25*grit.r)
+                           * smoothstep(.04,.48,impact+.36*lip+.37*rind+.19*age.b);
+                // Local pockets of detached render follow a damp seam by each opening.
+                float pocket = length((vec2(jamb,h)-vec2(1.27,1.03))*vec2(.93,1.49));
+                float blister = 1.-smoothstep(.37,.94,pocket+.42*(age.b-.5)+.22*(grit.b-.5));
+                skin = max(skin,keep*blister*(1.-.75*chip));
+                float joint = 1.-smoothstep(.018,.089+footprint,gap);
+                float rim = (1.-smoothstep(.06,.235,gap))*(1.-joint);
+                float fissure = joint*skin;
+                coat_height += skin*(.005*rim-.007*joint);
+                paint = mix(paint,vec3(.036,.022,.013)*(.6+grain.b),.83*fissure);
+                paint *= 1.+.89*rim*skin;
+                paint *= 1.-.17*blister*skin*(1.-joint);
+                gloss = mix(gloss,.94,fissure);
+                ao *= 1.-.48*fissure;
+            }
             // Keep the cool return independent of the vertical drip pattern.
             normal_weight *= 1.-.36*keep*(1.-chip);
             // Sky return is strongest on intact blue paint above the splash zone.
@@ -436,7 +479,14 @@ void fragment() {
         float area = dot(dx_view,dir_x);
         vec3 slope_view = (dir_x*dFdx(coat_height)+dir_y*dFdy(coat_height))
                          * sign(area)/max(abs(area),.0000001);
-        NORMAL = normalize(NORMAL - slope_view/max(1.,length(slope_view)*1.7));
+        vec3 tilt = slope_view/max(1.,length(slope_view)*1.7);
+        NORMAL = normalize(NORMAL - tilt);
+        // The open door returns light from the side. A raised paint edge
+        // catches the sky on one face and shades the exposed mineral below.
+        vec3 tilt_world = mat3(INV_VIEW_MATRIX) * tilt;
+        float side = mod(world.x-2.,14.) < 7. ? 1. : -1.;
+        float rake = -dot(tilt_world.xy, vec2(.74*side,.65));
+        EMISSION *= 1.+clamp(1.24*rake,-.63,.76);
     }
     NORMAL_MAP = detail_normal;
     // Suppress broad sky reflections on porous interior finishes.

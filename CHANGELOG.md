@@ -1,5 +1,10 @@
 # Release history
 
+## 1.3.19 — Cracked paint at the loading doors
+
+* Surface normals, roughness and local light now follow the edges of cracked paint.
+* See the [wall details and frame times](reports/lift.md).
+
 ## 1.3.18 — Trees behind the south wall
 
 * Ten alders have new positions and heights. The number of trees and the lighting settings stay the same.

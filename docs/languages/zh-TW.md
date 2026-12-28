@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.18)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+
+[▶ 卸貨門旁的剝漆與裂紋 · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 
 [▶ 南側圍牆後的樹群 · 1.3.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.18/screenshots/GroveComparison.mp4)
 

@@ -1,8 +1,10 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.3.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.18)
+[English](../../README.md) · [Português](./pt.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.18-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+
+[▶ Pintura rachada junto ao portão · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 
 [▶ Árvores atrás do muro sul · 1.3.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.18/screenshots/GroveComparison.mp4)
 
