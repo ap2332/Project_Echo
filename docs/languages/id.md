@@ -1,8 +1,10 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.3.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.20)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-linux-x86_64.zip)
+
+[▶ Cahaya dari atap dan bayangan di lantai · 1.3.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.20/screenshots/PaneComparison.mp4)
 
 [▶ Cat yang mengelupas di pintu bongkar muat · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 

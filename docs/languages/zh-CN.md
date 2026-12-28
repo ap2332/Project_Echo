@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.19)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.3.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.20)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.19-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.20-linux-x86_64.zip)
+
+[▶ 天窗透光和地面阴影 · 1.3.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.20/screenshots/PaneComparison.mp4)
 
 [▶ 卸货门旁的剥漆与裂纹 · 1.3.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.19/screenshots/LiftComparison.mp4)
 

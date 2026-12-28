@@ -24,6 +24,8 @@ uniform int family = 0;
 varying vec3 world;
 varying vec3 axis;
 
+#include "glass_soil.gdshaderinc"
+
 void vertex() {
     pallet_pos = VERTEX;
     stock = fract(dot(MODEL_MATRIX[3].xyz, vec3(.723,.417,.314)));
@@ -331,7 +333,10 @@ void fragment() {
                 float skin = keep*(1.-chip)*smoothstep(.24,.47,erode.g+.25*grit.r)
                            * smoothstep(.04,.48,impact+.36*lip+.37*rind+.19*age.b);
                 // Local pockets of detached render follow a damp seam by each opening.
-                float pocket = length((vec2(jamb,h)-vec2(1.27,1.03))*vec2(.93,1.49));
+                float reveal_id = floor((world.x-2.)/7.);
+                float wear_seed = fract(.731*reveal_id + .407);
+                vec2 centre = vec2(.67+1.13*wear_seed,.41+.84*fract(reveal_id*.553+.48));
+                float pocket = length((vec2(jamb,h)-centre)*vec2(.85+.52*wear_seed,1.49));
                 float blister = 1.-smoothstep(.37,.94,pocket+.42*(age.b-.5)+.22*(grit.b-.5));
                 skin = max(skin,keep*blister*(1.-.75*chip));
                 float joint = 1.-smoothstep(.018,.089+footprint,gap);
@@ -375,10 +380,16 @@ void fragment() {
         float penumbra = clamp(.038+fwidth(pane.x),.038,.135);
         float steel = min(smoothstep(.086-penumbra,.086+penumbra,rib),
                           smoothstep(.080-penumbra,.080+penumbra,rail));
-        // Each pane transmits a different amount of light. Keep the change in transmission under each frame.
-        float sheet = floor(rib_x*.5)+23.*floor((pane.y+16.)*.1);
-        float clear = .77+.22*fract(sheet*.618034)+.16*(age.b-.5);
-        float sun = aperture*steel*clear;
+        // Scatter sunlight across residue at the roof intersection. Bias the
+        // mip level to soften fine streaks over the 8.35 m light path.
+        float soil = glass_soil(weather,vec3(pane.x,8.35,pane.y),true,1.65);
+        float clean = 1.-smoothstep(.32,.89,soil);
+        float clear = mix(.44,1.09,clean);
+        // Sprinkler mains run below the roof at 6.48 m (freight.py).
+        float sprinkler_x = abs(world.x+(6.48-world.y)*slope.x-23.);
+        float pipe_gap = min(abs(sprinkler_x-3.55),abs(sprinkler_x-18.17));
+        float pipe_shadow = smoothstep(.083-penumbra,.083+penumbra,pipe_gap);
+        float sun = aperture*steel*clear*pipe_shadow;
         // Intersect the light ray with the two partly open shutters at z=11.
         vec2 hit = world.xy + (11.-world.z)*vec2(slope.x,1.)/slope.y;
         float door = min(max(abs(hit.x-9.)-2.555,hit.y-4.11),
@@ -390,7 +401,9 @@ void fragment() {
         float rubber = (1. - smoothstep(.04,.15,track)) * smoothstep(.3,.68,grit.r + .21*age.g);
         ao *= (1. - .66*contact) * (1. - .54*shelter);
         paint *= mix(vec3(.35,.40,.51),vec3(1.45,1.22,.96),light);
-        paint *= 1.-.27*aperture*(1.-steel);
+        paint *= 1.-.27*aperture*(1.-steel*pipe_shadow);
+        // Preserve the shadow map and contact falloff on the receiving floor.
+        paint *= mix(vec3(1.),vec3(1.68,1.49,1.21),sun*clean*(1.-shelter));
         paint *= (1. - .42*rubber) * (1. - .45*shelter) * (.79 + .32*age.b);
         gloss = clamp(gloss + .19 + .12*shelter - .21*rubber,.37,.95);
         // Water carried in over the sill collects in the two wheel paths.

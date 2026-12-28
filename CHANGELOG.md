@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.20 — Light and shadow below the skylights
+
+* The skylights and the light on the floor use the same dirt pattern. The sprinkler pipes also block the light.
+* The damaged areas beside the loading doors vary in height and width.
+* See the [regional measurements and frame times](reports/pane.md).
+
 ## 1.3.19 — Cracked paint at the loading doors
 
 * Surface normals, roughness and local light now follow the edges of cracked paint.
