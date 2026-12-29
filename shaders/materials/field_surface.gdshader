@@ -487,6 +487,34 @@ void fragment() {
             EMISSION = paint * vec3(3.9, 3.34, 2.66) * transmission * ao;
         }
     }
+    // Below the landing, water follows the wall joint near the exit.
+    // Use metres along each wall to keep the paint edges stationary.
+    bool pier = axis.z>.98 && abs(world.z+1.795)<.007
+             && abs(world.x+23.)<2.93;
+    bool flank = axis.x>.98 && abs(abs(world.x+23.)-2.925)<.007
+              && world.z < -1.79 && world.z > -8.9;
+    if (family == 3 && world.y<3.16 && (pier || flank)) {
+        stair_plaster = true;
+        float along = pier ? world.x+23. : world.z+1.795;
+        vec2 wall_uv = vec2(along,world.y);
+        vec3 scales = texture(weather,wall_uv*1.56+.18*grit.rb).rgb;
+        vec3 leak = texture(weather,wall_uv*vec2(.54,.135)+.024*scales.rb).rgb;
+        float band = 1.-smoothstep(.03,.85,abs(world.y-1.18+.62*(leak.b-.5)));
+        float spread = .34*leak.r+.29*scales.b+.37*grit.r+.12*band+.08*leak.g;
+        float missing = smoothstep(.588,.64,spread);
+        float crust = smoothstep(.552,.59,spread)*(1.-missing);
+        float damp = smoothstep(.51,.78,.71*leak.b+.29*scales.r);
+        vec3 lime = vec3(.27,.226,.17)*(.37+scales.b+.49*scales.g);
+        paint = mix(paint,lime,missing);
+        paint *= (1.-.49*damp)*(1.+.37*crust);
+        gloss = mix(gloss,.91,missing)-.31*damp;
+        coat_height += .004*crust-.012*missing;
+        ao *= 1.-.34*missing;
+        float opening = pier ? .65 : 1.-smoothstep(.3,4.7,-along);
+        float wash = smoothstep(.09,.77,world.y)*(1.-smoothstep(1.87,3.15,world.y));
+        vec3 indirect = mix(vec3(.046,.123,.235),vec3(.20,.118,.052),opening);
+        EMISSION += indirect*wash*paint*(.19+.65*missing+.28*crust)*(1.-.53*damp);
+    }
     // Main stair in architecture.py. The north ribbon admits diffuse sky.
     // Limit the return to the interior faces and fade under the upper slab.
     float lateral = abs(world.x+23.);
@@ -494,14 +522,27 @@ void fragment() {
         float depth = world.z+11.;
         float reach = 1./(1.+.13*depth*depth);
         float rise = clamp((-world.z-3.)*(3.4/6.),0.,3.4);
-        // Dark enamel remains under the rail. Frequent contact smooths its top.
-        if (family == 6 && abs(lateral-1.4)<.065 && world.z > -9.04 &&
-                world.y-rise > .21 && world.y-rise < 1.19) {
-            float rubbed = smoothstep(.98,1.09,world.y-rise)*(.57+.43*grit.b);
-            float pit = smoothstep(.54,.74,grit.r*.62+age.g*.38);
-            paint *= mix(vec3(.28,.32,.37),vec3(.87,.84,.77),rubbed);
-            gloss = mix(.73,.33,rubbed)+.15*pit;
-            metal_amount *= .32+.63*rubbed;
+        // Enamel and exposed zinc on the sloped rails and the landing.
+        float height = world.y-rise;
+        bool sloping = abs(lateral-1.4)<.065 && world.z > -9.04 &&
+                       height > .06 && height < 1.19;
+        bool landing = (abs(lateral-1.48)<.057 || abs(world.z+3.)<.057)
+                       && lateral<1.54 && world.z > -9.06
+                       && world.y>3.405 && world.y<4.53;
+        if (family == 6 && (sloping || landing)) {
+            float h = landing ? world.y-3.4 : height;
+            vec2 run = vec2(world.x+world.z,world.y);
+            vec3 spots = texture(weather,run*vec2(1.32,3.4)).rgb;
+            float foot = 1.-smoothstep(.04,.36,h);
+            float joint = 1.-smoothstep(.01,.092,abs(h-.58));
+            float bare = smoothstep(.43,.69,spots.r*.56+.44*grit.b)
+                       * smoothstep(.97,1.08,h)*axis.y;
+            float rust = smoothstep(.53,.71,spots.b*.62+grit.r*.38+.18*foot+.08*joint);
+            vec3 enamel = mix(vec3(.024,.036,.039),vec3(.091,.042,.016),rust);
+            paint = mix(enamel*(.48+.85*spots.r),paint,bare*.88);
+            gloss = mix(.69+.22*rust,.29,bare);
+            metal_amount = mix(.13,.76,bare)*(1.-rust);
+            ao *= 1.-.31*foot;
         }
         if (family == 3 && axis.x > .98 && abs(lateral-2.925)<.006) {
             // The landing blocks the high part of the window on the lower wall.

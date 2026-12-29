@@ -1,10 +1,12 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.4.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.18)
+[English](../../README.md) · [Italiano](./it.md) · [v1.4.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.19)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-linux-x86_64.zip)
 
 Se l’audio si interrompe su Linux con PulseAudio, prova `PULSE_LATENCY_MSEC=160 sh Play.sh`. L’audio può arrivare in ritardo. [Risultati](../../reports/linux148/trials/README.md)
+
+[▶ Pareti e ringhiere delle scale · 1.4.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.19/screenshots/EnamelComparison.mp4)
 
 [▶ Dettagli metallici in ombra · 1.4.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/ReturnComparison.mp4)
 

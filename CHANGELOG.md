@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.19 — Stair walls and rails
+
+* Add damp patches and exposed plaster below the landing.
+* Vary the enamel and bare metal on the stair rails.
+* See the [matched recordings and frame times](reports/enamel.md).
+
 ## 1.4.18 — Light in the shadows
 
 * Adjust reflected light on the fittings in shadow.
