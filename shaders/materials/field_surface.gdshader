@@ -496,11 +496,21 @@ void fragment() {
     if (family == 3 && world.y<3.16 && (pier || flank)) {
         stair_plaster = true;
         float along = pier ? world.x+23. : world.z+1.795;
-        vec2 wall_uv = vec2(along,world.y);
+        // Water from the west landing joint fans out below the slab.
+        // On the east wall, abrasion stays near the last few steps.
+        bool west = world.x < -23.;
+        vec2 wall_uv = vec2(along,world.y)+(west ? vec2(2.73,.41) : vec2(.0));
         vec3 scales = texture(weather,wall_uv*1.56+.18*grit.rb).rgb;
         vec3 leak = texture(weather,wall_uv*vec2(.54,.135)+.024*scales.rb).rgb;
-        float band = 1.-smoothstep(.03,.85,abs(world.y-1.18+.62*(leak.b-.5)));
-        float spread = .34*leak.r+.29*scales.b+.37*grit.r+.12*band+.08*leak.g;
+        float low = 1.-smoothstep(.0,3.16,world.y);
+        float seam = pier ? abs(along)-2.13 : along+1.86;
+        float path = seam+.21*(leak.r-.5)+.12*(grit.b-.5)+low*.31;
+        float fan = 1.-smoothstep(.045,.33+low*.76,abs(path));
+        float drift = pier ? along-2.52 : along+.72;
+        float abrasion = 1.-smoothstep(.18,1.17,length(vec2(drift*.77,
+                       (world.y-.84+.17*drift+.36*(leak.b-.5))*1.65)));
+        float spot = west ? fan*(.63+.37*smoothstep(.55,1.48,world.y)) : abrasion;
+        float spread = .34*leak.r+.29*scales.b+.37*grit.r+.184*spot+.08*leak.g-.024;
         float missing = smoothstep(.588,.64,spread);
         float crust = smoothstep(.552,.59,spread)*(1.-missing);
         float damp = smoothstep(.51,.78,.71*leak.b+.29*scales.r);
@@ -512,7 +522,12 @@ void fragment() {
         ao *= 1.-.34*missing;
         float opening = pier ? .65 : 1.-smoothstep(.3,4.7,-along);
         float wash = smoothstep(.09,.77,world.y)*(1.-smoothstep(1.87,3.15,world.y));
+        // The opening admits warm reflected light. Cool daylight from
+        // the north window grazes the damp wall below the landing.
+        float beam = 1.-smoothstep(.11,1.21,abs(world.y-1.67+.42*(along+1.7)));
+        float skylight = west && flank ? beam*wash*(1.-.52*damp) : 0.;
         vec3 indirect = mix(vec3(.046,.123,.235),vec3(.20,.118,.052),opening);
+        EMISSION += vec3(.065,.166,.294)*paint*skylight*(.26+.64*scales.b);
         EMISSION += indirect*wash*paint*(.19+.65*missing+.28*crust)*(1.-.53*damp);
     }
     // Main stair in architecture.py. The north ribbon admits diffuse sky.
@@ -543,6 +558,11 @@ void fragment() {
             gloss = mix(.69+.22*rust,.29,bare);
             metal_amount = mix(.13,.76,bare)*(1.-rust);
             ao *= 1.-.31*foot;
+            // Glancing return on the window-facing arc, away from the feet.
+            vec3 outward = mat3(INV_VIEW_MATRIX)*NORMAL;
+            float facing = max(dot(outward,normalize(vec3(.51,.28,-1.))),0.);
+            float rim_light = facing*facing*reach*(1.-.82*rust)*(1.-foot);
+            EMISSION += vec3(.029,.052,.076)*rim_light*(.63+.7*spots.b);
         }
         if (family == 3 && axis.x > .98 && abs(lateral-2.925)<.006) {
             // The landing blocks the high part of the window on the lower wall.

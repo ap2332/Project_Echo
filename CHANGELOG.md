@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.20 — Water stains and scuffs
+
+* Move the water stains to the west joint and the low scuffs to the east.
+* Add a narrow reflection on the rails that face the window.
+* See the [matched recordings and frame times](reports/wall_wear.md).
+
 ## 1.4.19 — Stair walls and rails
 
 * Add damp patches and exposed plaster below the landing.

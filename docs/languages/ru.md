@@ -1,10 +1,12 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.4.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.19)
+[English](../../README.md) · [Русский](./ru.md) · [v1.4.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.20)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-linux-x86_64.zip)
 
 Если звук в Linux с PulseAudio прерывается, попробуйте `PULSE_LATENCY_MSEC=160 sh Play.sh`. Возможна задержка звука. [Результаты](../../reports/linux148/trials/README.md)
+
+[▶ Подтёки и потёртости · 1.4.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.20/screenshots/WallWearComparison.mp4)
 
 [▶ Стены и перила лестницы · 1.4.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.19/screenshots/EnamelComparison.mp4)
 

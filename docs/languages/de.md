@@ -1,10 +1,12 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.4.19](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.19)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.4.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.20)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.19-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-linux-x86_64.zip)
 
 Bei Tonaussetzern unter Linux mit PulseAudio testen Sie `PULSE_LATENCY_MSEC=160 sh Play.sh`. Der Ton kann sich verzögern. [Testergebnisse](../../reports/linux148/trials/README.md)
+
+[▶ Wasserflecken und Kratzer · 1.4.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.20/screenshots/WallWearComparison.mp4)
 
 [▶ Wände und Geländer im Treppenhaus · 1.4.19 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.19/screenshots/EnamelComparison.mp4)
 
