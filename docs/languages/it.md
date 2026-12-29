@@ -1,10 +1,12 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
+[English](../../README.md) · [Italiano](./it.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
 
 Se l’audio si interrompe su Linux con PulseAudio, prova `PULSE_LATENCY_MSEC=160 sh Play.sh`. L’audio può arrivare in ritardo. [Risultati](../../reports/linux148/trials/README.md)
+
+[▶ Infiltrazioni e luce radente alla finestra nord · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 
 [▶ Cavità ed efflorescenze sulla scala nord · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 

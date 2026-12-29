@@ -9,12 +9,12 @@ from plaster import compare
 from wall_scales import measure
 
 
-def surfaces(reference):
+def surfaces(reference, versions):
     rows = csv.writer(sys.stdout, lineterminator="\n")
     rows.writerow("source time_s x y mean_y p05 p95 r_b dx1 dy1 dx4 dy4 dx16 dy16 dx32 dy32".split())
     t = 753.833333
     rows.writerow(["reference", t, 758, 235, *measure(reference, t, 758, 235)])
-    for version in ("149", "1410"):
+    for version in versions:
         for frame in range(11, 16):
             t = frame / 30
             for x, y in ((324, 159), (548, 159), (772, 159)):
@@ -27,8 +27,14 @@ def surfaces(reference):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--reference", help="Path to the private reference video")
+    parser.add_argument("--pair", nargs=2, default=["149", "1410"],
+                        help="Two recording IDs in chronological order")
     args = parser.parse_args()
+    pair = tuple(args.pair)
+    names = {("149", "1410"): "mineral", ("1410", "1411"): "seepage"}
+    if pair not in names:
+        parser.error("No registered measurement set for this pair")
     if args.reference:
-        surfaces(args.reference)
+        surfaces(args.reference, pair)
     else:
-        compare("reports/mineral_regions.csv", ("149", "1410"))
+        compare(f"reports/{names[pair]}_regions.csv", pair)

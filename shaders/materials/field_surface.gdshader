@@ -71,6 +71,7 @@ void fragment() {
     float ao = orm.r;
     float coat = 0.;
     float coat_height = 0.;
+    bool stair_plaster = false;
 
     if (family == 1 || family == 2) {
         // Drainage field stores hydrography, oil and wheel marks, and fracture traces.
@@ -538,24 +539,37 @@ void fragment() {
                 // the isotropic red channel for breaks across those runs.
                 float bed = texture(weather,uv*.207+world.x*.41).r;
                 float pores = texture(weather,uv*1.43+.027*salt.rb).r;
+                // Water follows the rear window reveal and one ceiling joint.
+                // Short runs widen where they meet porous patches. Leave a
+                // dry span between the joint and the far side of the stair.
+                stair_plaster = true;
+                float vertical = smoothstep(.82,2.96,level+.52*(bed-.46));
+                float drift = .54*(bed-.46)+.21*(salt.r-.46);
+                float joint = abs(depth-(world.x < -23. ? 3.62 : 2.67)+drift);
+                float run = 1.-smoothstep(.08,.43+.68*vertical,joint);
+                float jamb = 1.-smoothstep(.18,1.46,depth+drift);
+                float source = max(max(jamb,run*vertical),.74*smoothstep(2.49,3.07,level+drift));
+                float field = smoothstep(.09,.68,source+.78*(bed-.46));
                 float moisture = .42*salt.r+.31*bed+.27*pores;
-                float wet = smoothstep(.412,.556,moisture)*seam;
+                float wet = smoothstep(.413,.556,moisture)*seam*(.15+.85*field);
                 float contour = moisture+.11*(chips.b-.48)+.073*(powder.r-.46);
                 float ridge = 1.-smoothstep(.003,.034,abs(contour-.522));
-                float crust = ridge*smoothstep(.32,.56,pores)*seam;
+                float crust = ridge*smoothstep(.32,.56,pores)*seam*(.21+.79*field);
                 float shade = smoothstep(2.23,3.13,level+.24*(bed-.46))*seam;
                 float upper = smoothstep(1.17,1.39,level+.12*(salt.r-.46))*seam;
-                // Leave the enamel intact. Vary exposed cement from coarse
-                // aggregate to a thin, pale edge left by evaporating water.
-                float pit = smoothstep(.526,.585,contour);
+                float pit = smoothstep(.526,.585,contour)*(.18+.82*field);
                 float grain = smoothstep(.30,.62,.69*pores+.31*powder.r);
-                paint *= (1.-.49*shade)*(1.-.56*wet);
-                paint *= mix(vec3(1.),vec3(.59,.69,.76)*(.51+.84*grain),upper);
+                float aggregate = texture(weather,uv*3.47+.026*powder.rb).r;
+                float grit_light = smoothstep(.30,.61,aggregate);
+                paint *= (1.-.49*shade)*(1.-.59*wet);
+                paint *= mix(vec3(1.),vec3(.54,.63,.71)*(.69+.37*grain+.39*(grit_light-.5)),upper);
                 paint *= 1.-.61*pit*upper;
                 paint = mix(paint,vec3(.34,.32,.279)*(.46+chips.r),.67*crust);
-                gloss = mix(mix(gloss,.51,wet),.96,crust);
+                gloss = mix(mix(gloss,.44,wet),.96,crust);
                 normal_weight += .37*wet+.46*crust+.42*pit*upper;
                 ao *= 1.-.24*wet-.22*pit*upper;
+                // Height in metres, filtered with the material mip chain.
+                coat_height = upper*(.0036*crust-.0054*pit+.0024*(grit_light-.5));
                 // Broad sky return between the sill and lintel. Leave the
                 // upper corner dark and vary the response across wet plaster.
                 float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))
@@ -616,7 +630,7 @@ void fragment() {
         vec2 fine=texture(normal_map,p*5.17 + age.r*.05).xy-.5;
         detail_normal.xy += fine*.34*(1.-smoothstep(2.,7.,length(VERTEX)));
     }
-    if (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01) {
+    if (stair_plaster || (family == 4 && axis.z > .95 && abs(world.z - 10.8815) < .01)) {
         // Screen derivatives yield a view-space slope in metres per metre.
         vec3 dx_view = dFdx(VERTEX);
         vec3 dy_view = dFdy(VERTEX);
@@ -632,6 +646,10 @@ void fragment() {
         vec3 tilt_world = mat3(INV_VIEW_MATRIX) * tilt;
         float side = mod(world.x-2.,14.) < 7. ? 1. : -1.;
         float rake = -dot(tilt_world.xy, vec2(.74*side,.65));
+        // On the upper stair, grazing light arrives from the north ribbon.
+        if (stair_plaster) {
+            rake = dot(tilt_world.zy,vec2(.91,-.36));
+        }
         EMISSION *= 1.+clamp(1.24*rake,-.63,.76);
     }
     NORMAL_MAP = detail_normal;

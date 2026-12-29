@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.11 — North window seepage
+
+* Concentrate damp patches near the north window and ceiling joint.
+* Use surface height to shade pits and salt deposits.
+* See the [matched recordings and frame times](reports/seepage.md).
+
 ## 1.4.10 — Damp plaster
 
 * Reduce the brightness of the upper plaster near the north window.

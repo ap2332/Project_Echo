@@ -1,10 +1,12 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
 
 Linux पर PulseAudio में आवाज़ कटे तो `PULSE_LATENCY_MSEC=160 sh Play.sh` चलाकर देखें। आवाज़ में देरी हो सकती है। [परीक्षण के परिणाम](../../reports/linux148/trials/README.md)
+
+[▶ उत्तरी खिड़की के पास सीलन और तिरछी रोशनी · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 
 [▶ उत्तरी सीढ़ी के प्लास्टर पर छोटे गड्ढे और नमक की परत · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 

@@ -1,10 +1,12 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
+[English](../../README.md) · [Português](./pt.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
 
 Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.sh`. O som pode atrasar. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Umidade e luz rasante na janela norte · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 
 [▶ Poros e eflorescências na escada norte · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 

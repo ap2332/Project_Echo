@@ -1,10 +1,12 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出现断音，可尝试 `PULSE_LATENCY_MSEC=160 sh Play.sh`。这可能增加声音延迟。 [测试结果](../../reports/linux148/trials/README.md)
+
+[▶ 北窗渗水与灰泥反光 · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 
 [▶ 北侧楼梯的灰泥蚀坑与泛碱 · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 
