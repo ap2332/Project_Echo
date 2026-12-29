@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.9 — Upper stair wall
+
+* Add damp areas and rough mineral deposits to the plaster.
+* Add cool reflected light near the window. Reduce light near the ceiling.
+* See the [matched recordings and frame times](reports/plaster.md).
+
 ## 1.4.8 — North landing
 
 * Add a chipped cement edge and local rust stains below the rail posts.

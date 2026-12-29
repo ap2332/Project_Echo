@@ -1,10 +1,12 @@
 # PROJECT ECHO · Le terminal après la pluie
 
-[English](../../README.md) · [Français](./fr.md) · [v1.4.8](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.8)
+[English](../../README.md) · [Français](./fr.md) · [v1.4.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.9)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-linux-x86_64.zip)
 
 Si le son se coupe sous Linux avec PulseAudio, essayez `PULSE_LATENCY_MSEC=160 sh Play.sh`. Le son peut être décalé. [Résultats](../../reports/linux148/trials/README.md)
+
+[▶ Enduit humide et lumière froide dans l’escalier nord · 1.4.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.9/screenshots/PlasterComparison.mp4)
 
 [▶ Bord du palier et ombres sur le mur · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 

@@ -527,6 +527,30 @@ void fragment() {
             gloss = mix(gloss,.92,flake);
             normal_weight += .48*lip+.34*core;
             ao *= 1.-.43*core;
+            // Upper plaster opposite the north glazing. A damp substrate
+            // darkens around crusts of mineral salts. Anchor both to the wall.
+            if (world.y > 3.4) {
+                vec2 patch_uv = uv * vec2(.63,.88) + .19*grit.br + .04*powder.rg;
+                vec3 salt = texture(weather,patch_uv + world.x*.37).rgb;
+                vec3 chips = texture(weather,uv*6.3 + salt.gb*.081).rgb;
+                float seam = smoothstep(.02,.24,level)*smoothstep(2.94,3.45,-world.z);
+                float moisture = .53*salt.r + .27*grit.b + .20*powder.g;
+                float wet = smoothstep(.46,.66,moisture)*seam;
+                float ridge = 1.-smoothstep(.008,.064,abs(moisture+.15*(chips.b-.5)-.562));
+                float crust = ridge*smoothstep(.38,.65,.58*chips.r+.42*powder.b)*seam;
+                float shade = smoothstep(2.23,3.13,level+.24*(salt.g-.5))*seam;
+                paint *= (1.-.49*shade)*(1.-.51*wet);
+                paint = mix(paint,vec3(.53,.49,.405)*(.54+chips.g),.66*crust);
+                gloss = mix(mix(gloss,.51,wet),.96,crust);
+                normal_weight += .37*wet+.46*crust;
+                ao *= 1.-.28*wet;
+                // Broad sky return between the sill and lintel. Leave the
+                // upper corner dark and vary the response across wet plaster.
+                float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))
+                               *(1.-smoothstep(2.19,2.98,level+.13*depth));
+                EMISSION += paint*ao*vec3(.085,.31,.63)*aperture*reach
+                          *seam*(.53+.67*salt.b+.48*crust);
+            }
             EMISSION += paint*ao*(vec3(.009,.014,.021)+vec3(.16,.265,.395)*sky*reach)
                       * smoothstep(.02,.37,level)*smoothstep(2.9,3.6,-world.z);
         }
