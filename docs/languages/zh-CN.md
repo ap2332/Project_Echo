@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.5)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+
+[▶ 转身时的镜头倾斜与有声对比 · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 
 [▶ 楼梯间的受潮漆面与剥落边缘 · 1.4.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.5/screenshots/PatinaComparison.mp4)
 

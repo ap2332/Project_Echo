@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.4.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.5)
+[English](../../README.md) · [日本語](./ja.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+
+[▶ 方向転換時のカメラの傾きと音声の比較 · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 
 [▶ 湿った塗装と漆喰の縁 · 1.4.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.5/screenshots/PatinaComparison.mp4)
 

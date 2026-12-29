@@ -10,6 +10,7 @@ var profile: Profile
 var shot_rotation := Vector3.ZERO
 var _bank := 0.0
 var _bank_speed := 0.0
+var _shoulder := 0.0
 var _shot_rate := 1.0
 var shot_age := 1.0
 var shake := 0.55
@@ -66,6 +67,7 @@ func shot_impulse(side: float, strength: float) -> void:
 func reset(pitch: float) -> void:
 	_bank = 0.0
 	_bank_speed = 0.0
+	_shoulder = 0.0
 	shot_age = 1.0
 	shot_rotation = Vector3.ZERO
 	turn = Vector2.ZERO
@@ -128,6 +130,17 @@ func _advance_flex(change: Vector3, delta: float) -> Vector2:
 	return _flex.limit_length(.056)
 
 
+# A sustained pan loads the shoulder strap. Let the camera trail the
+# quicker bank on a reversal. Walking puts more weight on the mount.
+func _shoulder_roll(yaw_rate: float, weight: float, delta: float) -> float:
+	if shake <= 0.:
+		_shoulder = 0.
+		return 0.
+	var target := .078*tanh(yaw_rate*.82)*lerpf(.65,1.,clampf(weight,0.,1.))
+	_shoulder += (target-_shoulder)*(1.-exp(-5.4*delta))
+	return _shoulder
+
+
 func _integrate_bank(target: float, delta: float) -> float:
 	if shake <= 0.0:
 		_bank = 0.0
@@ -187,9 +200,12 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 	var base := Vector3.UP * height
 	var safe := _lens_clearance(base, shift)
 	position = base + shift * safe
-	var bank := _integrate_bank(look.x * .055 / maxf(delta, .001) - velocity_local.x * .023, delta)
+	var yaw_rate := look.x / maxf(delta, .001)
+	var bank := _integrate_bank(yaw_rate * .055 - velocity_local.x * .023, delta)
+	var shoulder := _shoulder_roll(yaw_rate, amplitude, delta)
+	bank = clampf(bank + shoulder, -.185, .185)
 	var rock := (0.024 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + bank + flex.y
-	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * .57 + flex.x
+	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * .57 + flex.x - .18*absf(shoulder)
 	rotation = Vector3(
 		pitch + (nod - 0.31 * turn.y) * scale,
 		(-turn.x * 0.36 + amplitude * sin(phase) * 0.0032) * scale,

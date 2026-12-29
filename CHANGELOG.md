@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.6 — Camera movement in a turn
+
+* Let the camera tilt briefly as the player changes direction.
+* Increase the tilt during a walk. Set Camera shake to zero to disable it.
+* See the [recordings, frame logs and sound levels](reports/shoulder.md).
+
 ## 1.4.5 — Paint and plaster
 
 * Vary the color and roughness of damp paint around the exposed concrete.

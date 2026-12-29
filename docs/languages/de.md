@@ -1,8 +1,10 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.4.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.5)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+
+[▶ Kameraneigung beim Drehen mit Ton · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 
 [▶ Feuchte Farbe und Putzkanten · 1.4.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.5/screenshots/PatinaComparison.mp4)
 

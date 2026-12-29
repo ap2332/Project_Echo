@@ -1,8 +1,10 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.5)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+
+[▶ Kemiringan kamera saat berbelok dengan suara · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 
 [▶ Cat lembap dan tepi plester · 1.4.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.5/screenshots/PatinaComparison.mp4)
 

@@ -1,13 +1,18 @@
 """Compare the two 30 fps movement logs. Run from the project root."""
+import argparse
 import numpy as np
 
-old, new = [np.loadtxt('reports/carry_' + key + '.csv', skiprows=1, delimiter=',')
-            for key in ('before', 'after')]
+parser = argparse.ArgumentParser()
+parser.add_argument("--shoulder", action="store_true", help="Compare the 1.4.1 and 1.4.6 captures")
+shoulder = parser.parse_args().shoulder
+files = ('carry_after', 'shoulder_after') if shoulder else ('carry_before', 'carry_after')
+labels = ('1.4.1', '1.4.6') if shoulder else ('1.4.0', '1.4.1')
+old, new = [np.loadtxt('reports/' + key + '.csv', skiprows=1, delimiter=',') for key in files]
 if old.shape != (300, 12) or new.shape != old.shape:
     raise ValueError('Expected two full recordings')
 if not np.array_equal(old[:, :6], new[:, :6]):
     raise ValueError('Different movement or input')
-for label, log in [('1.4.0', old), ('1.4.1', new)]:
+for label, log in zip(labels, (old, new)):
     print(label, 'wall time p50, p95, max', np.percentile(log[1:, -1], [50, 95, 100]))
     for view in np.split(log, 2):
         if view[-1, 10] != 1:
