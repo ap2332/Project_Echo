@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.14 — Light on the stair wall
+
+* Remove the extra shadow from the missing coat of plaster.
+* Keep the grain visible in exposed mortar. Add warm reflected light to the raised areas.
+* See the [matched recordings and frame times](reports/lime.md).
+
 ## 1.4.13 — Exposed mortar
 
 * Show exposed mortar below a damp joint on the north stair.

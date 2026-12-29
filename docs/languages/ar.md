@@ -1,10 +1,12 @@
 # PROJECT ECHO · محطة الشحن بعد المطر
 
-[English](../../README.md) · [العربية](./ar.md) · [v1.4.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.13)
+[English](../../README.md) · [العربية](./ar.md) · [v1.4.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.14)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.13-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-linux-x86_64.zip)
 
 إذا انقطع الصوت في لينكس مع PulseAudio، جرّب `PULSE_LATENCY_MSEC=160 sh Play.sh`. قد يتأخر الصوت. [نتائج الاختبار](../../reports/linux148/trials/README.md)
+
+[▶ الضوء المنعكس على جدار الدرج · 1.4.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.14/screenshots/LimeComparison.mp4)
 
 [▶ تقشّر الجص · 1.4.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.13/screenshots/MortarComparison.mp4)
 

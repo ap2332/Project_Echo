@@ -591,23 +591,32 @@ void fragment() {
                 float rim = smoothstep(.04,.16,loss)*(1.-smoothstep(.16,.26,loss))*upper;
                 float pocket = smoothstep(.48,.68,loss+.72*(aggregate-.46))*breach;
                 // Sheltered paint retains a smoother finish.
-                facet *= resolve*(.31+.69*smoothstep(.32,.57,bed+.22*field));
+                facet *= resolve*(.64+.36*smoothstep(.32,.57,bed+.22*field));
                 paint *= 1.+1.04*facet;
                 gloss = mix(mix(gloss+.26*facet,.44,wet),.96,crust);
                 normal_weight += .37*wet+.46*crust+.42*pit*upper;
-                ao *= 1.-.24*wet-.22*pit*upper;
+                // Do not carry occlusion from the missing top coat into the base.
+                ao *= 1.-(.24*wet+.22*pit*upper)*(1.-breach);
                 // Height in metres, filtered with the material mip chain.
                 coat_height = upper*(.0036*crust-.0054*pit+.0024*(grit_light-.5))+.0042*facet;
-                vec3 mortar = vec3(.205,.176,.153)*(.53+.83*chips.r+.31*grit_light);
+                // Dry lime collects on exposed ridges. The deeper cavities keep
+                // their cool grey colour. Carry grain through the colour mix.
+                float lime = smoothstep(.26,.68,pores+.27*(bed-.46)+.19*rim);
+                vec3 mortar = mix(vec3(.255,.234,.207),vec3(.49,.34,.202),
+                                  lime*(1.-.81*pocket));
+                mortar *= (.57+.61*chips.r+.27*grit_light)*(1.+1.1*facet);
                 paint = mix(paint,mortar,breach);
-                paint *= (1.+.62*rim)*(1.-.51*pocket);
-                gloss = mix(gloss,.91-.22*wet,breach);
-                ao *= 1.-.32*pocket-.16*breach;
+                paint *= (1.+.62*rim)*(1.-.33*pocket);
+                gloss = mix(gloss,.86-.22*wet+.14*facet,breach);
+                ao *= 1.-.23*pocket-.055*breach;
                 coat_height += .003*rim-.009*breach-.005*pocket;
                 // Broad sky return between the sill and lintel. Leave the
                 // upper corner dark and vary the response across wet plaster.
                 float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))
                                *(1.-smoothstep(2.19,2.98,level+.13*depth));
+                // Local diffuse return from the sunlit landing.
+                float fill = breach*aperture*reach*(1.-.87*pocket)*(.36+.64*lime);
+                EMISSION += paint*ao*vec3(.24,.104,.028)*fill;
                 EMISSION += paint*ao*vec3(.038,.235,.61)*aperture*reach
                           *seam*(.48+.64*salt.b+.48*crust);
             }

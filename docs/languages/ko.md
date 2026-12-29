@@ -1,10 +1,12 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.4.13](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.13)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.14)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.13-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.13-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-linux-x86_64.zip)
 
 Linux의 PulseAudio에서 소리가 끊기면 `PULSE_LATENCY_MSEC=160 sh Play.sh` 명령을 사용해 보세요. 소리가 지연될 수 있습니다. [테스트 결과](../../reports/linux148/trials/README.md)
+
+[▶ 계단실 벽의 반사광 · 1.4.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.14/screenshots/LimeComparison.mp4)
 
 [▶ 벗겨진 회벽 · 1.4.13 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.13/screenshots/MortarComparison.mp4)
 
