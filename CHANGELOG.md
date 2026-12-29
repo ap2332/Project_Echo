@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.13 — Exposed mortar
+
+* Show exposed mortar below a damp joint on the north stair.
+* Reduce surface grain on sheltered areas.
+* See the [matched recordings and frame times](reports/mortar.md).
+
 ## 1.4.12 — Dry plaster
 
 * Add fine grains to the upper plaster on the north stair.

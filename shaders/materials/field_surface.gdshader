@@ -578,13 +578,32 @@ void fragment() {
                 // Suppress subpixel facets at distance. Preserve the large
                 // moisture pattern when the small grains disappear.
                 float resolve = 1.-smoothstep(.009,.029,max(length(dFdx(uv)),length(dFdy(uv))));
-                facet *= resolve;
+                // Spalling spreads sideways below the leaking joint. Larger
+                // islands bridge the run. Smaller losses expose the backing.
+                vec2 span = vec2(depth-(world.x < -23. ? 3.62 : 2.67),level-1.96);
+                span.y += .13*span.x + .26*(bed-.46);
+                vec2 offset = span + vec2(.42*(salt.r-.46),.28*(pores-.46));
+                float slab = max(abs(offset.x)*.79,abs(offset.y)*2.38);
+                float tail = length((offset-vec2(1.05,-.32))*vec2(1.39,4.76));
+                float loss = 1.-min(slab,tail)+1.31*(bed-.46)+.64*(pores-.46)
+                             +.31*(chips.r-.46)+.16*(stone-binder);
+                float breach = smoothstep(.18,.27,loss)*upper;
+                float rim = smoothstep(.04,.16,loss)*(1.-smoothstep(.16,.26,loss))*upper;
+                float pocket = smoothstep(.48,.68,loss+.72*(aggregate-.46))*breach;
+                // Sheltered paint retains a smoother finish.
+                facet *= resolve*(.31+.69*smoothstep(.32,.57,bed+.22*field));
                 paint *= 1.+1.04*facet;
                 gloss = mix(mix(gloss+.26*facet,.44,wet),.96,crust);
                 normal_weight += .37*wet+.46*crust+.42*pit*upper;
                 ao *= 1.-.24*wet-.22*pit*upper;
                 // Height in metres, filtered with the material mip chain.
                 coat_height = upper*(.0036*crust-.0054*pit+.0024*(grit_light-.5))+.0042*facet;
+                vec3 mortar = vec3(.205,.176,.153)*(.53+.83*chips.r+.31*grit_light);
+                paint = mix(paint,mortar,breach);
+                paint *= (1.+.62*rim)*(1.-.51*pocket);
+                gloss = mix(gloss,.91-.22*wet,breach);
+                ao *= 1.-.32*pocket-.16*breach;
+                coat_height += .003*rim-.009*breach-.005*pocket;
                 // Broad sky return between the sill and lintel. Leave the
                 // upper corner dark and vary the response across wet plaster.
                 float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))
