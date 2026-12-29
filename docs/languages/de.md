@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Bei Tonaussetzern unter Linux mit PulseAudio testen Sie `PULSE_LATENCY_MSEC=160 sh Play.sh`. Der Ton kann sich verzögern. [Testergebnisse](../../reports/linux148/trials/README.md)
+
 [▶ Podestkante und Wandschatten · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Abnutzung der Stufen beim Abstieg auf der Nordtreppe · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

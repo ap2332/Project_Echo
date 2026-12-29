@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
 [▶ Borde del rellano y sombras en la pared · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Desgaste de los peldaños al bajar la escalera norte · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

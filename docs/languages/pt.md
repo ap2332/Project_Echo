@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.sh`. O som pode atrasar. [Resultados](../../reports/linux148/trials/README.md)
+
 [▶ Borda do patamar e sombras na parede · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Desgaste dos degraus na descida da escada norte · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

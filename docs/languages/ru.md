@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Если звук в Linux с PulseAudio прерывается, попробуйте `PULSE_LATENCY_MSEC=160 sh Play.sh`. Возможна задержка звука. [Результаты](../../reports/linux148/trials/README.md)
+
 [▶ Край лестничной площадки и тени на стене · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Износ ступеней при спуске по северной лестнице · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Si le son se coupe sous Linux avec PulseAudio, essayez `PULSE_LATENCY_MSEC=160 sh Play.sh`. Le son peut être décalé. [Résultats](../../reports/linux148/trials/README.md)
+
 [▶ Bord du palier et ombres sur le mur · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Usure des marches dans la descente de l’escalier nord · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

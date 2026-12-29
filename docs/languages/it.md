@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Se l’audio si interrompe su Linux con PulseAudio, prova `PULSE_LATENCY_MSEC=160 sh Play.sh`. L’audio può arrivare in ritardo. [Risultati](../../reports/linux148/trials/README.md)
+
 [▶ Bordo del pianerottolo e ombre sulla parete · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Usura dei gradini scendendo la scala nord · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Linux의 PulseAudio에서 소리가 끊기면 `PULSE_LATENCY_MSEC=160 sh Play.sh` 명령을 사용해 보세요. 소리가 지연될 수 있습니다. [테스트 결과](../../reports/linux148/trials/README.md)
+
 [▶ 계단참 가장자리와 벽 그림자 · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ 북쪽 계단을 내려가며 본 디딤판 마모 · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

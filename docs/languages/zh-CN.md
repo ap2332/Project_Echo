@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Linux 的 PulseAudio 若出现断音，可尝试 `PULSE_LATENCY_MSEC=160 sh Play.sh`。这可能增加声音延迟。 [测试结果](../../reports/linux148/trials/README.md)
+
 [▶ 北侧平台边缘与墙面阴影 · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ 从北侧平台下楼，查看踏步磨损 · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)

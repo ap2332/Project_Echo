@@ -31,3 +31,5 @@ Run the commands from the project root with FFmpeg, Python and NumPy. The first 
 python3 tools/testing/desktop_capture.py
 python3 tools/testing/desktop_capture.py reports/linux148/control.mp4 /tmp/echo-control
 ```
+
+[Compare four launcher settings and inspect X11 update times](trials/README.md)

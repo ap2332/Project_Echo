@@ -273,6 +273,8 @@ Press **G** to inspect the fictional EC-7 prop. Look for the new sight ring and 
 
 Use a Vulkan graphics device for Forward+. The first start can take time while the driver compiles shaders. You can play offline.
 
+If sound stops briefly on Linux with PulseAudio, try `PULSE_LATENCY_MSEC=160 sh Play.sh`. This can delay sound. Run `sh Play.sh` to use the default again. [Linux test results](reports/linux148/trials/README.md)
+
 ## Controls
 
 | Input | Action |

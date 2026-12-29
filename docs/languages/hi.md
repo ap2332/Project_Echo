@@ -4,6 +4,8 @@
 
 [Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
 
+Linux पर PulseAudio में आवाज़ कटे तो `PULSE_LATENCY_MSEC=160 sh Play.sh` चलाकर देखें। आवाज़ में देरी हो सकती है। [परीक्षण के परिणाम](../../reports/linux148/trials/README.md)
+
 [▶ सीढ़ी के चबूतरे का किनारा और दीवार पर छाया · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ उत्तरी सीढ़ी से उतरते समय पायदानों की घिसावट · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)
