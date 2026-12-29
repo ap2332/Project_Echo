@@ -22,6 +22,10 @@ func run() -> void:
 	cam.fov = 75.
 	game.site.get_node("Weather/Overcast").camera_attributes.exposure_multiplier = 1.20786
 	var inputs := OS.get_cmdline_user_args()
+	if "--landing" in inputs:
+		cam.global_position = Vector3(-23.05615,4.1004,-7.54986)
+		cam.rotation_degrees = Vector3(-26.26635,-174.0354,-1.19351)
+		game.site.get_node("Weather/Overcast").camera_attributes.exposure_multiplier = 1.37872
 	var flakes: MeshInstance3D = game.site.get_node_or_null("LoosePlaster")
 	var mesh_test := inputs[0] == "--flakes"
 	var materials: Array[ShaderMaterial] = []

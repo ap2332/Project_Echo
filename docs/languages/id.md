@@ -1,10 +1,12 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.20)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.21)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-linux-x86_64.zip)
 
 Jika suara terputus di Linux dengan PulseAudio, coba `PULSE_LATENCY_MSEC=160 sh Play.sh`. Suara mungkin tertunda. [Hasil pengujian](../../reports/linux148/trials/README.md)
+
+[▶ Cahaya pada pegangan tangga · 1.4.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.21/screenshots/RailReturnComparison.mp4)
 
 [▶ Noda air dan goresan · 1.4.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.20/screenshots/WallWearComparison.mp4)
 

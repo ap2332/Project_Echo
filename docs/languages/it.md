@@ -1,10 +1,12 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.4.20](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.20)
+[English](../../README.md) · [Italiano](./it.md) · [v1.4.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.21)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.20-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-linux-x86_64.zip)
 
 Se l’audio si interrompe su Linux con PulseAudio, prova `PULSE_LATENCY_MSEC=160 sh Play.sh`. L’audio può arrivare in ritardo. [Risultati](../../reports/linux148/trials/README.md)
+
+[▶ Luce sulla ringhiera · 1.4.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.21/screenshots/RailReturnComparison.mp4)
 
 [▶ Macchie d’acqua e graffi · 1.4.20 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.20/screenshots/WallWearComparison.mp4)
 

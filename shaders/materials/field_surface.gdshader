@@ -533,7 +533,8 @@ void fragment() {
     // Main stair in architecture.py. The north ribbon admits diffuse sky.
     // Limit the return to the interior faces and fade under the upper slab.
     float lateral = abs(world.x+23.);
-    if (world.z < -2.9 && world.z > -10.88 && lateral < 3. && world.y < 6.56) {
+    if ((family == 3 || family == 6 || family == 7) &&
+            world.z < -2.9 && world.z > -10.88 && lateral < 3. && world.y < 6.56) {
         float depth = world.z+11.;
         float reach = 1./(1.+.13*depth*depth);
         float rise = clamp((-world.z-3.)*(3.4/6.),0.,3.4);
@@ -560,9 +561,12 @@ void fragment() {
             ao *= 1.-.31*foot;
             // Glancing return on the window-facing arc, away from the feet.
             vec3 outward = mat3(INV_VIEW_MATRIX)*NORMAL;
-            float facing = max(dot(outward,normalize(vec3(.51,.28,-1.))),0.);
-            float rim_light = facing*facing*reach*(1.-.82*rust)*(1.-foot);
-            EMISSION += vec3(.029,.052,.076)*rim_light*(.63+.7*spots.b);
+            vec3 to_window = vec3((world.x+23.)*-.32,.48,-1.);
+            float facing = max(dot(outward,normalize(to_window)),0.);
+            // A broad window can reach both sides of the opening. Keep
+            // the rust and the shoe at the bottom of each post in shade.
+            float rim_light = facing*sqrt(reach)*(1.-.82*rust)*(1.-foot);
+            EMISSION += vec3(.042,.069,.094)*rim_light*(.63+.7*spots.b);
         }
         if (family == 3 && axis.x > .98 && abs(lateral-2.925)<.006) {
             // The landing blocks the high part of the window on the lower wall.
@@ -578,20 +582,20 @@ void fragment() {
             float level = mod(world.y,3.4);
             float sky = reach*smoothstep(.0,1.58,level)*(1.-smoothstep(2.5,3.2,level));
             vec2 uv = world.zy;
-            vec3 powder = texture(weather,uv*2.85+.066*grit.gb).rgb;
-            float edge = 1.-smoothstep(.0,.42,abs(level-1.15+.32*(age.b-.5)));
-            float patch = .42*age.g+.28*grit.r+.30*powder.b+.15*edge;
-            float flake = smoothstep(.639,.675,patch);
-            float lip = smoothstep(.615,.642,patch)*(1.-flake);
-            float core = smoothstep(.715,.763,patch);
-            paint = mix(paint,vec3(.39,.335,.262)*(.58+powder.g),flake);
-            paint *= 1.+.42*lip-.66*core;
-            gloss = mix(gloss,.92,flake);
-            normal_weight += .48*lip+.34*core;
-            ao *= 1.-.43*core;
-            // Upper plaster opposite the north glazing. A damp substrate
-            // darkens around crusts of mineral salts. Anchor both to the wall.
+            // Below the landing the leak and abrasion mask already
+            // supplies the damaged paint. Sample the mineral coat only above it.
             if (world.y > 3.4) {
+                vec3 powder = texture(weather,uv*2.85+.066*grit.gb).rgb;
+                float edge = 1.-smoothstep(.0,.42,abs(level-1.15+.32*(age.b-.5)));
+                float patch = .42*age.g+.28*grit.r+.30*powder.b+.15*edge;
+                float flake = smoothstep(.639,.675,patch);
+                float lip = smoothstep(.615,.642,patch)*(1.-flake);
+                float core = smoothstep(.715,.763,patch);
+                paint = mix(paint,vec3(.39,.335,.262)*(.58+powder.g),flake);
+                paint *= 1.+.42*lip-.66*core;
+                gloss = mix(gloss,.92,flake);
+                normal_weight += .48*lip+.34*core;
+                ao *= 1.-.43*core;
                 vec2 patch_uv = uv * vec2(.63,.88) + .19*grit.br + .04*powder.rg;
                 vec3 salt = texture(weather,patch_uv + world.x*.37).rgb;
                 vec3 chips = texture(weather,uv*6.3 + salt.gb*.081).rgb;

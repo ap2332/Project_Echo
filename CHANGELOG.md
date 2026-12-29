@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.21 — Light on the rails
+
+* Apply the plaster texture only above the landing.
+* Adjust the light on each rail to account for its position near the window.
+* See the [matched recordings and frame times](reports/rail_return.md).
+
 ## 1.4.20 — Water stains and scuffs
 
 * Move the water stains to the west joint and the low scuffs to the east.
