@@ -561,15 +561,30 @@ void fragment() {
                 float grain = smoothstep(.30,.62,.69*pores+.31*powder.r);
                 float aggregate = texture(weather,uv*3.47+.026*powder.rb).r;
                 float grit_light = smoothstep(.30,.61,aggregate);
+                // Exposed aggregate is independent of the leak mask. Rotate
+                // its coordinates so the pattern does not follow runoff.
+                vec2 stone_uv = mat2(vec2(.8,.6),vec2(-.6,.8))*uv*1.09
+                              + .036*salt.rb + world.x*.17;
+                float stone = texture(weather,stone_uv).r;
+                float binder = texture(weather,stone_uv,2.4).r;
+                float fragments = smoothstep(-.098,.101,stone-binder+.16*(aggregate-.46));
+                float exposure = smoothstep(.27,.65,bed+.29*(pores-.46));
+                float relief_mask = upper*(.59+.41*exposure);
+                float facet = (fragments-.5)*relief_mask;
                 paint *= (1.-.49*shade)*(1.-.59*wet);
                 paint *= mix(vec3(1.),vec3(.54,.63,.71)*(.69+.37*grain+.39*(grit_light-.5)),upper);
                 paint *= 1.-.61*pit*upper;
                 paint = mix(paint,vec3(.34,.32,.279)*(.46+chips.r),.67*crust);
-                gloss = mix(mix(gloss,.44,wet),.96,crust);
+                // Suppress subpixel facets at distance. Preserve the large
+                // moisture pattern when the small grains disappear.
+                float resolve = 1.-smoothstep(.009,.029,max(length(dFdx(uv)),length(dFdy(uv))));
+                facet *= resolve;
+                paint *= 1.+1.04*facet;
+                gloss = mix(mix(gloss+.26*facet,.44,wet),.96,crust);
                 normal_weight += .37*wet+.46*crust+.42*pit*upper;
                 ao *= 1.-.24*wet-.22*pit*upper;
                 // Height in metres, filtered with the material mip chain.
-                coat_height = upper*(.0036*crust-.0054*pit+.0024*(grit_light-.5));
+                coat_height = upper*(.0036*crust-.0054*pit+.0024*(grit_light-.5))+.0042*facet;
                 // Broad sky return between the sill and lintel. Leave the
                 // upper corner dark and vary the response across wet plaster.
                 float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))

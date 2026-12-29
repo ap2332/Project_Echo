@@ -1,10 +1,12 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-linux-x86_64.zip)
 
 Linux पर PulseAudio में आवाज़ कटे तो `PULSE_LATENCY_MSEC=160 sh Play.sh` चलाकर देखें। आवाज़ में देरी हो सकती है। [परीक्षण के परिणाम](../../reports/linux148/trials/README.md)
+
+[▶ सूखे प्लास्टर के दाने · 1.4.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.12/screenshots/AggregateComparison.mp4)
 
 [▶ उत्तरी खिड़की के पास सीलन और तिरछी रोशनी · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 

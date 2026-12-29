@@ -1,10 +1,12 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.4.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-linux-x86_64.zip)
 
 Bei Tonaussetzern unter Linux mit PulseAudio testen Sie `PULSE_LATENCY_MSEC=160 sh Play.sh`. Der Ton kann sich verzögern. [Testergebnisse](../../reports/linux148/trials/README.md)
+
+[▶ Körnung im trockenen Putz · 1.4.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.12/screenshots/AggregateComparison.mp4)
 
 [▶ Wasserflecken und Streiflicht am Nordfenster · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 

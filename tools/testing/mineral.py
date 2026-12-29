@@ -31,7 +31,8 @@ if __name__ == "__main__":
                         help="Two recording IDs in chronological order")
     args = parser.parse_args()
     pair = tuple(args.pair)
-    names = {("149", "1410"): "mineral", ("1410", "1411"): "seepage"}
+    names = {("149", "1410"): "mineral", ("1410", "1411"): "seepage",
+             ("1411", "1412"): "aggregate"}
     if pair not in names:
         parser.error("No registered measurement set for this pair")
     if args.reference:

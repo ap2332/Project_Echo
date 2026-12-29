@@ -1,10 +1,12 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
+[English](../../README.md) · [Español](./es.md) · [v1.4.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Grano del yeso seco · 1.4.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.12/screenshots/AggregateComparison.mp4)
 
 [▶ Humedad y luz rasante en la ventana norte · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 

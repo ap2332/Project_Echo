@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.12 — Dry plaster
+
+* Add fine grains to the upper plaster on the north stair.
+* Reduce the effect at a distance.
+* See the [matched recordings and frame times](reports/aggregate.md).
+
 ## 1.4.11 — North window seepage
 
 * Concentrate damp patches near the north window and ceiling joint.

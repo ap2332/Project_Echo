@@ -1,10 +1,12 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出現斷音，可試用 `PULSE_LATENCY_MSEC=160 sh Play.sh`。這可能增加聲音延遲。 [測試結果](../../reports/linux148/trials/README.md)
+
+[▶ 乾燥灰泥的骨材細節 · 1.4.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.12/screenshots/AggregateComparison.mp4)
 
 [▶ 北窗滲水與灰泥反光 · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 

@@ -1,10 +1,12 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.11](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.11)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.12](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.12)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.11-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.12-linux-x86_64.zip)
 
 Jika suara terputus di Linux dengan PulseAudio, coba `PULSE_LATENCY_MSEC=160 sh Play.sh`. Suara mungkin tertunda. [Hasil pengujian](../../reports/linux148/trials/README.md)
+
+[▶ Butiran plester kering · 1.4.12 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.12/screenshots/AggregateComparison.mp4)
 
 [▶ Rembesan air dan pantulan cahaya di jendela utara · 1.4.11 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.11/screenshots/SeepageComparison.mp4)
 
