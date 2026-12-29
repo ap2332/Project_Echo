@@ -1,10 +1,12 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.4.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.15)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
 
 Linux의 PulseAudio에서 소리가 끊기면 `PULSE_LATENCY_MSEC=160 sh Play.sh` 명령을 사용해 보세요. 소리가 지연될 수 있습니다. [테스트 결과](../../reports/linux148/trials/README.md)
+
+[▶ 계단 출구 배관 · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 
 [▶ 들뜬 회벽 가장자리 · 1.4.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.15/screenshots/FlakeComparison.mp4)
 

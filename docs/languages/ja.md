@@ -1,10 +1,12 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.4.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.15)
+[English](../../README.md) · [日本語](./ja.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
 
 Linux の PulseAudio で音が途切れる場合は `PULSE_LATENCY_MSEC=160 sh Play.sh`を試してください。音が遅れる場合があります。 [テスト結果](../../reports/linux148/trials/README.md)
+
+[▶ 階段出口の配管 · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 
 [▶ 浮き上がったしっくい · 1.4.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.15/screenshots/FlakeComparison.mp4)
 

@@ -1,10 +1,12 @@
 # PROJECT ECHO · Le terminal après la pluie
 
-[English](../../README.md) · [Français](./fr.md) · [v1.4.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.15)
+[English](../../README.md) · [Français](./fr.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
 
 Si le son se coupe sous Linux avec PulseAudio, essayez `PULSE_LATENCY_MSEC=160 sh Play.sh`. Le son peut être décalé. [Résultats](../../reports/linux148/trials/README.md)
+
+[▶ Conduits à la sortie de l’escalier · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 
 [▶ Bords d’enduit décollés · 1.4.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.15/screenshots/FlakeComparison.mp4)
 

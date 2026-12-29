@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.16 — Stair conduits
+
+* Add conduits, junction boxes and a cable above the stair exit.
+* Check clearance at the opening and measure local contrast.
+* See the [matched recordings and frame times](reports/conduit.md).
+
 ## 1.4.15 — Loose plaster
 
 * Add chipped plaster edges to the upper stair wall.
