@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.5 — Paint and plaster
+
+* Vary the color and roughness of damp paint around the exposed concrete.
+* Limit bright primer to sections that face the window.
+* See the [recordings and timing tests](reports/patina.md).
+
 ## 1.4.4 — Stair wall
 
 * Add raised edges and exposed concrete on three sections of the stair wall.

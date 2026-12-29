@@ -1,4 +1,5 @@
 """Measure the stair wall at the two stops. Run with NumPy and FFmpeg."""
+import argparse
 import csv
 from pathlib import Path
 import subprocess
@@ -7,11 +8,19 @@ import numpy as np
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--patina", action="store_true", help="Compare 1.4.4 and 1.4.5")
+    args = parser.parse_args()
+    versions = [("Stair", "1.4.3"), ("Chip", "1.4.4"), ("Patina", "1.4.5")]
+    pair = versions[1:] if args.patina else versions[:2]
     reference = None
-    with Path("reports/chip_regions.csv").open("w", newline="") as file:
+    with Path(f"reports/{pair[-1][0].lower()}_regions.csv").open("w", newline="") as file:
         out = csv.writer(file, lineterminator="\n")
-        out.writerow("version frame area gain mean_y p05_y p95_y mean_r_b gradient frame_delta".split())
-        for key, version in [("Stair", "1.4.3"), ("Chip", "1.4.4")]:
+        fields = "version frame area gain mean_y p05_y p95_y mean_r_b gradient frame_delta".split()
+        if args.patina:
+            fields.append("pct_y_gt_120")
+        out.writerow(fields)
+        for key, version in pair:
             log = np.loadtxt(f"reports/{key.lower()}_after.csv", delimiter=",", skiprows=1)
             if log.shape != (240, 10) or not np.array_equal(log[:, 0], np.arange(240)):
                 raise ValueError("Missing frames")
@@ -39,7 +48,10 @@ def main():
                         delta = round(float(np.abs(light-previous[name]).mean()), 5) if name in previous else ""
                         previous[name] = light
                         stats = [light.mean(), *np.percentile(light, [5, 95]), (r-b).mean(), edge]
-                        out.writerow([version, i, name, log[i, 7], *np.round(stats, 5), delta])
+                        row = [version, i, name, log[i, 7], *np.round(stats, 5), delta]
+                        if args.patina:
+                            row.append(round(float((light > 120).mean()) * 100, 5))
+                        out.writerow(row)
                 if decoder.stdout.read() or decoder.wait():
                     raise ValueError("Unexpected length or decoder error")
 

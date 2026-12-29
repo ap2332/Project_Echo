@@ -1,8 +1,10 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.4.4](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.4)
+[English](../../README.md) · [Português](./pt.md) · [v1.4.5](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.5)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.5-linux-x86_64.zip)
+
+[▶ Tinta úmida e bordas do reboco · 1.4.5 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.5/screenshots/PatinaComparison.mp4)
 
 [▶ Reboco solto na escada · 1.4.4 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.4/screenshots/ChipComparison.mp4)
 
