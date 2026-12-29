@@ -12,6 +12,7 @@ var _rng := RandomNumberGenerator.new()
 
 func fit(site: Node3D) -> void:
 	preload("res://scripts/rendering/mill.gd").new().fit(site)
+	preload("res://scripts/rendering/render_loss.gd").new().fit(site)
 	_rng.seed = 746151
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_cases.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -62,6 +63,17 @@ func fit(site: Node3D) -> void:
 	debris.visibility_range_end_margin = 3.0
 	debris.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF
 	site.add_child(debris)
+	# Keep the landing independent of the warehouse visibility range.
+	_mesh = SurfaceTool.new()
+	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
+	_landing_chips()
+	_mesh.set_material(material)
+	var chips := MeshInstance3D.new()
+	chips.name = "LandingChips"
+	chips.mesh = _mesh.commit()
+	chips.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+	chips.visibility_range_end = 18.
+	site.add_child(chips)
 
 
 func _quad(a: Vector3, b: Vector3, c: Vector3, d: Vector3, tint: Color) -> void:
@@ -291,3 +303,17 @@ func _spalls() -> void:
 				_mesh.set_color(tint.darkened(.35))
 				_mesh.add_vertex(b)
 				_mesh.add_vertex(c)
+
+
+# Plaster fragments below the damaged landing wall. The skirting runs along Z.
+func _landing_chips() -> void:
+	for i in 54:
+		var x := -20.19 - absf(_rng.randfn(.0,.32))
+		var z := _rng.randfn(-10.02,.42)
+		if z < -10.80 or z > -9.04 or x < -21.36:
+			continue
+		var radius := .008+.063*pow(_rng.randf(),3.)
+		var p := Vector3(x,3.408,z)
+		var tone := Color("c8bcac") if i%3 else Color("667875")
+		var frame := Transform3D(Basis(Vector3.UP,_rng.randf_range(-PI,PI)),p)
+		_strip(frame,radius*1.62,radius*_rng.randf_range(.45,1.18),radius*.17,tone.darkened(_rng.randf_range(.1,.48)))

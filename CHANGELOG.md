@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.4 — Stair wall
+
+* Add raised edges and exposed concrete on three sections of the stair wall.
+* Add fragments on the landing.
+* See the [recordings and measurements](reports/chip.md).
+
 ## 1.4.3 — North stair
 
 * Align dirt and light scatter with the four window panes.

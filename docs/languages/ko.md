@@ -1,8 +1,10 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.4.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.3)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.4](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.4)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-linux-x86_64.zip)
+
+[▶ 계단 벽의 벗겨진 회반죽과 잔해 · 1.4.4 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.4/screenshots/ChipComparison.mp4)
 
 [▶ 북쪽 계단의 마모와 창으로 들어오는 빛 · 1.4.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairComparison.mp4)
 

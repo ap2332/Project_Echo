@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.3)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.4](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.4)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.4-linux-x86_64.zip)
+
+[▶ 楼梯间的剥落墙面与碎屑 · 1.4.4 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.4/screenshots/ChipComparison.mp4)
 
 [▶ 北侧楼梯的磨损与窗光 · 1.4.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairComparison.mp4)
 
