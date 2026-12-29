@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.7 — North stair descent
+
+* Replace the flat metal strips on the north stairs with beveled strips.
+* Add local wear, dust and fragments along the tread edges.
+* See the [recordings and frame times](reports/descent.md).
+
 ## 1.4.6 — Camera movement in a turn
 
 * Let the camera tilt briefly as the player changes direction.

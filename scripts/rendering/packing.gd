@@ -13,6 +13,7 @@ var _rng := RandomNumberGenerator.new()
 func fit(site: Node3D) -> void:
 	preload("res://scripts/rendering/mill.gd").new().fit(site)
 	preload("res://scripts/rendering/render_loss.gd").new().fit(site)
+	preload("res://scripts/rendering/tread_edges.gd").new().fit(site)
 	_rng.seed = 746151
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_cases.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -67,6 +68,7 @@ func fit(site: Node3D) -> void:
 	_mesh = SurfaceTool.new()
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_landing_chips()
+	_tread_chips()
 	_mesh.set_material(material)
 	var chips := MeshInstance3D.new()
 	chips.name = "LandingChips"
@@ -317,3 +319,20 @@ func _landing_chips() -> void:
 		var tone := Color("c8bcac") if i%3 else Color("667875")
 		var frame := Transform3D(Basis(Vector3.UP,_rng.randf_range(-PI,PI)),p)
 		_strip(frame,radius*1.62,radius*_rng.randf_range(.45,1.18),radius*.17,tone.darkened(_rng.randf_range(.1,.48)))
+
+
+# Chips accumulate beside the stringers. Leave the travel lane and the
+# marked end treads clear. Each cluster rests on a single horizontal face.
+func _tread_chips() -> void:
+	var debris := RandomNumberGenerator.new()
+	debris.seed = 147
+	for step: int in [2,4,5,8,10,11,13,15,16,18,19]:
+		var side := -1. if debris.randf()<.55 else 1.
+		for i in debris.randi_range(4,12):
+			var x := -23.+side*(1.30-.34*pow(debris.randf(),2.))
+			var z := -3.-(step-1)*.30-debris.randf_range(.10,.24)
+			var at := Vector3(x,step*.17+.0015,z)
+			var size := .012+.075*pow(debris.randf(),2.)
+			var tone := Color("bda88c") if i%3 else Color("50565a")
+			var pose := Transform3D(Basis(Vector3.UP,debris.randf_range(-PI,PI)),at)
+			_strip(pose,size,size*.58,size*.18,tone.darkened(debris.randf_range(.08,.48)))

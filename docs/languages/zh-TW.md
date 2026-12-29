@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.7)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-linux-x86_64.zip)
+
+[▶ 從北側平台下樓，查看踏階磨耗 · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)
 
 [▶ 轉身時的鏡頭傾斜與有聲對照 · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 

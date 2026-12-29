@@ -1,8 +1,10 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
+[English](../../README.md) · [Español](./es.md) · [v1.4.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.7)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-linux-x86_64.zip)
+
+[▶ Desgaste de los peldaños al bajar la escalera norte · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)
 
 [▶ Inclinación de la cámara al girar con sonido · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 

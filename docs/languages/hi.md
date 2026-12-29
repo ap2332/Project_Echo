@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.6](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.6)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.7)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.6-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-linux-x86_64.zip)
+
+[▶ उत्तरी सीढ़ी से उतरते समय पायदानों की घिसावट · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)
 
 [▶ मुड़ते समय कैमरे का झुकाव और ध्वनि · 1.4.6 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4)
 

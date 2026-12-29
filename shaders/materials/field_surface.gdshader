@@ -540,6 +540,22 @@ void fragment() {
                 ao *= 1.-.55*corner*axis.y;
                 paint *= 1.-.39*stain*(1.-traffic)-.36*corner*axis.y;
                 gloss = mix(.79,.36,wear);
+                // Dust and tracked water collect beside the stair stringers.
+                // Vary the width of the dirty edge with each tread.
+                if (axis.y>.96) {
+                    vec3 soil = texture(weather,world.xz*vec2(1.08,2.66)+step_id*.131).rgb;
+                    float border = smoothstep(.79,1.39,lateral+.23*(soil.b-.5));
+                    float dirt = smoothstep(.36,.71,.32*grain.r+.35*soil.b+.33*soil.g);
+                    float pocket = max(corner,border);
+                    float silt = pocket*(.33+.67*dirt);
+                    float damp = smoothstep(.47,.77,.52*soil.r+.48*grain.b)*(.24+.76*traffic);
+                    paint *= mix(vec3(1.),vec3(.46,.34,.24),silt);
+                    paint *= 1.-.39*damp;
+                    gloss = mix(gloss,.28,damp);
+                    gloss = mix(gloss,.92,silt);
+                    normal_weight += .45*silt;
+                    ao *= 1.-.49*border;
+                }
                 EMISSION += vec3(.42,.73,1.04)*paint*ao*reach*(.21+.79*axis.y);
             }
         }
