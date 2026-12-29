@@ -1,10 +1,12 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
+[English](../../README.md) · [Português](./pt.md) · [v1.4.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.18)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-linux-x86_64.zip)
 
 Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.sh`. O som pode atrasar. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Detalhes metálicos na sombra · 1.4.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/ReturnComparison.mp4)
 
 [▶ Metal desgastado · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 

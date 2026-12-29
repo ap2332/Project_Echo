@@ -16,10 +16,18 @@ void fragment() {
     float sky = clamp(.36+.64*n.y-.21*n.z,0.,1.);
     float shelter = smoothstep(1.25,2.90,abs(UV2.x+23.));
     float occlusion = (1.-.48*shelter)*(1.-.32*drip);
+    // The lightmap excludes the fittings. Approximate diffuse return from
+    // the painted piers and floor on shaded metal. Leave the cable dark.
+    float pier = smoothstep(1.42,1.91,abs(UV2.x+23.));
+    float side = clamp(.45-.38*n.z+.17*n.y,0.,1.);
+    float bounce = pier*metal*(.32+.68*side);
+    occlusion = mix(occlusion,sqrt(occlusion),bounce);
     ALBEDO = coat*occlusion;
     AO = occlusion;
     METALLIC = intact*.29;
     ROUGHNESS = mix(.92,.61-.25*stains.g,intact);
     SPECULAR = .21+.19*intact;
     EMISSION = coat*occlusion*(vec3(.112,.20,.30)*sky+vec3(.053,.034,.018)*max(-n.y,0.));
+    vec3 return_color = mix(vec3(.18,.126,.078),vec3(.084,.156,.21),sky);
+    EMISSION += return_color*coat*bounce*(1.-.32*rust);
 }

@@ -1,10 +1,12 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.18)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出現斷音，可試用 `PULSE_LATENCY_MSEC=160 sh Play.sh`。這可能增加聲音延遲。 [測試結果](../../reports/linux148/trials/README.md)
+
+[▶ 陰影中的金屬細節 · 1.4.18 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/ReturnComparison.mp4)
 
 [▶ 金屬表面的風化 · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 

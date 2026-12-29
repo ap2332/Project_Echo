@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.18 — Light in the shadows
+
+* Adjust reflected light on the fittings in shadow.
+* Record pipeline counters during a delayed visibility test.
+* See the [matched recordings and frame times](reports/return.md).
+
 ## 1.4.17 — Weathered metal
 
 * Reduce reflections on the pipes. Add local corrosion near the fittings.

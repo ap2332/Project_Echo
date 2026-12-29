@@ -5,6 +5,14 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Light in the shadows · 1.4.18
+
+[Compare with sound](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/ReturnComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/Descent1417.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/Descent1418.mp4) · [Measurements](reports/return.md)
+
+Pause at 3.3 seconds. Look below the left cover. Check the pipe and the small clips against the wall. Godot recorded both walks offline at 720p for playback at 30 fps.
+
+[![Stair exit before and after](screenshots/ReturnDetail.png)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.18/screenshots/ReturnComparison.mp4)
+
 ## Weathered metal · 1.4.17
 
 [Compare with sound](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/Descent1416.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/Descent1417.mp4) · [Measurements](reports/oxide.md)
@@ -326,7 +334,7 @@ Click the left mouse button once for each shot. Use **Audio → EC-7 pulse** to 
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.4.18](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.18) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -338,7 +346,7 @@ Press **G** to inspect the fictional EC-7 prop. Look for the new sight ring and 
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.18-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.
