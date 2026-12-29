@@ -2,6 +2,8 @@
 
 [Before](../screenshots/Descent146.mp4) · [After](../screenshots/Descent147.mp4) · [Compare](../screenshots/DescentComparison.mp4) · [Before timing](descent146.csv) · [After timing](descent147.csv) · [Regional samples](descent_regions.csv)
 
+[Follow-up timing check with four material and geometry combinations](stair_cost/README.md)
+
 ![Same steps at 1.4 seconds, before above and after below](../screenshots/DescentDetail.png)
 
 ## Visible changes
