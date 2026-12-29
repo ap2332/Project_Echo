@@ -486,6 +486,64 @@ void fragment() {
             EMISSION = paint * vec3(3.9, 3.34, 2.66) * transmission * ao;
         }
     }
+    // Main stair in architecture.py. The north ribbon admits diffuse sky.
+    // Limit the return to the interior faces and fade under the upper slab.
+    float lateral = abs(world.x+23.);
+    if (world.z < -2.9 && world.z > -10.88 && lateral < 3. && world.y < 6.56) {
+        float depth = world.z+11.;
+        float reach = 1./(1.+.13*depth*depth);
+        float rise = clamp((-world.z-3.)*(3.4/6.),0.,3.4);
+        // Dark enamel remains under the rail. Frequent contact smooths its top.
+        if (family == 6 && abs(lateral-1.4)<.065 && world.z > -9.04 &&
+                world.y-rise > .21 && world.y-rise < 1.19) {
+            float rubbed = smoothstep(.98,1.09,world.y-rise)*(.57+.43*grit.b);
+            float pit = smoothstep(.54,.74,grit.r*.62+age.g*.38);
+            paint *= mix(vec3(.28,.32,.37),vec3(.87,.84,.77),rubbed);
+            gloss = mix(.73,.33,rubbed)+.15*pit;
+            metal_amount *= .32+.63*rubbed;
+        }
+        if (family == 3 && axis.x > .98 && abs(lateral-2.925)<.006) {
+            float level = mod(world.y,3.4);
+            float sky = reach*smoothstep(.0,1.58,level)*(1.-smoothstep(2.5,3.2,level));
+            vec2 uv = world.zy;
+            vec3 powder = texture(weather,uv*2.85+.066*grit.gb).rgb;
+            float edge = 1.-smoothstep(.0,.42,abs(level-1.15+.32*(age.b-.5)));
+            float patch = .42*age.g+.28*grit.r+.30*powder.b+.15*edge;
+            float flake = smoothstep(.639,.675,patch);
+            float lip = smoothstep(.615,.642,patch)*(1.-flake);
+            float core = smoothstep(.715,.763,patch);
+            paint = mix(paint,vec3(.39,.335,.262)*(.58+powder.g),flake);
+            paint *= 1.+.42*lip-.66*core;
+            gloss = mix(gloss,.92,flake);
+            normal_weight += .48*lip+.34*core;
+            ao *= 1.-.43*core;
+            EMISSION += paint*ao*(vec3(.009,.014,.021)+vec3(.16,.265,.395)*sky*reach)
+                      * smoothstep(.02,.37,level)*smoothstep(2.9,3.6,-world.z);
+        }
+        // The brass-coloured oxide remains at the sides of the metal nosing.
+        // Use the tread index to break the alignment of the polished paths.
+        if (lateral < 1.45 && world.z > -9.01 && world.y > .0 && world.y < 3.43
+                && abs(world.y-rise)<.20 && (family == 6 || family == 7)) {
+            float step_id = floor((world.y+.007)/.17);
+            float lane = abs(world.x+23.+.16*sin(step_id*1.76));
+            float traffic = 1.-smoothstep(.15,.98,lane+.39*(grit.b-.5));
+            vec3 grain = texture(weather,world.xz*vec2(2.7,7.2)+step_id*.187).rgb;
+            float stain = smoothstep(.33,.69,.54*grain.g+.46*grit.b);
+            if (family == 6) {
+                float oxide = smoothstep(.32,.68,stain+.36*(1.-traffic)-.39*traffic);
+                paint *= mix(vec3(.64,.68,.72),vec3(.39,.22,.105),oxide);
+                gloss = mix(.59,.93,oxide)-.17*traffic;
+                metal_amount *= .64-.51*oxide;
+            } else {
+                float corner = 1.-smoothstep(.0,.082,.30-mod(-world.z,.30));
+                float wear = traffic*stain;
+                ao *= 1.-.55*corner*axis.y;
+                paint *= 1.-.39*stain*(1.-traffic)-.36*corner*axis.y;
+                gloss = mix(.79,.36,wear);
+                EMISSION += vec3(.42,.73,1.04)*paint*ao*reach*(.21+.79*axis.y);
+            }
+        }
+    }
     ALBEDO = clamp(paint*day_scale,vec3(.003),vec3(.96));
     ROUGHNESS = clamp(gloss,.048,.99);
     METALLIC = clamp(metal_amount+0.027*orm.b,0.,1.);

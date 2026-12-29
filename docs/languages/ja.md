@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.4.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.2)
+[English](../../README.md) · [日本語](./ja.md) · [v1.4.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.3)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-linux-x86_64.zip)
+
+[▶ 北階段の摩耗と窓からの光 · 1.4.3 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairComparison.mp4)
 
 [▶ 搬入口の塗装片と濡れた床の反射 · 1.4.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallComparison.mp4)
 

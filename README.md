@@ -5,6 +5,12 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## North stair · 1.4.3
+
+[Compare the recordings](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairBefore.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.3/screenshots/StairAfter.mp4) · [Measurements](reports/stair.md)
+
+Follow the rail up to the window. Watch the edges of the steps and the light on the wall as the view turns. Each silent recording uses the same path. Godot rendered the views offline at 720p for playback at 24 fps.
+
 ## Loading bay · 1.4.2
 
 [Compare the recordings](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/MillAfter.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallAfter.mp4) · [Measurements](reports/spall.md)
@@ -204,7 +210,7 @@ Click the left mouse button once for each shot. Use **Audio → EC-7 pulse** to 
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.4.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.2) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.4.3](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.3) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -216,7 +222,7 @@ Press **G** to inspect the fictional EC-7 prop. Look for the new sight ring and 
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.3-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

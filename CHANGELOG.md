@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.3 — North stair
+
+* Align dirt and light scatter with the four window panes.
+* Vary wear on the steps, handrails and walls.
+* See the [stair recordings and frame logs](reports/stair.md).
+
 ## 1.4.2 — Loading bay
 
 * Add small pieces of render below the worn wall.
