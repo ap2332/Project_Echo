@@ -1,8 +1,10 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.1)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-linux-x86_64.zip)
+
+[▶ Perbandingan gerakan berputar, berjalan, dan berhenti dengan suara · 1.4.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryComparison.mp4)
 
 [▶ Video permainan dengan suara dan cincin bergerak · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
 

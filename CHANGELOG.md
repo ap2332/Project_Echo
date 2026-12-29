@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.1 — Camera movement
+
+* Use the same foot contacts for sound and camera motion.
+* Add a short camera response to changes in speed and direction.
+* See the [two recordings and frame logs](reports/carry.md).
+
 ## 1.4.0 — Orbit tokens and game audio
 
 * Add optional moving rings at reception and bay 02.

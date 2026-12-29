@@ -18,6 +18,9 @@ var turn := Vector2.ZERO
 var lean := 0.0
 var _elapsed := 0.0
 var _cycle_strength := 0.0
+# Mount flex in pitch and roll. This state never changes the body transform.
+var _flex := Vector2.ZERO
+var _flex_rate := Vector2.ZERO
 var _last_velocity := Vector3.ZERO
 var _offset := Vector3.ZERO
 var _recoil := Vector3.ZERO
@@ -69,6 +72,8 @@ func reset(pitch: float) -> void:
 	lean = 0.0
 	_elapsed = 0.0
 	_cycle_strength = 0.0
+	_flex = Vector2.ZERO
+	_flex_rate = Vector2.ZERO
 	_last_velocity = Vector3.ZERO
 	_offset = Vector3.ZERO
 	_recoil = Vector3.ZERO
@@ -93,6 +98,34 @@ func _integrate_inertia(local_velocity: Vector3, delta: float) -> Vector3:
 	_offset = damp * (cosine * x0 + sine * (v0 + DECAY * x0))
 	_recoil = damp * (cosine * v0 - sine * (DECAY * v0 + (DECAY * DECAY + FREQUENCY * FREQUENCY) * x0))
 	return _offset.limit_length(0.047)
+
+
+func foot_contact(side: float, speed: float) -> void:
+	if shake <= 0.0:
+		return
+	# The strap has more slack on one shoulder. Drive the mount from the
+	# same contacts as the sound, including changes in stride on stairs.
+	var load_factor := clampf(speed / profile.walk, .22, 1.48)
+	var impact := load_factor * (1.0 + .105*side + .083*sin(_elapsed*2.39))
+	_flex_rate += Vector2(-.51, side*.38)*impact
+
+
+func _advance_flex(change: Vector3, delta: float) -> Vector2:
+	if shake <= 0.0:
+		_flex = Vector2.ZERO
+		_flex_rate = Vector2.ZERO
+		return _flex
+	# Solve a damped oscillator in closed form between contact impulses.
+	const DECAY := 8.0
+	const FREQ := 15.0
+	var velocity := (_flex_rate + Vector2(.33*change.z, -.29*change.x)).limit_length(1.6)
+	var x := _flex
+	var envelope := exp(-DECAY*delta)
+	var sine := sin(FREQ*delta)/FREQ
+	var cosine := cos(FREQ*delta)
+	_flex = envelope*(cosine*x + sine*(velocity + DECAY*x))
+	_flex_rate = envelope*(cosine*velocity - sine*(DECAY*velocity + (DECAY*DECAY + FREQ*FREQ)*x))
+	return _flex.limit_length(.056)
 
 
 func _integrate_bank(target: float, delta: float) -> float:
@@ -146,15 +179,17 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 	) * amplitude
 	var breath := sin(_elapsed * 1.40)
 	bob.y += 0.0035 * breath
+	var flex := _advance_flex((velocity_local - _last_velocity).limit_length(4.5),delta)
 	var inertia := _integrate_inertia(velocity_local, delta)
+	bob += Vector3(-.14*flex.y,.22*flex.x,0.)
 	var shift := Vector3(lean * profile.lean_offset, _step_filter, -0.054)
 	shift += (bob + inertia) * scale
 	var base := Vector3.UP * height
 	var safe := _lens_clearance(base, shift)
 	position = base + shift * safe
-	var bank := _integrate_bank(look.x * .034 / maxf(delta, .001) - velocity_local.x * .016, delta)
-	var rock := (0.018 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + bank
-	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * 0.57
+	var bank := _integrate_bank(look.x * .055 / maxf(delta, .001) - velocity_local.x * .023, delta)
+	var rock := (0.024 * sin(phase + 0.16 + breath * .09) + 0.0028 * sin(phase * 2.0)) * amplitude + bank + flex.y
+	var nod := 0.0064 * sin(phase * 2.0 - 0.3) * amplitude + 0.0015 * breath + inertia.z * .57 + flex.x
 	rotation = Vector3(
 		pitch + (nod - 0.31 * turn.y) * scale,
 		(-turn.x * 0.36 + amplitude * sin(phase) * 0.0032) * scale,

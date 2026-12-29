@@ -5,6 +5,19 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Camera movement · 1.4.1
+
+[Compare the recordings](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryBefore.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryAfter.mp4) · [Measurements](reports/carry.md)
+
+Watch the door frame during the turn. The camera moves with each footstep and settles after each stop. The two runs use the same player input. Godot recorded each run offline at 720p for playback at 30 fps. The comparison uses the sound from 1.4.1.
+
+Set **Camera → Camera shake** to zero for a steady view. Use **Input → Orbit tokens** to enable the optional rings. Adjust **Audio → EC-7 pulse** before you play. The recordings contain sharp sounds and brief flashes.
+
+[![Camera movement in the loading bay](screenshots/Carry.jpg)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryAfter.mp4)
+
+<details>
+<summary>Earlier tests of lighting and camera movement</summary>
+
 ## Orbit tokens and game audio · 1.4.0
 
 [Watch the video with sound](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4) · [Sound levels and test results](reports/orbit.md)
@@ -14,9 +27,6 @@ Set **Settings → Input → Orbit tokens** to **On**. Select **Apply**. Look fo
 Use **Audio → EC-7 pulse** to change the volume independently of the other equipment. Start at a low volume. The video contains sharp sounds and brief flashes. Godot recorded the game and stereo sound offline.
 
 [![Moving ring at the depot](screenshots/Orbit.jpg)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
-
-<details>
-<summary>Earlier tests of lighting and camera movement</summary>
 
 ## Beyond the south wall · 1.3.22
 
@@ -182,7 +192,7 @@ Click the left mouse button once for each shot. Use **Audio → EC-7 pulse** to 
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.4.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.1) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -194,7 +204,7 @@ Press **G** to inspect the fictional EC-7 prop. Look for the new sight ring and 
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

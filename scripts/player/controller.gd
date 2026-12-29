@@ -272,6 +272,7 @@ func _footfall(distance: float, rise: float) -> void:
 
 func _emit_step(gain: float) -> void:
 	var at := global_position + global_basis.x * (0.105 if stride < PI else -0.105)
+	_rig.foot_contact(1.0 if stride < PI else -1.0, horizontal_speed)
 	stepped.emit(_contacts.sample(get_world_3d().direct_space_state, at), at, gain)
 
 
