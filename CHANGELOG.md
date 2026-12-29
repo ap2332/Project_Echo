@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.10 — Damp plaster
+
+* Reduce the brightness of the upper plaster near the north window.
+* Use coarse and fine patches to interrupt vertical water marks.
+* See the [matched recordings and frame times](reports/mineral.md).
+
 ## 1.4.9 — Upper stair wall
 
 * Add damp areas and rough mineral deposits to the plaster.

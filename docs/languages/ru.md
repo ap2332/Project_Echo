@@ -1,10 +1,12 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.4.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.9)
+[English](../../README.md) · [Русский](./ru.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
 
 Если звук в Linux с PulseAudio прерывается, попробуйте `PULSE_LATENCY_MSEC=160 sh Play.sh`. Возможна задержка звука. [Результаты](../../reports/linux148/trials/README.md)
+
+[▶ Выбоины и высолы на северной лестнице · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 
 [▶ Влажная штукатурка и холодный свет на северной лестнице · 1.4.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.9/screenshots/PlasterComparison.mp4)
 

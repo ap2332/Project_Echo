@@ -534,22 +534,34 @@ void fragment() {
                 vec3 salt = texture(weather,patch_uv + world.x*.37).rgb;
                 vec3 chips = texture(weather,uv*6.3 + salt.gb*.081).rgb;
                 float seam = smoothstep(.02,.24,level)*smoothstep(2.94,3.45,-world.z);
-                float moisture = .53*salt.r + .27*grit.b + .20*powder.g;
-                float wet = smoothstep(.46,.66,moisture)*seam;
-                float ridge = 1.-smoothstep(.008,.064,abs(moisture+.15*(chips.b-.5)-.562));
-                float crust = ridge*smoothstep(.38,.65,.58*chips.r+.42*powder.b)*seam;
-                float shade = smoothstep(2.23,3.13,level+.24*(salt.g-.5))*seam;
-                paint *= (1.-.49*shade)*(1.-.51*wet);
-                paint = mix(paint,vec3(.53,.49,.405)*(.54+chips.g),.66*crust);
+                // The green weather channel holds long vertical runs. Use
+                // the isotropic red channel for breaks across those runs.
+                float bed = texture(weather,uv*.207+world.x*.41).r;
+                float pores = texture(weather,uv*1.43+.027*salt.rb).r;
+                float moisture = .42*salt.r+.31*bed+.27*pores;
+                float wet = smoothstep(.412,.556,moisture)*seam;
+                float contour = moisture+.11*(chips.b-.48)+.073*(powder.r-.46);
+                float ridge = 1.-smoothstep(.003,.034,abs(contour-.522));
+                float crust = ridge*smoothstep(.32,.56,pores)*seam;
+                float shade = smoothstep(2.23,3.13,level+.24*(bed-.46))*seam;
+                float upper = smoothstep(1.17,1.39,level+.12*(salt.r-.46))*seam;
+                // Leave the enamel intact. Vary exposed cement from coarse
+                // aggregate to a thin, pale edge left by evaporating water.
+                float pit = smoothstep(.526,.585,contour);
+                float grain = smoothstep(.30,.62,.69*pores+.31*powder.r);
+                paint *= (1.-.49*shade)*(1.-.56*wet);
+                paint *= mix(vec3(1.),vec3(.59,.69,.76)*(.51+.84*grain),upper);
+                paint *= 1.-.61*pit*upper;
+                paint = mix(paint,vec3(.34,.32,.279)*(.46+chips.r),.67*crust);
                 gloss = mix(mix(gloss,.51,wet),.96,crust);
-                normal_weight += .37*wet+.46*crust;
-                ao *= 1.-.28*wet;
+                normal_weight += .37*wet+.46*crust+.42*pit*upper;
+                ao *= 1.-.24*wet-.22*pit*upper;
                 // Broad sky return between the sill and lintel. Leave the
                 // upper corner dark and vary the response across wet plaster.
                 float aperture = smoothstep(.64,1.72,level+.29*(depth-1.))
                                *(1.-smoothstep(2.19,2.98,level+.13*depth));
-                EMISSION += paint*ao*vec3(.085,.31,.63)*aperture*reach
-                          *seam*(.53+.67*salt.b+.48*crust);
+                EMISSION += paint*ao*vec3(.038,.235,.61)*aperture*reach
+                          *seam*(.48+.64*salt.b+.48*crust);
             }
             EMISSION += paint*ao*(vec3(.009,.014,.021)+vec3(.16,.265,.395)*sky*reach)
                       * smoothstep(.02,.37,level)*smoothstep(2.9,3.6,-world.z);

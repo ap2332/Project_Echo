@@ -1,10 +1,12 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.9](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.9)
+[English](../../README.md) · [Español](./es.md) · [v1.4.10](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.10)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.9-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.10-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Poros y eflorescencias en la escalera norte · 1.4.10 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.10/screenshots/MineralComparison.mp4)
 
 [▶ Yeso húmedo y luz fría en la escalera norte · 1.4.9 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.9/screenshots/PlasterComparison.mp4)
 
