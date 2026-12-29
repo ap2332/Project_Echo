@@ -1,8 +1,10 @@
 # PROJECT ECHO · محطة الشحن بعد المطر
 
-[English](../../README.md) · [العربية](./ar.md) · [v1.4.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.1)
+[English](../../README.md) · [العربية](./ar.md) · [v1.4.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.2)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-linux-x86_64.zip)
+
+[▶ فتات الطلاء وانعكاسات الضوء عند بوابة المستودع · 1.4.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallComparison.mp4)
 
 [▶ مقارنة الالتفاف والمشي والتوقف بالصوت · 1.4.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryComparison.mp4)
 

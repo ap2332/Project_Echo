@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.1)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.2)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-linux-x86_64.zip)
+
+[▶ 仓库门边的碎漆与湿地反光 · 1.4.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallComparison.mp4)
 
 [▶ 转身、脚步与停步的有声对比 · 1.4.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryComparison.mp4)
 

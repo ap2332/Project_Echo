@@ -1,8 +1,10 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.4.1](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.1)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.2](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.2)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.1-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.2-linux-x86_64.zip)
+
+[▶ 하역장 입구의 페인트 조각과 젖은 바닥의 반사 · 1.4.2 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.2/screenshots/SpallComparison.mp4)
 
 [▶ 회전과 걷기, 정지 동작 비교 영상 · 1.4.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.1/screenshots/CarryComparison.mp4)
 

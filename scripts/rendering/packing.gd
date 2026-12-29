@@ -47,6 +47,7 @@ func fit(site: Node3D) -> void:
 			else:
 				_strip(frame, size, size*_rng.randf_range(.09,.54), _rng.randf_range(.003,.024),
 					KRAFT.darkened(_rng.randf_range(.05,.52)))
+	_spalls()
 	var material := StandardMaterial3D.new()
 	material.vertex_color_use_as_albedo = true
 	material.vertex_color_is_srgb = true
@@ -260,3 +261,33 @@ func _case(deck: Transform3D, offset: Vector3, size: Vector3, yaw: float, tint: 
 			var p: Vector3 = front+x*shift+h*.48
 			_panel(p-y,p+y*.48,p+y*.48+x*.055,p-y+x*.055,INK)
 			_panel(p-x*.055+y*.46,p+y*1.05,p+x*.052+y*1.05,p+x*.115+y*.46,INK)
+
+# Broken render collects below the damp patches. Use the offcut mesh so that
+# the chips cast shadows without another material, body or draw submission.
+func _spalls() -> void:
+	var colors := [Color("b8a78c"), Color("d6c9b2"), Color("837768"), Color("54758a")]
+	for centre: Vector2 in [Vector2(19.63,10.42), Vector2(17.24,10.65), Vector2(26.18,10.52)]:
+		var count := _rng.randi_range(38,83)
+		for i in count:
+			var size := .014 + .109*pow(_rng.randf(),3.)
+			var x := centre.x + _rng.randfn(0.,.51)
+			var z := centre.y - absf(_rng.randfn(0.,.054/size*.24))
+			if absf(x-23.) < 2.82 or z < 8.4:
+				continue
+			var p := Vector3(x,.001,z)
+			var tint: Color = colors[_rng.randi_range(0,3)]
+			var tip := p + Vector3(.16,.28,-.08)*size
+			var angle := _rng.randf_range(-PI,PI)
+			var rim := PackedVector3Array()
+			for k in 5:
+				var a := angle + k*TAU/5.
+				rim.append(p + Vector3(cos(a),0.,sin(a))*size*_rng.randf_range(.48,1.))
+			for k in 5:
+				var b := rim[k]
+				var c := rim[(k+1)%5]
+				_mesh.set_normal((c-tip).cross(b-tip).normalized())
+				_mesh.set_color(tint)
+				_mesh.add_vertex(tip)
+				_mesh.set_color(tint.darkened(.35))
+				_mesh.add_vertex(b)
+				_mesh.add_vertex(c)

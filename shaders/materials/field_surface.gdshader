@@ -423,6 +423,19 @@ void fragment() {
         gloss=mix(gloss,.17+.12*grit.b,max(damp,wet));
         gloss=mix(gloss,.86,residue);
         normal_weight *= 1.32-.71*damp;
+        // Reflect the opening across the wet slab. Trace only to the shutter
+        // plane and soften its edges as the film becomes rougher.
+        if (near_door > .0 && world.z < 11.) {
+            vec3 ray = world - CAMERA_POSITION_WORLD;
+            vec2 portal = world.xy + (11.-world.z)*vec2(ray.x,-ray.y)/max(ray.z,.01);
+            float edge = max(abs(portal.x-23.)-2.55,portal.y-2.98);
+            float blur = .13 + .91*gloss;
+            float sky = (1.-smoothstep(-blur,blur,edge))*smoothstep(.0,.4,ray.z);
+            float grazing = 1.-clamp(dot(NORMAL,VIEW),0.,1.);
+            float sheen = max(wet,damp*.42)*(.16+.84*grazing*grazing);
+            EMISSION += vec3(.32,.47,.63)*sky*sheen*ao;
+            EMISSION += vec3(.22,.145,.066)*dock*near_door*(.38+.62*grit.g)*ao;
+        }
         // Loose dust lodged along the outer pallet rails.
         float dirt = shelter*smoothstep(.41,.65,.44*age.g+.56*grit.r);
         paint = mix(paint,vec3(.064,.046,.029)*(.5+grit.g),dirt*.72);

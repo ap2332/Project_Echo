@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.2 — Loading bay
+
+* Add small pieces of render below the worn wall.
+* Add cool reflections on the wet floor and warm light near the threshold.
+* See the [continuous walk and measurements](reports/spall.md).
+
 ## 1.4.1 — Camera movement
 
 * Use the same foot contacts for sound and camera motion.
