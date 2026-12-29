@@ -7,6 +7,8 @@
 
 ## Camera movement in a turn · 1.4.6
 
+[Walk up the north stairs with sound](https://github.com/ap2332/Project_Echo/raw/refs/heads/main/screenshots/Landing146.mp4) · [Capture details](reports/landing146.md)
+
 [Watch with sound](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderAfter.mp4) · [Compare the recordings](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/ShoulderComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.6/screenshots/CarryAfter.mp4) · [Measurements](reports/shoulder.md)
 
 Start at low volume. The video contains sharp sounds and brief flashes. Watch the top of the door as the camera changes direction. At five seconds the view cuts to the yard. The two recordings use the same input. The comparison uses the new stereo mix from the game. Godot recorded the game offline at 720p for playback at 30 fps.
