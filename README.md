@@ -5,6 +5,17 @@
 **Calder Freight, Terminal 03 · 15:30 · After the rain**
 [![Office window in version 1.2.0](screenshots/field12/29_OfficeWindow_Bodycam.png)](reports/field12.md)
 
+## Beyond the south wall · 1.3.22
+
+[Compare both views](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoAfter.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillAfter.mp4) · [Measurements](reports/mill.md)
+
+Watch the factory between the trees from 5 to 10 seconds. The branches cross the high windows as the camera moves. Both videos use the same 10-second path. A software renderer made the 1080p videos offline for playback at 60 fps.
+
+[![South wall at 5.55 and 9.25 seconds](screenshots/MillDetail.png)](reports/mill.md)
+
+<details>
+<summary>Earlier tests of lighting and camera movement</summary>
+
 ## Partly unloaded pallets · 1.3.21
 
 [Compare both views](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoComparison.mp4) · [Before](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.20/screenshots/PaneAfter.mp4) · [After](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoAfter.mp4) · [Measurements](reports/cargo.md)
@@ -12,9 +23,6 @@
 Watch the first rack during the first 2.5 seconds. Look for the open carton on the middle shelf and the gaps between the boxes below it. Both 1080p videos follow the same 10-second path. A software renderer made the videos offline for playback at 60 fps.
 
 [![Cartons at rest and during the turn](screenshots/CargoDetail.png)](reports/cargo.md)
-
-<details>
-<summary>Earlier tests of lighting and camera movement</summary>
 
 ## Light and shadow below the skylights · 1.3.20
 
@@ -164,7 +172,7 @@ Click the left mouse button once for each shot. Use **Audio → Equipment** to a
 
 Explore an empty freight depot with a chest camera. Follow the wet road to reception. Go up the stairs to the conference room. Cross the enclosed passage to the warehouse. Follow the yellow lines to the loading bays. There are no enemies or mission timers.
 
-[Download version 1.3.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.21) · [View the screenshots](screenshots/) · [Read the test results](reports/)
+[Download version 1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22) · [View the screenshots](screenshots/) · [Read the test results](reports/)
 
 The video uses a fixed time step of 24 frames per second. It does not measure real-time performance.
 
@@ -176,7 +184,7 @@ Press **G** to inspect the EC-7 training prop. Look for the new sight ring and t
 
 ## Start the demo
 
-1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-linux-x86_64.zip)
+1. Select your system. [Windows x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux x86-64](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
 2. Extract all files into one folder. Keep 250 MB free for the PCK file.
 3. Run `Play.cmd` on Windows or `sh Play.sh` on Linux. The launcher joins the three data files. If the folder already contains `Project_Echo.pck`, start `Project_Echo.exe` or `./Project_Echo.x86_64` directly.
 4. Select **Start Demo**. If movement is slow, select **Settings → Graphics → Low**.

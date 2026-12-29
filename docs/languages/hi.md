@@ -1,8 +1,10 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.21)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+
+[▶ दक्षिणी दीवार के पार शाखाएँ और कारखाने की खिड़कियाँ · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
 [▶ रैक पर खुले हुए डिब्बे · 1.3.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoComparison.mp4)
 

@@ -1,5 +1,11 @@
 # Release history
 
+## 1.3.22 — Beyond the south wall
+
+* Three trees with sparse branches break up the line of alders.
+* High windows and metal panels catch different amounts of sky light.
+* See the [regional measurements and frame times](reports/mill.md).
+
 ## 1.3.21 — Partly unloaded pallets
 
 * Three pallets on rack 02 hold 14 cartons with different sizes, labels and folds.

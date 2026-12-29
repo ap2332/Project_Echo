@@ -1,8 +1,10 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.3.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.21)
+[English](../../README.md) · [日本語](./ja.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.21-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+
+[▶ 南の塀越しに見える枝と工場の高窓 · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
 [▶ 棚に残った開封済みの荷物 · 1.3.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.21/screenshots/CargoComparison.mp4)
 

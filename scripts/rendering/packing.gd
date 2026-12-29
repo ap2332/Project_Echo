@@ -11,6 +11,7 @@ var _rng := RandomNumberGenerator.new()
 
 
 func fit(site: Node3D) -> void:
+	preload("res://scripts/rendering/mill.gd").new().fit(site)
 	_rng.seed = 746151
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_cases.begin(Mesh.PRIMITIVE_TRIANGLES)
