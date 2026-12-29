@@ -6,13 +6,13 @@ import subprocess
 import numpy as np
 
 
-def measure(version, out):
+def measure(version, out, regions=None):
     log = np.loadtxt(f'reports/descent{version}.csv', delimiter=',', skiprows=1)
     if log.shape != (180, 11) or not np.array_equal(log[:, 0], np.arange(180)):
         raise ValueError('Incomplete movement data')
     print(version, 'wall ms, p50 p95 max', np.percentile(log[1:, -1], [50, 95, 100]))
     print('exposure', log[:, 9].min(), log[:, 9].max())
-    regions = {
+    regions = regions or {
         'top_steps': (40, 54, 310, 478, 584, 644),
         'left_wall': (70, 81, 42, 346, 196, 460),
         'lower_hall': (70, 81, 450, 306, 699, 425),

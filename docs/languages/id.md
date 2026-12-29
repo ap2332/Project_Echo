@@ -1,8 +1,10 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.7](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.7)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.8](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.8)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.7-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.8-linux-x86_64.zip)
+
+[▶ Tepi bordes dan bayangan dinding · 1.4.8 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.8/screenshots/RevealComparison.mp4)
 
 [▶ Keausan anak tangga saat menuruni tangga utara · 1.4.7 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.7/screenshots/DescentComparison.mp4)
 

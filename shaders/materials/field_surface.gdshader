@@ -503,6 +503,16 @@ void fragment() {
             metal_amount *= .32+.63*rubbed;
         }
         if (family == 3 && axis.x > .98 && abs(lateral-2.925)<.006) {
+            // The landing blocks the high part of the window on the lower wall.
+            // Keep the bounced colour at mid height and let it fade at the slab.
+            if (world.y < 3.16) {
+                float inside = smoothstep(2.92,3.55,-world.z);
+                float shade = inside*smoothstep(1.73,3.16,world.y);
+                ao *= 1.-.62*shade;
+                paint *= 1.-.66*shade;
+                float bounce = inside*reach*smoothstep(.11,1.27,world.y)*(1.-shade);
+                EMISSION += paint*vec3(.044,.16,.31)*bounce*(.6+grit.b);
+            }
             float level = mod(world.y,3.4);
             float sky = reach*smoothstep(.0,1.58,level)*(1.-smoothstep(2.5,3.2,level));
             vec2 uv = world.zy;

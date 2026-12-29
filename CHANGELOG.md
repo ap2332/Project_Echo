@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.8 — North landing
+
+* Add a chipped cement edge and local rust stains below the rail posts.
+* Reduce the light on the side walls under the landing. Retain cool window light below the shadow.
+* See the [matched recordings and frame times](reports/reveal.md).
+
 ## 1.4.7 — North stair descent
 
 * Replace the flat metal strips on the north stairs with beveled strips.
