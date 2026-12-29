@@ -3,13 +3,23 @@ uniform sampler2D wear : repeat_enable, filter_linear_mipmap;
 
 void fragment() {
     vec3 grain = texture(wear,UV*1.85).rgb;
-    float rust = smoothstep(.52,.74,.63*grain.b+.37*texture(wear,UV*.44).r);
-    float metal = smoothstep(.07,.24,COLOR.r);
-    vec3 coat = mix(COLOR.rgb,vec3(.20,.072,.028),rust*metal)*(.56+.68*grain.g);
+    vec3 stains = texture(wear,UV*vec2(.55,.31)).rgb;
+    // Water collects under the two old fittings. The west cover is newer.
+    float joint = min(abs(UV2.x+25.22),abs(UV2.x+20.98));
+    float drip = (1.-smoothstep(.035,.24,joint))*(1.-smoothstep(2.22,2.65,UV2.y));
+    float age = .53*grain.b+.47*stains.r+.12*drip+.08*stains.g;
+    float metal = smoothstep(.05,.09,COLOR.r);
+    float rust = smoothstep(.48,.64,age)*metal;
+    float intact = metal-rust;
+    vec3 coat = mix(COLOR.rgb,vec3(.104,.038,.014),rust)*(.38+.36*grain.g);
     vec3 n = mat3(INV_VIEW_MATRIX)*NORMAL;
     float sky = clamp(.36+.64*n.y-.21*n.z,0.,1.);
-    ALBEDO = coat;
-    METALLIC = metal*.42*(1.-rust);
-    ROUGHNESS = mix(.86,.34,metal*(1.-rust));
-    EMISSION = coat*(vec3(.112,.20,.30)*sky+vec3(.053,.034,.018)*max(-n.y,0.));
+    float shelter = smoothstep(1.25,2.90,abs(UV2.x+23.));
+    float occlusion = (1.-.48*shelter)*(1.-.32*drip);
+    ALBEDO = coat*occlusion;
+    AO = occlusion;
+    METALLIC = intact*.29;
+    ROUGHNESS = mix(.92,.61-.25*stains.g,intact);
+    SPECULAR = .21+.19*intact;
+    EMISSION = coat*occlusion*(vec3(.112,.20,.30)*sky+vec3(.053,.034,.018)*max(-n.y,0.));
 }

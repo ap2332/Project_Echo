@@ -1,10 +1,12 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
+[English](../../README.md) · [Italiano](./it.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
 
 Se l’audio si interrompe su Linux con PulseAudio, prova `PULSE_LATENCY_MSEC=160 sh Play.sh`. L’audio può arrivare in ritardo. [Risultati](../../reports/linux148/trials/README.md)
+
+[▶ Metallo usurato · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 
 [▶ Condotti all’uscita delle scale · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 

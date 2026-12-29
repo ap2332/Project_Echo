@@ -1,10 +1,12 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
 
 Linux पर PulseAudio में आवाज़ कटे तो `PULSE_LATENCY_MSEC=160 sh Play.sh` चलाकर देखें। आवाज़ में देरी हो सकती है। [परीक्षण के परिणाम](../../reports/linux148/trials/README.md)
+
+[▶ धातु पर मौसम का असर · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 
 [▶ सीढ़ियों के निकास पर पाइप · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 

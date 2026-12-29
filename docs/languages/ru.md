@@ -1,10 +1,12 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
+[English](../../README.md) · [Русский](./ru.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
 
 Если звук в Linux с PulseAudio прерывается, попробуйте `PULSE_LATENCY_MSEC=160 sh Play.sh`. Возможна задержка звука. [Результаты](../../reports/linux148/trials/README.md)
+
+[▶ Состаренный металл · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 
 [▶ Проводка у выхода с лестницы · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 

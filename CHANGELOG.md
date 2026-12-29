@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.17 — Weathered metal
+
+* Reduce reflections on the pipes. Add local corrosion near the fittings.
+* Fit a vented cover to one junction box.
+* See the [matched recordings and frame times](reports/oxide.md).
+
 ## 1.4.16 — Stair conduits
 
 * Add conduits, junction boxes and a cable above the stair exit.

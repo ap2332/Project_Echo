@@ -1,10 +1,12 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.16](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.16)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.17](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.17)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.16-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.17-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出现断音，可尝试 `PULSE_LATENCY_MSEC=160 sh Play.sh`。这可能增加声音延迟。 [测试结果](../../reports/linux148/trials/README.md)
+
+[▶ 金属表面的风化 · 1.4.17 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.17/screenshots/OxideComparison.mp4)
 
 [▶ 楼梯出口的管线 · 1.4.16 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.16/screenshots/ConduitComparison.mp4)
 
