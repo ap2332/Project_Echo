@@ -1,8 +1,12 @@
 # PROJECT ECHO · محطة الشحن بعد المطر
 
-[English](../../README.md) · [العربية](./ar.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
+[English](../../README.md) · [العربية](./ar.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+
+[▶ عرض اللعبة بالصوت والحلقات المتحركة · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
+
+**Settings → Input → Orbit tokens** · **Audio → EC-7 pulse**
 
 [▶ الأغصان ونوافذ المصنع خلف السور الجنوبي · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
@@ -46,7 +50,7 @@
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 
-اضغط زر الفأرة الأيسر لإطلاق طلقة واحدة من EC-7. اضبط الصوت من Equipment واهتزاز الكاميرا من Camera shake. لا تسبب الطلقات ضررًا.
+اضغط زر الفأرة الأيسر لإطلاق طلقة واحدة من EC-7. اضبط الصوت من EC-7 pulse واهتزاز الكاميرا من Camera shake. لا تسبب الطلقات ضررًا.
 
 [![شاهد الفيديو الكامل](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

@@ -1,7 +1,9 @@
 extends Node3D
+const Orbit := preload("res://scripts/rendering/orbit.gd")
 ## Presentation only. The ray locates the surface effect and never deals damage.
 const REPORTS = [preload("res://assets/audio/ec7_0.wav"), preload("res://assets/audio/ec7_1.wav")]
 const INTERVAL := 0.19
+var accent := AudioStreamPlayer.new()
 var age := 1.0
 var count := 0
 var kick := Vector3.ZERO
@@ -12,9 +14,13 @@ var side := 0.0
 var strength := 1.0
 
 func _ready() -> void:
+	accent.stream = preload("res://scripts/audio/pulse.gd").make_clip()
+	accent.bus = &"Pulse"
+	accent.volume_db = -6.
+	add_child(accent)
 	for clip in REPORTS:
 		var voice := AudioStreamPlayer.new()
-		voice.bus = &"Equipment"
+		voice.bus = &"Pulse"
 		voice.stream = clip
 		voice.volume_db = -5.5
 		voice.max_polyphony = 4
@@ -43,6 +49,7 @@ func _ready() -> void:
 	lamp.add_child(flare)
 
 func reset() -> void:
+	accent.stop()
 	age = 1.0
 	count = 0
 	kick = Vector3.ZERO
@@ -59,6 +66,7 @@ func advance(delta: float, ready_to_fire: bool, camera: Camera3D, state: Diction
 	if ready_to_fire and age >= INTERVAL and Input.is_action_just_pressed(&"fire"):
 		var voice := voices[count % voices.size()]
 		voice.pitch_scale = randf_range(0.971, 1.028)
+		accent.play()
 		voice.play()
 		count += 1
 		age = 0.0
@@ -67,14 +75,23 @@ func advance(delta: float, ready_to_fire: bool, camera: Camera3D, state: Diction
 		camera.get_parent().shot_impulse(side, strength)
 		var origin := camera.global_position
 		var query := PhysicsRayQueryParameters3D.create(origin, origin - camera.global_basis.z * 85.0, 1)
+		var token_query := PhysicsRayQueryParameters3D.create(origin, query.to, Orbit.LAYER)
+		token_query.collide_with_areas = true
+		token_query.collide_with_bodies = false
 		var hit := camera.get_world_3d().direct_space_state.intersect_ray(query)
-		if not hit.is_empty():
+		if not hit.is_empty():token_query.to = hit.position
+		var token := camera.get_world_3d().direct_space_state.intersect_ray(token_query)
+		if not token.is_empty() and token.collider is Orbit:
+			token.collider.pulse()
+		elif not hit.is_empty():
 			_impact(hit)
 	lamp.visible = age < 0.048
 	lamp.light_energy = 4.2 * exp(-age * 65.0)
 	# A sharp initial rise, a small undershoot, then a settled grip.
-	var pulse := exp(-age * 17.0) * cos(age * 26.0) * strength
-	kick = Vector3(0.103, side * 0.021, -side * 0.047) * pulse * (0.24 + 0.76 * state.shake)
+	var lift := (1.0 - exp(-age*68.0)) * exp(-age*11.0)
+	var settle := smoothstep(.055,.15,age)*(1.-smoothstep(.15,.34,age))
+	var pulse := (1.72*lift - .38*settle + .16*exp(-age*52.))*strength
+	kick = Vector3(.128, side*.027, -.032-side*.037) * pulse * (0.24 + 0.76 * state.shake)
 
 func _impact(hit: Dictionary) -> void:
 	var surface: String = hit.collider.get_meta(&"surface", "concrete")

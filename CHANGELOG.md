@@ -1,5 +1,12 @@
 # Release history
 
+## 1.4.0 — Orbit tokens and game audio
+
+* Add optional moving rings at reception and bay 02.
+* Mix a synthetic transient with the existing EC-7 sound. Add an independent volume control and a master limiter.
+* Change the first-person animation and blend room reflections across the depot.
+* See the [recording and tests](reports/orbit.md).
+
 ## 1.3.22 — Beyond the south wall
 
 * Three trees with sparse branches break up the line of alders.

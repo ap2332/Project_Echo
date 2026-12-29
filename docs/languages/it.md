@@ -1,8 +1,12 @@
 # PROJECT ECHO · Il terminal dopo la pioggia
 
-[English](../../README.md) · [Italiano](./it.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
+[English](../../README.md) · [Italiano](./it.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+
+[▶ Video di gioco con audio e anelli mobili · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
+
+**Settings → Input → Orbit tokens** · **Audio → EC-7 pulse**
 
 [▶ Rami e finestre della fabbrica oltre il muro sud · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
@@ -46,7 +50,7 @@
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 
-Fai clic con il tasto sinistro per sparare con EC-7. Regola il volume in Equipment e il movimento in Camera shake. I colpi non causano danni.
+Fai clic con il tasto sinistro per sparare con EC-7. Regola il volume in EC-7 pulse e il movimento in Camera shake. I colpi non causano danni.
 
 [![Guarda il video completo](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

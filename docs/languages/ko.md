@@ -1,8 +1,12 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+
+[▶ 사운드와 움직이는 링이 있는 플레이 영상 · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
+
+**Settings → Input → Orbit tokens** · **Audio → EC-7 pulse**
 
 [▶ 남쪽 담장 너머의 나뭇가지와 공장 창문 · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
@@ -46,7 +50,7 @@
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 
-마우스 왼쪽 버튼으로 EC-7을 한 발씩 발사합니다. 발사음은 Equipment에서, 카메라 흔들림은 Camera shake에서 조절합니다. 피해는 발생하지 않습니다.
+마우스 왼쪽 버튼으로 EC-7을 한 발씩 발사합니다. 발사음은 EC-7 pulse에서, 카메라 흔들림은 Camera shake에서 조절합니다. 피해는 발생하지 않습니다.
 
 [![전체 플레이 영상 보기](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

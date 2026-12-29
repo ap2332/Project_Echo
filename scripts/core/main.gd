@@ -9,6 +9,8 @@ var rendering := preload("res://scripts/rendering/quality.gd").new()
 @onready var lens=$Film/Lens
 var gear:Node3D
 var state:="menu"
+var tokens: Array[Area3D] = []
+var arcade := false
 var metrics:=false
 var counter:=0.
 
@@ -16,6 +18,11 @@ func _ready() -> void:
 	preload("res://scripts/rendering/bridge.gd").fit(site.get_node("Transfer_Bridge"))
 	preload("res://scripts/rendering/packing.gd").new().fit(site)
 	get_tree().auto_accept_quit=false
+	for point in [Vector3(-22.74,1.4,18.4),Vector3(23.,1.48,9.65),Vector3(23.,1.36,22.3)]:
+		var token := preload("res://scripts/rendering/orbit.gd").new()
+		token.position = point
+		site.add_child(token)
+		tokens.append(token)
 	add_child(sound)
 	sound.process_mode=Node.PROCESS_MODE_PAUSABLE
 	sound.setup(site)
@@ -34,6 +41,9 @@ func _ready() -> void:
 	command("menu")
 
 func configure(values:Dictionary) -> void:
+	arcade = values.get("orbit_tokens",false)
+	for token in tokens:
+		token.enable(arcade and state in ["playing","paused"])
 	exposure.enabled=values.auto_exposure
 	lens.material.set_shader_parameter("blur",values.motion_blur)
 	player.configure(values)
@@ -51,6 +61,7 @@ func command(action:String) -> void:
 			player.set_torch(false)
 			player.teleport_to(Vector3(-12,-.11,21),Vector3(-29,2.65,8))
 			player.camera.fov=56.
+			for token in tokens:token.enable(false)
 			gear.shot.reset()
 			gear.hide()
 			lens.hide()
@@ -60,6 +71,9 @@ func command(action:String) -> void:
 			for fixture in get_tree().get_nodes_in_group("echo_fixtures"):fixture.reset_fixture()
 			player.teleport_to(Vector3(-22.74,-.09,23.61),Vector3(-22.74,1.63,9.))
 			player.set_torch(false)
+			for token in tokens:
+				token.enable(false)
+				token.enable(arcade)
 			gear.reset_gear()
 			gear.show()
 			command("resume")

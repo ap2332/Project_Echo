@@ -1,8 +1,12 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+
+[▶ ध्वनि और गतिशील छल्लों के साथ गेमप्ले · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
+
+**Settings → Input → Orbit tokens** · **Audio → EC-7 pulse**
 
 [▶ दक्षिणी दीवार के पार शाखाएँ और कारखाने की खिड़कियाँ · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
@@ -46,7 +50,7 @@
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 
-EC-7 से एक बार गोली चलाने के लिए बायाँ क्लिक करें। Equipment से आवाज़ और Camera shake से कैमरे का कंपन बदलें। गोली से कोई नुकसान नहीं होता।
+EC-7 से एक बार गोली चलाने के लिए बायाँ क्लिक करें। EC-7 pulse से आवाज़ और Camera shake से कैमरे का कंपन बदलें। गोली से कोई नुकसान नहीं होता।
 
 [![पूरा वीडियो देखें](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

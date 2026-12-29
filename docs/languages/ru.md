@@ -1,8 +1,12 @@
 # PROJECT ECHO · Грузовой терминал после дождя
 
-[English](../../README.md) · [Русский](./ru.md) · [v1.3.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.3.22)
+[English](../../README.md) · [Русский](./ru.md) · [v1.4.0](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.0)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.3.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.0-linux-x86_64.zip)
+
+[▶ Запись игры со звуком и движущимися кольцами · 1.4.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.0/screenshots/Orbit.mp4)
+
+**Settings → Input → Orbit tokens** · **Audio → EC-7 pulse**
 
 [▶ Ветки и окна завода за южной стеной · 1.3.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.22/screenshots/MillComparison.mp4)
 
@@ -46,7 +50,7 @@
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
 
-Нажмите левую кнопку мыши для одиночного выстрела из EC-7. Громкость регулируется в Equipment, а дрожание камеры в Camera shake. Выстрелы не наносят урона.
+Нажмите левую кнопку мыши для одиночного выстрела из EC-7. Громкость регулируется в EC-7 pulse, а дрожание камеры в Camera shake. Выстрелы не наносят урона.
 
 [![Смотреть полное видео](../../screenshots/Preview.gif)](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.2.0+models.1/screenshots/Walkthrough.mp4)
 

@@ -30,7 +30,7 @@ func run():
 	await ticks(2)
 	verify("single report and flash", shot.count == 1 and shot.lamp.visible)
 	verify("impact and kick", shot.impacts.size() == 1 and shot.kick.x > 0)
-	verify("equipment bus",shot.voices[0].bus == &"Equipment")
+	verify("pulse bus",shot.voices[0].bus == &"Pulse")
 	await ticks(30)
 	Input.action_release("fire")
 	verify("held input and recovery",shot.count == 1 and not shot.lamp.visible and shot.kick.length()<.001)

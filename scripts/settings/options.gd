@@ -8,10 +8,11 @@ const TABS := {
 	"Display": ["display_mode", "resolution", "vsync", "fps_limit"],
 	"Graphics": ["preset", "scale", "aa", "upscaling", "shadows", "gi", "reflect", "fog", "ssao", "ssil"],
 	"Camera": ["fov", "camera_shake", "bodycam", "auto_exposure", "distortion", "vignette", "aberration", "grain", "motion_blur"],
-	"Input": ["mouse_sensitivity", "invert_y", "toggle_crouch", "toggle_sprint", "bindings"],
-	"Audio": ["master_volume", "environment_volume", "footsteps_volume", "equipment_volume", "ui_volume"]
+	"Input": ["orbit_tokens", "mouse_sensitivity", "invert_y", "toggle_crouch", "toggle_sprint", "bindings"],
+	"Audio": ["master_volume", "environment_volume", "footsteps_volume", "equipment_volume", "pulse_volume", "ui_volume"]
 }
 const LABELS := {
+	"orbit_tokens": "Orbit tokens", "pulse_volume": "EC-7 pulse",
 	"display_mode": "Display mode", "resolution": "Resolution", "vsync": "VSync",
 	"fps_limit": "Frame rate limit", "preset": "Graphics preset", "scale": "Render scale",
 	"aa": "Anti-aliasing", "upscaling": "Upscaling", "shadows": "Shadow quality",
@@ -27,6 +28,8 @@ const LABELS := {
 	"equipment_volume": "Equipment", "ui_volume": "Menu sounds"
 }
 const HINTS := {
+	"orbit_tokens": "Show moving rings outside reception and at bay 02. They change color on contact.",
+	"pulse_volume": "Set the volume of the fictional EC-7 pulse.",
 	"display_mode": "Fullscreen uses the current monitor at its native desktop resolution.",
 	"resolution": "Set the window size. Render scale changes the resolution of the 3D scene.",
 	"vsync": "Synchronize frames with your display to reduce tearing.",
@@ -58,7 +61,7 @@ const HINTS := {
 	"master_volume": "Adjust the level of all sounds.",
 	"environment_volume": "Adjust the wind, dripping water and distant machinery.",
 	"footsteps_volume": "Adjust the level of your footsteps.",
-	"equipment_volume": "Adjust the EC-7 report, flashlight and gear sounds.",
+	"equipment_volume": "Adjust the flashlight and gear sounds.",
 	"ui_volume": "Adjust menu selection sounds."
 }
 const LEVELS := ["Off", "Medium", "High", "Ultra"]

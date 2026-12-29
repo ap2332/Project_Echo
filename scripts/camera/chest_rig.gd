@@ -162,8 +162,8 @@ func update_mount(delta: float, player: CharacterBody3D, pitch: float, look: Vec
 	)
 	shot_age += delta
 	var t := shot_age * _shot_rate
-	var kick := exp(-t * 11.0) * sin(t * 25.0)
-	var twist := exp(-t * 10.0) * sin(t * 21.0)
+	var kick := exp(-t * 9.8) * sin(t * 24.0)
+	var twist := exp(-t * 8.9) * sin(t * 18.0)
 	rotation += shot_rotation * Vector3(kick, kick, twist) * shake
 	_update_projection(zoom)
 	if flashlight.visible:

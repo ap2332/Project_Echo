@@ -28,7 +28,7 @@ static func defaults() -> Dictionary:
 		"invert_y": false, "toggle_crouch": false, "toggle_sprint": false,
 		"distortion": 0.55, "vignette": 0.4, "aberration": 0.3, "grain": 0.30, "motion_blur": 0.55,
 		"master_volume": 0.8, "environment_volume": 0.85, "footsteps_volume": 0.8,
-		"equipment_volume": 0.85, "ui_volume": 0.65, "bindings": Bindings.defaults()
+		"orbit_tokens": false, "pulse_volume": 0.85, "equipment_volume": 0.85, "ui_volume": 0.65, "bindings": Bindings.defaults()
 	}
 	values.merge(Presets.LEVELS[Presets.default_index()])
 	return values

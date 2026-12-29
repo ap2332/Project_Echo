@@ -6,14 +6,18 @@ var beds: Array[AudioStreamPlayer] = []
 var cursor := 0
 var reverb := AudioEffectReverb.new()
 var click := AudioStreamPlayer.new()
-const BUSES := ["Environment","Footsteps","Interaction","Equipment","UI"]
+const BUSES := ["Pulse","Environment","Footsteps","Interaction","Equipment","UI"]
 
 func setup(site: Node) -> void:
+	var ceiling := AudioEffectHardLimiter.new()
+	ceiling.ceiling_db = -2.5
+	ceiling.release = .12
+	AudioServer.add_bus_effect(0,ceiling)
 	for label in BUSES:
 		if AudioServer.get_bus_index(label)<0:
 			AudioServer.add_bus()
 			AudioServer.set_bus_name(AudioServer.bus_count-1,label)
-		if label in ["Footsteps","Interaction","Equipment"]:
+		if label in ["Pulse","Footsteps","Interaction","Equipment"]:
 			AudioServer.add_bus_effect(AudioServer.get_bus_index(label),reverb)
 	for key in ["open","close","switch","power","torch","gear","ui","blocked"]:
 		clips[key]=load("res://assets/audio/"+key+".wav")
@@ -55,8 +59,9 @@ func loop_clip(key:String) -> AudioStreamOggVorbis:
 	return clip
 
 func configure(opts:Dictionary) -> void:
-	for bus in ["Master","Environment","Footsteps","Equipment","UI"]:
-		var gain:float=opts[bus.to_lower()+"_volume"]
+	for bus in ["Master","Pulse","Environment","Footsteps","Equipment","UI"]:
+		var gain:float=opts.get(bus.to_lower()+"_volume",.85)
+		AudioServer.set_bus_mute(AudioServer.get_bus_index(bus),gain <= 0.)
 		AudioServer.set_bus_volume_db(AudioServer.get_bus_index(bus),linear_to_db(maxf(.00001,gain)))
 
 func step(surface:String,pos:Vector3,db:float) -> void:
@@ -83,7 +88,9 @@ func update(p:Vector3,dt:float) -> void:
 	elif absf(p.x+13.73)<2.5 and absf(p.z-42.44)<2.15:room=1
 	var blend:=1.-exp(-3.*dt)
 	reverb.room_size=lerpf(reverb.room_size,[.15,.31,.56,.68,.93][room],blend)
-	reverb.wet=lerpf(reverb.wet,[.035,.16,.26,.31,.43][room],blend)
+	reverb.predelay_msec=lerpf(reverb.predelay_msec,[34.,8.,14.,17.,26.][room],blend)
+	reverb.damping=lerpf(reverb.damping,[.83,.66,.49,.51,.36][room],blend)
+	reverb.wet=lerpf(reverb.wet,[.028,.115,.18,.22,.32][room],blend)
 	for i in 2:
 		beds[i].volume_db=lerpf(beds[i].volume_db,-14. if (room==0)==(i==0) else -34.,blend)
 

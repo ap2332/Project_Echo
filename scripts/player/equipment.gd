@@ -279,7 +279,10 @@ func _pose(delta: float, state: Dictionary) -> void:
 	rot = rot.lerp(Vector3(-1.07, 0.51, -0.19), wall_response)
 	pos.y -= 0.68 * retract
 	rot.x -= 0.55 * retract
-	pos.z += shot.kick.x * 0.55
+	# A delayed dip gives the first-person model a separate settling motion.
+	var follow := sin(shot.age*18.)*exp(-shot.age*9.)*shot.strength*sway
+	pos += Vector3(-.017*follow, .026*follow, shot.kick.x*.46)
+	rot.z -= .052*follow
 	rot += shot.kick
 	hands.position = pos
 	hands.rotation = rot
