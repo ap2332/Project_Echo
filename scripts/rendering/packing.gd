@@ -13,6 +13,7 @@ var _rng := RandomNumberGenerator.new()
 func fit(site: Node3D) -> void:
 	preload("res://scripts/rendering/mill.gd").new().fit(site)
 	preload("res://scripts/rendering/render_loss.gd").new().fit(site)
+	preload("res://scripts/rendering/plaster_flakes.gd").new().fit(site)
 	preload("res://scripts/rendering/tread_edges.gd").new().fit(site)
 	preload("res://scripts/rendering/slab_edge.gd").new().fit(site)
 	_rng.seed = 746151

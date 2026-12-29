@@ -7,7 +7,7 @@ import numpy as np
 
 from grain_motion import frames, track
 
-PAIRS = {("1412", "1413"): "mortar", ("1413", "1414"): "lime"}
+PAIRS = {("1412", "1413"): "mortar", ("1413", "1414"): "lime", ("1414", "1415"): "flake"}
 
 
 def tiles(image):

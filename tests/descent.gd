@@ -43,4 +43,24 @@ func record() -> void:
 		OS.delay_msec(400)
 		quit()
 		return
+	if "--inspect-plaster" in OS.get_cmdline_user_args():
+		await inspect_plaster(game)
 	game.shutdown()
+
+
+func inspect_plaster(game: Node) -> void:
+	# Isolate the construction after the timed run. Orient the camera along +X.
+	game.process_mode = Node.PROCESS_MODE_DISABLED
+	game.player.hide()
+	game.lens.hide()
+	var cam: Camera3D = game.player.camera
+	cam.top_level = true
+	cam.rotation_degrees = Vector3(0.,-90.,0.)
+	cam.fov = 60.
+	var skin: MeshInstance3D = game.site.get_node("LoosePlaster")
+	print("Flake mesh triangles ",skin.mesh.get_faces().size()/3)
+	for i in 46:
+		var offset := smoothstep(0.,1.,clampf((i-8.)/29.,0.,1.))
+		cam.global_position = Vector3(-21.15,5.35,-8.92+1.12*offset)
+		skin.visible = i >= 4 and i < 42
+		await process_frame

@@ -33,7 +33,7 @@ if __name__ == "__main__":
     pair = tuple(args.pair)
     names = {("149", "1410"): "mineral", ("1410", "1411"): "seepage",
              ("1411", "1412"): "aggregate", ("1412", "1413"): "mortar",
-             ("1413", "1414"): "lime"}
+             ("1413", "1414"): "lime", ("1414", "1415"): "flake"}
     if pair not in names:
         parser.error("No registered measurement set for this pair")
     if args.reference:

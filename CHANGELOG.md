@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.15 — Loose plaster
+
+* Add chipped plaster edges to the upper stair wall.
+* Add a separate camera slide to inspect depth.
+* See the [matched recordings and frame times](reports/flake.md).
+
 ## 1.4.14 — Light on the stair wall
 
 * Remove the extra shadow from the missing coat of plaster.

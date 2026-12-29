@@ -1,10 +1,12 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.14)
+[English](../../README.md) · [Español](./es.md) · [v1.4.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.15)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Bordes de yeso levantados · 1.4.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.15/screenshots/FlakeComparison.mp4)
 
 [▶ Luz reflejada en la escalera · 1.4.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.14/screenshots/LimeComparison.mp4)
 

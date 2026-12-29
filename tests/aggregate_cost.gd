@@ -22,26 +22,35 @@ func run() -> void:
 	cam.fov = 75.
 	game.site.get_node("Weather/Overcast").camera_attributes.exposure_multiplier = 1.20786
 	var inputs := OS.get_cmdline_user_args()
-	var current: Shader = preload("res://shaders/materials/field_surface.gdshader")
-	var previous := Shader.new()
-	previous.code = FileAccess.get_file_as_string(inputs[0]).replace('#include "glass_soil.gdshaderinc"', FileAccess.get_file_as_string("res://shaders/materials/glass_soil.gdshaderinc"))
+	var flakes: MeshInstance3D = game.site.get_node_or_null("LoosePlaster")
+	var mesh_test := inputs[0] == "--flakes"
 	var materials: Array[ShaderMaterial] = []
-	for instance in game.site.find_children("*", "MeshInstance3D", true, false):
-		if not instance.mesh:
-			continue
-		for surface in instance.mesh.get_surface_count():
-			var material: Material = instance.get_active_material(surface)
-			if material is ShaderMaterial and material.shader == current and material not in materials:
-				materials.append(material)
-	print("Shared materials: ", materials.size())
-	if materials.is_empty():
-		quit(1)
-		return
+	var previous := Shader.new()
+	var current: Shader = preload("res://shaders/materials/field_surface.gdshader")
+	if mesh_test:
+		if not flakes:
+			quit(1)
+			return
+	else:
+		previous.code = FileAccess.get_file_as_string(inputs[0]).replace('#include "glass_soil.gdshaderinc"', FileAccess.get_file_as_string("res://shaders/materials/glass_soil.gdshaderinc"))
+		for instance in game.site.find_children("*", "MeshInstance3D", true, false):
+			if not instance.mesh:
+				continue
+			for surface in instance.mesh.get_surface_count():
+				var material: Material = instance.get_active_material(surface)
+				if material is ShaderMaterial and material.shader == current and material not in materials:
+					materials.append(material)
+		print("Shared materials: ", materials.size())
+		if materials.is_empty():
+			quit(1)
+			return
 	var file := FileAccess.open(inputs[1], FileAccess.WRITE)
 	file.store_line("block,variant,sample,wall_ms,primitives,draw_calls")
 	for block in 5:
 		var order: String = ["BA", "AB", "BA", "BA", "AB"][block]
 		for variant in order:
+			if mesh_test:
+				flakes.visible = variant == "B"
 			for material in materials:
 				material.shader = previous if variant == "A" else current
 			for i in 5:
@@ -53,7 +62,7 @@ func run() -> void:
 				var calls := RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME)
 				file.store_line("%d,%s,%d,%.3f,%d,%d" % [block, variant, i, ms, primitives, calls])
 				file.flush()
-			if block == 0:
+			if block == (4 if mesh_test else 0):
 				root.get_texture().get_image().save_png(inputs[1]+"."+variant+".png")
 	file.close()
 	game.sound.shutdown()

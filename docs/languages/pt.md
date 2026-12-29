@@ -1,10 +1,12 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.4.14](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.14)
+[English](../../README.md) · [Português](./pt.md) · [v1.4.15](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.15)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.14-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.15-linux-x86_64.zip)
 
 Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.sh`. O som pode atrasar. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Bordas de reboco soltas · 1.4.15 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.15/screenshots/FlakeComparison.mp4)
 
 [▶ Luz refletida na escada · 1.4.14 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.14/screenshots/LimeComparison.mp4)
 
