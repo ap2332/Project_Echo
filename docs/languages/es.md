@@ -1,10 +1,12 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.21](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.21)
+[English](../../README.md) · [Español](./es.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.21-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Luz de trabajo en la escalera · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
 [▶ Luz en la barandilla · 1.4.21 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.21/screenshots/RailReturnComparison.mp4)
 

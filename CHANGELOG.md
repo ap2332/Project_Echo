@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.22 — Stair work light
+
+* Add a lamp with a metal guard to the east wall.
+* Use a short beam to light the damaged paint below the lamp.
+* See the [matched recordings and frame times](reports/work_light.md).
+
 ## 1.4.21 — Light on the rails
 
 * Apply the plaster texture only above the landing.

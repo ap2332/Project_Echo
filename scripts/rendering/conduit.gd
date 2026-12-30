@@ -50,6 +50,7 @@ func fit(site: Node3D) -> void:
 			var p := Vector3(lerpf(span.x,span.y,t),2.65-4.*span.z*t*(1.-t),Z-.038)
 			_rod(last,p,.015,RUBBER)
 			last = p
+	_work_lamp()
 	_batch.index()
 	var run := MeshInstance3D.new()
 	run.name = "StairServices"
@@ -57,6 +58,43 @@ func fit(site: Node3D) -> void:
 	run.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
 	run.visibility_range_end = 25.
 	site.add_child(run)
+	# Short cone aimed down the inside of the wall. The plane of the wall
+	# stops the visible pool before the office behind it.
+	var light := SpotLight3D.new()
+	light.name = "WorkLight"
+	light.position = Vector3(-20.375,2.211,-4.76)
+	light.rotation_degrees = Vector3(-48,-90,0)
+	light.light_color = Color(1.,.738,.46)
+	light.light_energy = 3.6
+	light.spot_range = 2.32
+	light.spot_angle = 53.
+	light.spot_attenuation = .68
+	light.shadow_enabled = true
+	light.set_meta("casts_shadow",true)
+	light.shadow_bias = .045
+	light.distance_fade_enabled = true
+	light.distance_fade_begin = 12.
+	light.distance_fade_length = 4.
+	run.add_child(light)
+
+
+func _work_lamp() -> void:
+	# East wall at x = -20.075. Keep the assembly outside the handrail.
+	const Z_LAMP := -4.76
+	var p := Vector3(-20.25,2.42,Z_LAMP)
+	_box(p+Vector3(.148,0,0),Vector3(.067,.46,.33),STEEL)
+	_box(p+Vector3(.063,0,0),Vector3(.14,.35,.22),RUBBER)
+	_box(p,Vector3(.205,.289,.24),Color(1.,.78,.39))
+	for sign_y: float in [-1.,1.]:
+		_box(p+Vector3(-.025,.166*sign_y,0),Vector3(.294,.058,.318),CLIP)
+	for dz: float in [-.118,0.,.118]:
+		_rod(p+Vector3(-.129,-.15,dz),p+Vector3(-.129,.15,dz),.009,STEEL)
+	for dy: float in [-.079,.062]:
+		_box(p+Vector3(-.129,dy,0),Vector3(.017,.016,.286),STEEL)
+	for side: float in [-1.,1.]:
+		_rod(p+Vector3(-.022,-.15,.136*side),p+Vector3(-.022,.15,.136*side),.01,STEEL)
+	_rod(Vector3(-20.11,2.63,Z_LAMP),Vector3(-20.11,3.16,Z_LAMP),.019,STEEL)
+	_box(Vector3(-20.11,2.94,Z_LAMP),Vector3(.09,.04,.073),CLIP)
 
 
 func _box(at: Vector3,size: Vector3,tint: Color) -> void:
