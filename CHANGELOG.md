@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.25 — Lobby daylight
+
+* Use the position of the camera and the entrance windows to calculate reflections on the lobby floor.
+* Add two areas of direct sunlight below the side windows.
+* See the [matched recordings and frame times](reports/lobby_light.md).
+
 ## 1.4.24 — Broken beam edge
 
 * Change the profile of the beam below the landing and darken its underside.

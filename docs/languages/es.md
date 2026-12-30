@@ -1,15 +1,17 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
+[English](../../README.md) · [Español](./es.md) · [v1.4.25](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.25)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
 
-[▶ Borde dañado de la viga · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
+[▶ Luz natural en el vestíbulo · 1.4.25 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.25/screenshots/LobbyLightComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.24 · MP4</summary>
+
+[▶ Borde dañado de la viga · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 [▶ Restos de yeso · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 

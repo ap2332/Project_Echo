@@ -192,6 +192,43 @@ void fragment() {
         gloss=.89;
         normal_weight=.67;
     }
+    // Reception slab. Project the reflected view ray onto the south glazing.
+    // The wet polish blurs the frame edges more than the floor texture.
+    if (family==7 && axis.y>.96 && abs(world.y)<.01 && world.z>-.8 &&
+            world.z<11. && abs(world.x+22.)<5.) {
+        float lateral_m = abs(world.x+22.);
+        float hall = smoothstep(-.8,1.8,world.z) *
+            (1.-smoothstep(4.45,5.,lateral_m));
+        float portal = mix(1.-smoothstep(2.1,2.54,lateral_m),1.,smoothstep(1.7,2.,world.z));
+        float fade = hall*portal;
+        float polish = smoothstep(.29,.73,.57*age.b+.43*grit.g);
+        paint *= mix(vec3(1.),vec3(.42,.52,.64),fade);
+        gloss += fade*(.11-.24*polish);
+        vec3 ray = world-CAMERA_POSITION_WORLD;
+        if (ray.z>.05) {
+            float travel = (11.-world.z)/ray.z;
+            vec2 glass_uv = vec2(world.x+22.,world.y)+travel*vec2(ray.x,-ray.y);
+            glass_uv += (grit.rg-.5)*.32;
+            float u = abs(glass_uv.x);
+            float spread = .18+.56*(1.-polish)+.035*(11.-world.z);
+            float entry = min(1.51-u,min(glass_uv.y,2.56-glass_uv.y));
+            float bay = abs(u-3.35);
+            float ribbon = min(1.19-bay,min(glass_uv.y-.68,2.72-glass_uv.y));
+            float glazing = smoothstep(-spread,spread,max(entry,ribbon));
+            float bar = max(.0,1.-bay/spread)*smoothstep(1.7,2.25,u);
+            float sky = smoothstep(.45,1.92,glass_uv.y);
+            vec3 yard = mix(vec3(.56,.34,.151),vec3(.108,.245,.456),sky);
+            EMISSION += yard*ao*fade*glazing*(1.-.26*bar)*(.23+.77*polish);
+        }
+        // Fixed DiffuseSun direction from Calder. Grazing strips below the
+        // two high sills reach the slab beside the recessed entrance mat.
+        float run = 11.-world.z;
+        float across = abs(abs(world.x+22.+run*.5095)-3.35);
+        float height = run*1.545;
+        float gap = min(min(height-.68,2.72-height),1.19-across);
+        gap = min(gap,min(abs(height-2.27)-.022,across-.027));
+        EMISSION += paint*ao*vec3(3.4,2.68,1.89)*smoothstep(-.056,.056,gap)*fade;
+    }
     // Forklift arcs, concentrated near the loading doors and broken by old concrete.
     if(family==7 && world.x>2. && world.x<44. && world.z<11. && axis.y>.9){
         vec2 q=world.xz-vec2(18.68,4.4);

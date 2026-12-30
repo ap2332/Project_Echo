@@ -1,15 +1,17 @@
 # PROJECT ECHO · Terminal seusai hujan
 
-[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
+[English](../../README.md) · [Bahasa Indonesia](./id.md) · [v1.4.25](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.25)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-linux-x86_64.zip)
 
 Jika suara terputus di Linux dengan PulseAudio, coba `PULSE_LATENCY_MSEC=160 sh Play.sh`. Suara mungkin tertunda. [Hasil pengujian](../../reports/linux148/trials/README.md)
 
-[▶ Tepi balok yang rusak · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
+[▶ Cahaya alami di lobi · 1.4.25 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.25/screenshots/LobbyLightComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.24 · MP4</summary>
+
+[▶ Tepi balok yang rusak · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 [▶ Serpihan plester di kaki tangga · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 

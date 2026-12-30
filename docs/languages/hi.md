@@ -1,15 +1,17 @@
 # PROJECT ECHO · बारिश के बाद माल टर्मिनल
 
-[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
+[English](../../README.md) · [हिन्दी](./hi.md) · [v1.4.25](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.25)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.25-linux-x86_64.zip)
 
 Linux पर PulseAudio में आवाज़ कटे तो `PULSE_LATENCY_MSEC=160 sh Play.sh` चलाकर देखें। आवाज़ में देरी हो सकती है। [परीक्षण के परिणाम](../../reports/linux148/trials/README.md)
 
-[▶ बीम का टूटा किनारा · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
+[▶ लॉबी में प्राकृतिक रोशनी · 1.4.25 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.25/screenshots/LobbyLightComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.24 · MP4</summary>
+
+[▶ बीम का टूटा किनारा · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 [▶ सीढ़ियों पर गिरे प्लास्टर के टुकड़े · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 
