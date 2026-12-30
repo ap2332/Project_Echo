@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.24 — Broken beam edge
+
+* Change the profile of the beam below the landing and darken its underside.
+* Record the intervals before, during and after each draw in the stair test.
+* See the [matched recordings and frame times](reports/beam_edge.md).
+
 ## 1.4.23 — Fallen plaster
 
 * Add broken plaster below the water stains and small flakes along the threshold.

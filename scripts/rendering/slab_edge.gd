@@ -1,5 +1,5 @@
 extends RefCounted
-## A thin cement repair coat around the exposed stair opening.
+## Cement facing and the fractured lower edge of the stair opening.
 ## The existing slab, navigation and lightmap geometry stay intact.
 var _tool := SurfaceTool.new()
 var _noise := FastNoiseLite.new()
@@ -42,13 +42,23 @@ func _run(origin: Vector3, along: Vector3, span: float, start: float) -> void:
 		var lip := .032+.001*grit
 		var bottom := .284-.035*loss+(.002+.010*loss)*grit
 		var inset := .029-.021*loss
+		# A remnant of the deeper perimeter beam wraps the west corner.
+		# Leave the middle broken away. The shorter east stub ends at the post.
+		var seam := x+.044*grit+.087*_noise.get_noise_2d(x*4.,8.)
+		var west := smoothstep(3.68,4.34,seam)*(1.-smoothstep(6.93,7.41,seam))
+		var east := smoothstep(8.31,8.59,seam)*(1.-smoothstep(9.02,9.48,seam))
+		var split := 1.-smoothstep(.028,.18,absf(seam-5.32))
+		var depth := west*(.254-.132*split)+east*.117
+		depth *= clampf(.88+.17*grit+.31*_noise.get_noise_2d(x*3.,5.),.51,1.21)
+		bottom += depth
+		var under := .085+depth*.61
 		var p := origin+along*u
 		var row := PackedVector3Array([p+inward*.002+Vector3.DOWN*.001,
 			p+inward*lip+Vector3.DOWN*.016,
 			p+inward*(lip-.003)+Vector3.DOWN*(bottom-.064-.021*grit),
 			p+inward*inset+Vector3.DOWN*(bottom-.009),
 			p+inward*.002+Vector3.DOWN*bottom,
-			p-inward*.085+Vector3.DOWN*.244])
+			p-inward*under+Vector3.DOWN*.244])
 		if i>0:
 			for k in range(5):
 				_tri(last[k],row[k],row[k+1],inward,along,start,origin)

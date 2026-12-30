@@ -23,6 +23,14 @@ void fragment() {
     base *= mix(vec3(1.),vec3(.54,.47,.38),peel)+.32*rim;
     float edge = smoothstep(.216,.295,UV.y);
     float occlusion = 1.-.35*edge-.21*wash;
+    // The lower fracture exposes coarse aggregate. Keep the underside
+    // dark where it meets the slab, with a thin rim of dry cement.
+    float broken = smoothstep(.253,.323,UV.y+.032*(pits.b-.5));
+    float shell = smoothstep(.345,.48,pits.g*.6+leaks.r*.4);
+    vec3 core = mix(vec3(.08,.061,.051),vec3(.28,.237,.18),shell);
+    base = mix(base,core*(.52+mineral)*(.46+.97*pits.r),broken);
+    float recess = 1.-smoothstep(-.16,.002,UV2.x);
+    occlusion *= (1.-.71*recess)*(1.-.33*broken);
     ALBEDO = base*occlusion;
     ROUGHNESS = mix(.66,.95,chip)-.23*wash;
     SPECULAR = .24;
@@ -31,4 +39,9 @@ void fragment() {
     vec3 n = mat3(INV_VIEW_MATRIX)*NORMAL;
     float facing = clamp(.56+.44*n.y-.21*n.z,0.,1.);
     EMISSION = vec3(.32,.54,.77)*base*occlusion*reach*facing;
+    // Scattered window light reaches the vertical fracture. The underside
+    // stays in shade. Vary the return with the grain of the exposed cement.
+    float face = 1.-smoothstep(.24,.88,abs(n.y));
+    float indirect = face*broken*(1.-recess)*(.35+.92*pits.g);
+    EMISSION += vec3(.146,.213,.29)*core*indirect*(.46+mineral.g);
 }

@@ -1,15 +1,17 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出現斷音，可試用 `PULSE_LATENCY_MSEC=160 sh Play.sh`。這可能增加聲音延遲。 [測試結果](../../reports/linux148/trials/README.md)
 
-[▶ 樓梯口的灰泥碎塊 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+[▶ 樓梯平台下的破損梁緣 · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+
+[▶ 樓梯口的灰泥碎塊 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 
 [▶ 樓梯間工作燈 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 

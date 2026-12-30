@@ -1,15 +1,17 @@
 # PROJECT ECHO · Das Frachtterminal nach dem Regen
 
-[English](../../README.md) · [Deutsch](./de.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
+[English](../../README.md) · [Deutsch](./de.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
 
 Bei Tonaussetzern unter Linux mit PulseAudio testen Sie `PULSE_LATENCY_MSEC=160 sh Play.sh`. Der Ton kann sich verzögern. [Testergebnisse](../../reports/linux148/trials/README.md)
 
-[▶ Putzreste am Treppenfuß · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+[▶ Beschädigte Balkenkante · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+
+[▶ Putzreste am Treppenfuß · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 
 [▶ Arbeitsleuchte im Treppenhaus · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 

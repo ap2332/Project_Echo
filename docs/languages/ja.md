@@ -1,15 +1,17 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
+[English](../../README.md) · [日本語](./ja.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
 
 Linux の PulseAudio で音が途切れる場合は `PULSE_LATENCY_MSEC=160 sh Play.sh`を試してください。音が遅れる場合があります。 [テスト結果](../../reports/linux148/trials/README.md)
 
-[▶ 階段下の剥がれた壁材 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+[▶ 階段の踊り場下の欠けた梁 · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+
+[▶ 階段下の剥がれた壁材 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 
 [▶ 階段の作業灯 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 

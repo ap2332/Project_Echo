@@ -1,15 +1,17 @@
 # PROJECT ECHO · Le terminal après la pluie
 
-[English](../../README.md) · [Français](./fr.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
+[English](../../README.md) · [Français](./fr.md) · [v1.4.24](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.24)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.24-linux-x86_64.zip)
 
 Si le son se coupe sous Linux avec PulseAudio, essayez `PULSE_LATENCY_MSEC=160 sh Play.sh`. Le son peut être décalé. [Résultats](../../reports/linux148/trials/README.md)
 
-[▶ Éclats de plâtre · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+[▶ Bord endommagé de la poutre · 1.4.24 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.24/screenshots/BeamEdgeComparison.mp4)
 
 <details>
-<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
+<summary>▶ 1.3.0 – 1.4.23 · MP4</summary>
+
+[▶ Éclats de plâtre · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
 
 [▶ Lampe de travail dans l’escalier · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 

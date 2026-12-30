@@ -19,6 +19,13 @@ func _initialize() -> void:
 	var idx: PackedInt32Array = data[Mesh.ARRAY_INDEX]
 	var uv: PackedVector2Array = data[Mesh.ARRAY_TEX_UV]
 	assert(idx.size() == 18000)
+	var low := 3.4
+	for point in v:
+		low = minf(low, point.y)
+		assert(point.y > 2.79 and point.y < 3.4)
+		if point.y < 3.07:
+			assert(point.z > -5.58 and point.z < -2.9)
+	assert(low < 2.91)
 	for i in range(0,idx.size(),3):
 		var a := v[idx[i]]
 		var b := v[idx[i+1]]
@@ -32,8 +39,8 @@ func _initialize() -> void:
 			assert(normal.y < 0.)
 		else:
 			assert(normal.dot(inward) > 0.)
-		assert(a.y < 3.4 and a.y > 3.07 and a.z >= -9.001 and a.z < -2.9)
-		assert(absf(a.x+23.) < 1.59)
+		assert(a.y < 3.4 and a.z >= -9.001 and a.z < -2.73)
+		assert(absf(a.x+23.) < 1.78)
 	print("6000 triangles, inward faces on three sides, no duplicate mesh")
 	site.free()
 	quit()
