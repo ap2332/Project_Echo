@@ -1,10 +1,15 @@
 # PROJECT ECHO · محطة الشحن بعد المطر
 
-[English](../../README.md) · [العربية](./ar.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [العربية](./ar.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 إذا انقطع الصوت في لينكس مع PulseAudio، جرّب `PULSE_LATENCY_MSEC=160 sh Play.sh`. قد يتأخر الصوت. [نتائج الاختبار](../../reports/linux148/trials/README.md)
+
+[▶ شظايا الجص عند الدرج · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ مصباح العمل على الدرج · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@
 [▶ التعريض التلقائي عند الالتفات نحو نافذة الدرج · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 اضغط زر الفأرة الأيسر لإطلاق طلقة واحدة من EC-7. اضبط الصوت من EC-7 pulse واهتزاز الكاميرا من Camera shake. لا تسبب الطلقات ضررًا.
 

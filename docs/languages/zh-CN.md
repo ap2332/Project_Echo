@@ -1,10 +1,15 @@
 # PROJECT ECHO · 雨后的卡尔德货运站
 
-[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [简体中文](./zh-CN.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出现断音，可尝试 `PULSE_LATENCY_MSEC=160 sh Play.sh`。这可能增加声音延迟。 [测试结果](../../reports/linux148/trials/README.md)
+
+[▶ 楼梯口的灰泥碎块 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ 楼梯间工作灯 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Linux 的 PulseAudio 若出现断音，可尝试 `PULSE_LATENCY_MSEC=160 sh Play
 [▶ 楼梯间转身测试与外窗自动曝光 · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 按鼠标左键让 EC-7 单发射击。用 EC-7 pulse 调节枪声，用 Camera shake 调节镜头晃动。射击不会造成伤害。
 

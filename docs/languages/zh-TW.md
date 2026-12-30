@@ -1,10 +1,15 @@
 # PROJECT ECHO · 雨後的卡爾德貨運站
 
-[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [繁體中文](./zh-TW.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Linux 的 PulseAudio 若出現斷音，可試用 `PULSE_LATENCY_MSEC=160 sh Play.sh`。這可能增加聲音延遲。 [測試結果](../../reports/linux148/trials/README.md)
+
+[▶ 樓梯口的灰泥碎塊 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ 樓梯間工作燈 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Linux 的 PulseAudio 若出現斷音，可試用 `PULSE_LATENCY_MSEC=160 sh Play
 [▶ 樓梯間轉身測試與外窗自動曝光 · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 按滑鼠左鍵讓 EC-7 單發射擊。到 Settings → Audio → EC-7 pulse 調整槍聲，在 Camera → Camera shake 調整後座晃動。僅模擬聲光與表面反應，沒有傷害判定。
 

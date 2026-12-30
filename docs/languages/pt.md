@@ -1,10 +1,15 @@
 # PROJECT ECHO · O terminal depois da chuva
 
-[English](../../README.md) · [Português](./pt.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [Português](./pt.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.sh`. O som pode atrasar. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Fragmentos de reboco · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ Luz de serviço na escada · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Se o som falhar no Linux com PulseAudio, teste `PULSE_LATENCY_MSEC=160 sh Play.s
 [▶ Exposição automática ao virar para a janela externa · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 Clique com o botão esquerdo para disparar a EC-7. Ajuste o volume em EC-7 pulse e o movimento em Camera shake. Os disparos não causam dano.
 

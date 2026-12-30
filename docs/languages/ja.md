@@ -1,10 +1,15 @@
 # PROJECT ECHO · 雨上がりの貨物ターミナル
 
-[English](../../README.md) · [日本語](./ja.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [日本語](./ja.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Linux の PulseAudio で音が途切れる場合は `PULSE_LATENCY_MSEC=160 sh Play.sh`を試してください。音が遅れる場合があります。 [テスト結果](../../reports/linux148/trials/README.md)
+
+[▶ 階段下の剥がれた壁材 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ 階段の作業灯 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Linux の PulseAudio で音が途切れる場合は `PULSE_LATENCY_MSEC=160 sh P
 [▶ 階段の窓に向いたときの自動露出 · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 左クリックで EC-7 を単発射撃します。発射音は EC-7 pulse、カメラの揺れは Camera shake で調整できます。ダメージはありません。
 

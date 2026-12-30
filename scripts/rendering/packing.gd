@@ -17,6 +17,7 @@ func fit(site: Node3D) -> void:
 	preload("res://scripts/rendering/tread_edges.gd").new().fit(site)
 	preload("res://scripts/rendering/slab_edge.gd").new().fit(site)
 	preload("res://scripts/rendering/conduit.gd").new().fit(site)
+	preload("res://scripts/rendering/fallen_plaster.gd").new().fit(site)
 	_rng.seed = 746151
 	_mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_cases.begin(Mesh.PRIMITIVE_TRIANGLES)

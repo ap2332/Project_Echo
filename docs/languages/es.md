@@ -1,10 +1,15 @@
 # PROJECT ECHO · La terminal después de la lluvia
 
-[English](../../README.md) · [Español](./es.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [Español](./es.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh Play.sh`. El sonido puede retrasarse. [Resultados](../../reports/linux148/trials/README.md)
+
+[▶ Restos de yeso · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ Luz de trabajo en la escalera · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Si el sonido se corta en Linux con PulseAudio, pruebe `PULSE_LATENCY_MSEC=160 sh
 [▶ Exposición automática al girar hacia una ventana exterior · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 Haz clic con el botón izquierdo para disparar el EC-7. Ajusta el sonido en EC-7 pulse y el movimiento en Camera shake. Los disparos no causan daño.
 

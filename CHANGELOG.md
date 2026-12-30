@@ -1,5 +1,11 @@
 # Release history
 
+## 1.4.23 — Fallen plaster
+
+* Add broken plaster below the water stains and small flakes along the threshold.
+* Keep the center of the passage clear.
+* See the [matched recordings and frame times](reports/fallen_plaster.md).
+
 ## 1.4.22 — Stair work light
 
 * Add a lamp with a metal guard to the east wall.

@@ -1,10 +1,15 @@
 # PROJECT ECHO · 비가 그친 화물 터미널
 
-[English](../../README.md) · [한국어](./ko.md) · [v1.4.22](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.22)
+[English](../../README.md) · [한국어](./ko.md) · [v1.4.23](https://github.com/ap2332/Project_Echo/releases/tag/v1.4.23)
 
-[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.22-linux-x86_64.zip)
+[Windows · `Play.cmd`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-windows-x86_64.zip) · [Linux · `sh Play.sh`](https://github.com/ap2332/Project_Echo/archive/refs/tags/v1.4.23-linux-x86_64.zip)
 
 Linux의 PulseAudio에서 소리가 끊기면 `PULSE_LATENCY_MSEC=160 sh Play.sh` 명령을 사용해 보세요. 소리가 지연될 수 있습니다. [테스트 결과](../../reports/linux148/trials/README.md)
+
+[▶ 계단 아래의 석고 조각 · 1.4.23 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.23/screenshots/FallenPlasterComparison.mp4)
+
+<details>
+<summary>▶ 1.3.0 – 1.4.22 · MP4</summary>
 
 [▶ 계단 작업등 · 1.4.22 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.4.22/screenshots/WorkLightComparison.mp4)
 
@@ -95,6 +100,8 @@ Linux의 PulseAudio에서 소리가 끊기면 `PULSE_LATENCY_MSEC=160 sh Play.sh
 [▶ 계단에서 외부 창문을 향할 때의 자동 노출 · 1.3.1 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.1/screenshots/Meter.mp4)
 
 [▶ EC-7 · 1.3.0 · MP4](https://github.com/ap2332/Project_Echo/raw/refs/tags/v1.3.0/screenshots/Acoustics.mp4)
+
+</details>
 
 마우스 왼쪽 버튼으로 EC-7을 한 발씩 발사합니다. 발사음은 EC-7 pulse에서, 카메라 흔들림은 Camera shake에서 조절합니다. 피해는 발생하지 않습니다.
 
